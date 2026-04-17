@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SpdCtl_120.12.0 Flowchart Viewer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .diagram-container {
+            margin-top: 20px;
+            text-align: center;
+            border: 1px solid #ddd;
+            padding: 20px;
+            background-color: #fafafa;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        .info {
+            background-color: #e7f3ff;
+            padding: 15px;
+            border-left: 4px solid #007bff;
+            margin: 20px 0;
+        }
+        .plantuml-code {
+            background-color: #f4f4f4;
+            padding: 15px;
+            border: 1px solid #ddd;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            overflow-x: auto;
+            white-space: pre;
+            margin-top: 20px;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .stat-box {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            border-left: 4px solid #28a745;
+        }
+        .stat-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #28a745;
+        }
+        .stat-label {
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SpdCtl_120.12.0 - Function Component Interaction Flowchart</h1>
+        
+        <div class="info">
+            <strong>Architecture:</strong> BC → MC → GC (optional) → FC<br>
+            <strong>Generated:</strong> <span id="timestamp"></span>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-value">8</div>
+                <div class="stat-label">Function Components (FC)</div>
+            </div>
+            <div class="stat-box" style="border-left-color: #007bff;">
+                <div class="stat-value" style="color: #007bff;">34</div>
+                <div class="stat-label">Connections</div>
+            </div>
+            <div class="stat-box" style="border-left-color: #dc3545;">
+                <div class="stat-value" style="color: #dc3545;">111</div>
+                <div class="stat-label">Export Interfaces</div>
+            </div>
+            <div class="stat-box" style="border-left-color: #ffc107;">
+                <div class="stat-value" style="color: #ffc107;">348</div>
+                <div class="stat-label">Import Interfaces</div>
+            </div>
+        </div>
+        
+        <h2>Component Interaction Diagram</h2>
+        <div class="diagram-container">
+            <img src="http://www.plantuml.com/plantuml/png/Q5fCJc9qStT5ILHsPabnHanwC3LfJZCoD6jDKb8qRs91CqbXRKHlLLD1SK9iT5bvMLTnS6jCL5P8ArHaGp57KaamT4TbUKzOCpWqJsWtUNXKQ6WpIq9IUZ1fQqLORM52LJXiQsLkC35jLZLaTtXdLq8mSMGnGLD2J6jmJbD1DbSrJaD9S79mKNLhS3DtQcf7DqOrKqjPTsz9Hp5IDsuqS499Jt15DL5oDqD2CafwIcHJOt1eIpLKT6vjU4LrSojEK6n1Ls5BLKvMH7PmE4f9D2z7HK5qEN1hOK9oULPlR31cDd96JpLkTKDXCaPBKKvPOKXAOozhOLbkI69bCZ1XScfCCJ8rILLuTNPCKt9bPq97LK9ODrfNU5LnKZThKqzDPKfjHbT9U3XtDtLwLL9eHZOoP3P3SLL9SsPdU45jHsXCPp9eDLDMStLbDr1NHpTKTrbtRrTnBrTsSsLsUcSlPaXkIsLiOrbgRbWnPayuIZXlK39tRMuvPcXYDdfNKJPXEKmmOsHsHrbuE2ymP48lU30pCJXYLqGuPsDcUcrrL6z8SsinMaPsTM5wDqTsHMOsLtKpRq5tKs53K35OT4n2GbPvHLDCGKnCDcXeQ51GDtbiQMPDML19MbfGCNXqUKf6UJDuQqXrPsj1DqusEJ5LPaKlPNbIRdLDOsXZD6ynQd8tGr59JJLgCZ5EDa9ITd1cU51kIKfnCaKsQ7H7RMfMDLWhH7LBI3WmJ7HiHNDsQ39EJ7fDRKqhQ6vaRabwD4DpLd5NUbDNHderSr1sGJKhDdPoRsfFScOtAqGlHr9uRtGsDdSoP7evP696DKDCGLfhHp1MHrDbLKvOKK9XLp9aU7DITMitHaDlTdSz" 
+                 alt="SpdCtl_120.12.0 Flowchart"
+                 onerror="this.onerror=null; this.src=''; this.alt='Image failed to load - you may need to copy the PlantUML code to http://www.plantuml.com/plantuml/uml/ to view the diagram';">
+            <p style="margin-top: 15px; color: #666;">
+                <em>If the diagram doesn't load above, copy the PlantUML code below and paste it at 
+                <a href="http://www.plantuml.com/plantuml/uml/" target="_blank">PlantUML Online Server</a></em>
+            </p>
+        </div>
+        
+        <h2>PlantUML Source Code</h2>
+        <div class="plantuml-code">@startuml
+title SpdCtl_120.12.0 - Function Component Interaction Flowchart
+
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam component {
+  BorderColor Black
+  BorderThickness 2
+  FontSize 12
+  FontStyle bold
+}
+skinparam arrow {
+  Color Blue
+  Thickness 2
+}
+
+package "SpdDem" {
+  component "DLLR\n[DiaDem]" as DLLR
+  component "DLLRIR\n[DiaDem]" as DLLRIR
+}
+
+package "SpdIfc" {
+  component "LLRMR" as LLRMR
+  component "SpdCtl_Adpr" as SpdCtl_Adpr
+}
+
+package "SpdLeg" {
+  component "NMAXMD" as NMAXMD
+}
+
+package "SpdLoHi" {
+  component "NSTST\n[HLSDem]" as NSTST
+  component "LLRNSTAT\n[SetPnt]" as LLRNSTAT
+  component "NSPTS\n[SetPnt]" as NSPTS
+}
+
+' Connections between FCs
+DLLR --> DLLRIR : 15 interfaces
+LLRMR --> SpdCtl_Adpr : SpdGov_tqResvLgtCtrl
+LLRNSTAT --> DLLR : 2 interfaces
+LLRNSTAT --> LLRMR : 2 interfaces
+LLRNSTAT --> SpdCtl_Adpr : HLSDem_nSetPLo
+NMAXMD --> SpdCtl_Adpr : EngPrt_bLimOvrSpd
+NSPTS --> LLRNSTAT : nsolpts_msg
+NSTST --> LLRNSTAT : 4 interfaces
+SpdCtl_Adpr --> DLLR : 3 interfaces
+SpdCtl_Adpr --> DLLRIR : LIGov_bExtTrqDem
+SpdCtl_Adpr --> LLRMR : dn_w_msg
+SpdCtl_Adpr --> LLRNSTAT : 2 interfaces
+
+@enduml</div>
+        
+        <h2>Component Summary</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+            <tr style="background-color: #f8f9fa; border-bottom: 2px solid #dee2e6;">
+                <th style="padding: 10px; text-align: left;">Module (MC)</th>
+                <th style="padding: 10px; text-align: left;">Group (GC)</th>
+                <th style="padding: 10px; text-align: left;">Function Component (FC)</th>
+            </tr>
+            <tr style="border-bottom: 1px solid #dee2e6;">
+                <td style="padding: 10px;">SpdDem</td>
+                <td style="padding: 10px;">DiaDem</td>
+                <td style="padding: 10px;">DLLR</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #dee2e6; background-color: #f8f9fa;">
+                <td style="padding: 10px;">SpdDem</td>
+                <td style="padding: 10px;">DiaDem</td>
+                <td style="padding: 10px;">DLLRIR</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #dee2e6;">
+                <td style="padding: 10px;">SpdIfc</td>
+                <td style="padding: 10px;">-</td>
+                <td style="padding: 10px;">LLRMR</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #dee2e6; background-color: #f8f9fa;">
+                <td style="padding: 10px;">SpdIfc</td>
+                <td style="padding: 10px;">-</td>
+                <td style="padding: 10px;">SpdCtl_Adpr</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #dee2e6;">
+                <td style="padding: 10px;">SpdLeg</td>
+                <td style="padding: 10px;">-</td>
+                <td style="padding: 10px;">NMAXMD</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #dee2e6; background-color: #f8f9fa;">
+                <td style="padding: 10px;">SpdLoHi</td>
+                <td style="padding: 10px;">HLSDem</td>
+                <td style="padding: 10px;">NSTST</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #dee2e6;">
+                <td style="padding: 10px;">SpdLoHi</td>
+                <td style="padding: 10px;">SetPnt</td>
+                <td style="padding: 10px;">LLRNSTAT</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #dee2e6; background-color: #f8f9fa;">
+                <td style="padding: 10px;">SpdLoHi</td>
+                <td style="padding: 10px;">SetPnt</td>
+                <td style="padding: 10px;">NSPTS</td>
+            </tr>
+        </table>
+    </div>
+    
+    <script>
+        document.getElementById('timestamp').textContent = new Date().toLocaleString();
+    </script>
+</body>
+</html>

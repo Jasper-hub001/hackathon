@@ -1,0 +1,124 @@
+@startuml SpdCtl_120_12_0_architecture
+title SpdCtl_120.12.0 - Architecture and Flow Diagram
+
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam component {
+  BorderColor Black
+  BorderThickness 2
+  FontSize 11
+}
+skinparam arrow {
+  Color Blue
+  Thickness 2
+}
+skinparam note {
+  BackgroundColor LightYellow
+  BorderColor Black
+}
+
+package "SpdDem" {
+  component "DLLR\n[DiaDem]" as DLLR
+  note right of DLLR
+    <b>Main Functions:</b>
+    • DLLR_Proc_DSM_Clear()
+    • DLLR_Proc_100ms()
+    • DLLR_Proc_50ms()
+    • DLLR_Proc_200ms()
+    ----
+    Control Flow:
+    • 403 if statements
+    • 4 switch cases
+    • 2 while loops
+  end note
+  component "DLLRIR\n[DiaDem]" as DLLRIR
+  note right of DLLRIR
+    <b>Main Functions:</b>
+    • DLLRIR_Proc_Ini()
+    • DLLRIR_Proc_200ms()
+    ----
+    Control Flow:
+    • 84 if statements
+  end note
+}
+
+package "SpdIfc" {
+  component "LLRMR" as LLRMR
+  note right of LLRMR
+    <b>Main Functions:</b>
+    • LLRMR_Proc_20ms()
+    ----
+    Control Flow:
+    • 74 if statements
+  end note
+  component "SpdCtl_Adpr" as SpdCtl_Adpr
+  note right of SpdCtl_Adpr
+    <b>Main Functions:</b>
+    • SpdCtl_Adpr_Proc_10ms()
+    • SpdCtl_Adpr_Proc_Ini()
+    ----
+    Control Flow:
+    • 9 if statements
+  end note
+}
+
+package "SpdLeg" {
+  component "NMAXMD" as NMAXMD
+  note right of NMAXMD
+    <b>Main Functions:</b>
+    • NMAXMD_Proc_100ms()
+    • NMAXMD_Proc_Ini()
+    • NMAXMD_Proc_50ms()
+    • NMAXMD_Proc_10ms()
+    • NMAXMD_Proc_DSM_Clear()
+    ----
+    Control Flow:
+    • 103 if statements
+  end note
+}
+
+package "SpdLoHi" {
+  component "NSTST\n[HLSDem]" as NSTST
+  note right of NSTST
+    <b>Main Functions:</b>
+    • NSTST_Proc_20ms()
+    ----
+    Control Flow:
+    • 9 if statements
+  end note
+  component "LLRNSTAT\n[SetPnt]" as LLRNSTAT
+  note right of LLRNSTAT
+    <b>Main Functions:</b>
+    • LLRNSTAT_Proc_10ms()
+    • LLRNSTAT_Proc_20ms()
+    • LLRNSTAT_Proc_200ms()
+    ----
+    Control Flow:
+    • 270 if statements
+  end note
+  component "NSPTS\n[SetPnt]" as NSPTS
+  note right of NSPTS
+    <b>Main Functions:</b>
+    • NSPTS_Proc_200ms()
+    ----
+    Control Flow:
+    • 5 if statements
+  end note
+}
+
+' Inter-FC Connections
+DLLR --> DLLRIR : 15 interfaces
+LLRMR --> SpdCtl_Adpr : SpdGov_tqResvLgtCtrl
+LLRNSTAT --> DLLR : HLSDem_nSetPLo, HLSDem_nSetPLoDiff
+LLRNSTAT --> LLRMR : HLSDem_nSetPLo, HLSDem_nSetPLoDiff
+LLRNSTAT --> SpdCtl_Adpr : HLSDem_nSetPLo
+NMAXMD --> SpdCtl_Adpr : EngPrt_bLimOvrSpd
+NSPTS --> LLRNSTAT : nsolpts_msg
+NSTST --> LLRNSTAT : 4 interfaces
+SpdCtl_Adpr --> DLLR : LIGov_bExtTrqDem, SpdGov_trqFltDiag, nstat_w_msg
+SpdCtl_Adpr --> DLLRIR : LIGov_bExtTrqDem
+SpdCtl_Adpr --> LLRMR : dn_w_msg
+SpdCtl_Adpr --> LLRNSTAT : B_llrein_msg, B_vllr_msg
+
+@enduml

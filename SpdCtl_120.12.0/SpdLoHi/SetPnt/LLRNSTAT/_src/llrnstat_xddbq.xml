@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?>
+<!--XDIReconv v3.8.0 at 2016-11-10 14:42:20-->
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:ML:MSRSW.DTD//EN" "to-please-XML-spec">
+<MSRSW>
+  <CATEGORY>ConfData</CATEGORY>
+  <ADMIN-DATA>
+    <LANGUAGE>en</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="de">de</L-10>
+      <L-10 L="en">en</L-10>
+      <L-10 L="fr">fr</L-10>
+      <L-10 L="it">it</L-10>
+    </USED-LANGUAGES>
+    <COMPANY-DOC-INFOS>
+      <COMPANY-DOC-INFO>
+        <COMPANY-REF>RB</COMPANY-REF>
+        <SDGS>
+          <SDG GID="RBHead-eASEE-Keywords">
+            <SD GID="Filename">llrnstat_xddbq.xml</SD>
+            <SD GID="Author"></SD>
+            <SD GID="Function">The content depending on SY_NSCAT has to be deleted and two blocks are introduced to calculate the min engine speed in production and transport mode.</SD>
+            <SD GID="Domain">SDOM</SD>
+            <SD GID="User">GOU1HC</SD>
+            <SD GID="Date">10.11.2016</SD>
+            <SD GID="Class">XDDBQ</SD>
+            <SD GID="Name">llrnstat</SD>
+            <SD GID="Variant">22.1.0</SD>
+            <SD GID="Revision">0</SD>
+            <SD GID="Type">XML</SD>
+            <SD GID="State">AVAILABLE</SD>
+            <SD GID="UniqueName"></SD>
+            <SD GID="Component"></SD>
+            <SD GID="Generated"></SD>
+            <SD GID="History">
+
+22.1.0; 0     10.11.2016 GOU1HC
+  -
+
+</SD>
+          </SDG>
+        </SDGS>
+      </COMPANY-DOC-INFO>
+    </COMPANY-DOC-INFOS>
+  </ADMIN-DATA>
+  <SW-SYSTEMS>
+    <SW-SYSTEM>
+      <SHORT-NAME>MEDC17</SHORT-NAME>
+      <CONF-SPEC>
+        <CONF-ITEMS>
+          <CONF-SOURCE>
+            <SW-FEATURE-REF>LLRNSTAT</SW-FEATURE-REF>
+          </CONF-SOURCE>
+          <CONF-ITEM>
+            <SHORT-NAME>XDD</SHORT-NAME>
+            <SW-SYSCOND>
+              <SW-SYSTEMCONST-CODED-REF>XDI_SC</SW-SYSTEMCONST-CODED-REF>==0</SW-SYSCOND>
+            <CONF-ITEMS>
+              <CONF-ITEM>
+                <SHORT-NAME>XDD_GENERAL</SHORT-NAME>
+                <CONF-ITEMS>
+                  <CONF-ITEM>
+                    <SHORT-NAME>XDD_GENERAL_SYSTEM</SHORT-NAME>
+                    <VF>1</VF>
+                  </CONF-ITEM>
+                  <CONF-ITEM>
+                    <SHORT-NAME>XDD_GENERAL_FKT_TYPE</SHORT-NAME>
+                    <VF>0</VF>
+                  </CONF-ITEM>
+                  <CONF-ITEM>
+                    <SHORT-NAME>XDD_GENERAL_DSM_SCHED</SHORT-NAME>
+                    <VF>1</VF>
+                  </CONF-ITEM>
+                  <CONF-ITEM>
+                    <SHORT-NAME>XDD_GENERAL_DSM_DSQ</SHORT-NAME>
+                    <VF>0</VF>
+                  </CONF-ITEM>
+                  <CONF-ITEM>
+                    <SHORT-NAME>XDD_GENERAL_DSM_DTR</SHORT-NAME>
+                    <VF>0</VF>
+                  </CONF-ITEM>
+                  <CONF-ITEM>
+                    <SHORT-NAME>XDD_GENERAL_DSM_DTRG</SHORT-NAME>
+                    <VF>0</VF>
+                  </CONF-ITEM>
+                  <CONF-ITEM>
+                    <SHORT-NAME>XDD_GENERAL_IUMPR</SHORT-NAME>
+                    <VF>0</VF>
+                  </CONF-ITEM>
+                  <CONF-ITEM>
+                    <SHORT-NAME>XDD_GENERAL_DSM_REWORK17</SHORT-NAME>
+                    <VF>1</VF>
+                  </CONF-ITEM>
+                </CONF-ITEMS>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>DSM</SHORT-NAME>
+                <CONF-ITEMS>
+                  <CONF-ITEM>
+                    <SHORT-NAME>DSM_FID</SHORT-NAME>
+                    <SW-SYSCOND>
+                      <SW-SYSTEMCONST-CODED-REF>VLVLFT_UNIAIRINTK_SC</SW-SYSTEMCONST-CODED-REF>&gt; 0</SW-SYSCOND>
+                    <CONF-ITEMS>
+                      <CONF-ITEM>
+                        <SHORT-NAME>DSM_FID_ELEMENT_NAME</SHORT-NAME>
+                        <VT>FId_LLRUniAirErr</VT>
+                      </CONF-ITEM>
+                      <CONF-ITEM>
+                        <SHORT-NAME>DSM_FID_DESC</SHORT-NAME>
+                        <VT>.</VT>
+                      </CONF-ITEM>
+                      <CONF-ITEM>
+                        <SHORT-NAME>DSM_FID_DESC_ENG</SHORT-NAME>
+                        <VT>.</VT>
+                      </CONF-ITEM>
+                      <CONF-ITEM>
+                        <SHORT-NAME>DSM_FID_PROVIDING</SHORT-NAME>
+                        <VT></VT>
+                      </CONF-ITEM>
+                      <CONF-ITEM>
+                        <SHORT-NAME>DSM_FID_INHIBITED_DFC</SHORT-NAME>
+                        <VT>DFC_UniAirActErr(Def50_Deb100)</VT>
+                      </CONF-ITEM>
+                      <CONF-ITEM>
+                        <SHORT-NAME>DSM_FID_INHIBITED_DSQ</SHORT-NAME>
+                        <VT>DSQ_UniAirOilAera(8)</VT>
+                      </CONF-ITEM>
+                      <CONF-ITEM>
+                        <SHORT-NAME>DSM_FID_SCHED_MODE</SHORT-NAME>
+                        <VT>0</VT>
+                      </CONF-ITEM>
+                      <CONF-ITEM>
+                        <SHORT-NAME>DSM_FID_INHIBITED_DFP</SHORT-NAME>
+                        <VT></VT>
+                      </CONF-ITEM>
+                      <CONF-ITEM>
+                        <SHORT-NAME>DSM_FID_SWIFT</SHORT-NAME>
+                        <VT>0</VT>
+                      </CONF-ITEM>
+                    </CONF-ITEMS>
+                  </CONF-ITEM>
+                </CONF-ITEMS>
+              </CONF-ITEM>
+            </CONF-ITEMS>
+          </CONF-ITEM>
+        </CONF-ITEMS>
+      </CONF-SPEC>
+    </SW-SYSTEM>
+  </SW-SYSTEMS>
+  <MATCHING-DCIS>
+    <MATCHING-DCI>
+      <SHORT-LABEL>ConfData</SHORT-LABEL>
+    </MATCHING-DCI>
+  </MATCHING-DCIS>
+</MSRSW>

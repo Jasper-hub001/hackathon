@@ -1,0 +1,98 @@
+<!-- Tool: ModelChecker+: 2.2.0 -->
+<!-- ASCET Version: V6.4.5 RB-PSEC 1.4 -->
+<!-- Project: NMAXMDp_3_13_1 -->
+<!-- Predecessor: NMAXMDp_3_13_0 -->
+<!-- File Generated: 31.07.2024 at 10:35:56 -->
+
+
+------------------------------------------------------------
+ModelChecker+ Options:
+------------------------------------------------------------
+AslComponentChecker-(MG322)= TRUE
+BasicBlocksChecker-(MG300)= TRUE
+Bit-(IG108)= TRUE
+CommonSubexpressionEliminationChecker-(MG333)= TRUE
+ContinuousSequence-(MG306)= TRUE
+DSM-(MG316)= TRUE
+DataInterval-(IG113)= TRUE
+DataTypeChecker-(IG117)= TRUE
+Delay-(IG112)= TRUE
+ETASElementCheck-(MG309)= TRUE
+Edge-(IG110)= TRUE
+ElementUsage-(MG302)= TRUE
+ExtendedInterface-(MG313)= TRUE
+ForbiddenElement-(MG305)= TRUE
+FormulaChecker-(IG104)= TRUE
+Hierarchy-(MG311)= TRUE
+Hysteresis-(IG107)= TRUE
+ImplementationType-(IG109)= TRUE
+ImportedScopeChecker-(MG321)= TRUE
+LowPass-Filter-(IG106)= TRUE
+MSRSWDataCheck-(IG114)= TRUE
+Matrix-(MG319)= TRUE
+MeasurementPoint-(MG317)= TRUE
+MemoryLocation-(IG105)= TRUE
+ModuleCheck-(MG310)= TRUE
+Multiplexer-(MG301)= TRUE
+NamingConvention-(MG308)= TRUE
+ObsoleteASLClasses-(MG312)= TRUE
+OneDimensionalTable-(IG115)= TRUE
+PageSizeChecker-(MG323)= TRUE
+ProcessName-(MG307)= TRUE
+ReadWriteCheck-(MG303)= TRUE
+SystemConstantCheck-(IG116)= TRUE
+TwoDimensionalTable-(IG102)= TRUE
+UnitChecker-(IG101)= TRUE
+UvmChecker-(MG320)= TRUE
+
+
+------------------------------------------------------------
+STATISTICS:
+------------------------------------------------------------
+All                  :30
+Error                :0
+Warning              :15
+Info                 :15
+General Information:0
+Rules Disabled:0
+
+
+------------------------------------------------------------
+R E S U L T
+------------------------------------------------------------
+Warning(MG308.1):Name of the 1D-table "DNSOZW" should end with one of ["_T", "_FT", "_GT", "_Cur", "_CUR"] or be upper case and start with one of "["KL"]"
+Warning(MG308.1):Name of the 1D-table "FNMAXI" should end with one of ["_T", "_FT", "_GT", "_Cur", "_CUR"] or be upper case and start with one of "["KL"]"
+Warning(MG308.1):Name of the 1D-table "INMAXI" should end with one of ["_T", "_FT", "_GT", "_Cur", "_CUR"] or be upper case and start with one of "["KL"]"
+Warning(MG308.1):Name of the parameter "DNSIAB" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DRAMPPR" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "FAKPR" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "INMAXX" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "KINMAXNL" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MDIMX" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "NMAXPNL" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "NMXKI" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "NMXKP" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TNMAXPR" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TVDNOZW" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.4):Name of the parameter "DNMAXH" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Info(MG300.6):This pattern increases the software complexity due to large nested code blocks. Kindly restructure. X=420, Y=350 SubDiagram: Main/NMAXMD/NMOTPR
+Info(MG308.2):Name of hierarchy connector "inner::NMAXMD_B_nmaxloc." is different to the name of the connected element "B_nmax" X=980, Y=330 SubDiagram: Main
+Info(MG308.2):Name of hierarchy connector "inner::NMAXMD_B_nmaxloc." is different to the name of the connected element "B_nmax_msg" X=980, Y=330 SubDiagram: Main
+Info(MG308.2):Name of hierarchy connector "inner::NMAXMD_mifab_wloc" is different to the name of the connected element "outer::mifab_w" X=720, Y=790 SubDiagram: Main/NMAXMD
+Info(MG308.2):Name of hierarchy connector "inner::NMAXMD_miistoar_wloc" is different to the name of the connected element "outer::miistoar_w" X=720, Y=790 SubDiagram: Main/NMAXMD
+Info(MG308.2):Name of hierarchy connector "inner::NMAXMD_nsber_wloc" is different to the name of the connected element "nsber" X=640, Y=330 SubDiagram: Main
+Info(MG308.2):Name of hierarchy connector "inner::nmotpr_w" is different to the name of the connected element "NMAXMD_nmotpr_wloc" X=330, Y=920 SubDiagram: Main/NMAXMD
+Info(MG308.2):Name of hierarchy connector "outer::B_nmaxd" is different to the name of the connected element "NMAXMD_B_nmaxdloc" X=1510, Y=530 SubDiagram: Main/NMAXMD
+Info(MG308.2):Name of hierarchy connector "outer::NMAXMD_B_nmaxloc" is different to the name of the connected element "outer::NMAXMD_B_nmaxloc." X=640, Y=330 SubDiagram: Main
+Info(MG308.2):Name of hierarchy connector "outer::NMAXMD_B_nmaxloc." is different to the name of the connected element "outer::NMAXMD_B_nmaxloc" X=980, Y=330 SubDiagram: Main
+Info(MG308.2):Name of hierarchy connector "outer::mifab_w" is different to the name of the connected element "inner::NMAXMD_mifab_wloc" X=230, Y=470 SubDiagram: Main/NMAXMD/NMXREGL
+Info(MG308.2):Name of hierarchy connector "outer::miistoar_w" is different to the name of the connected element "inner::NMAXMD_miistoar_wloc" X=230, Y=470 SubDiagram: Main/NMAXMD/NMXREGL
+Info(MG308.2):Name of hierarchy connector "outer::noIAi" is different to the name of the connected element "NMAXMD_B_nmxozweloc" X=830, Y=1060 SubDiagram: Main/NMAXMD
+Info(MG320):The implementation of NMAXMD_NDifTOFF_I (TurnOffDelay) has to be verified with the help of a dynamic test. Occurrences for NMAXMD_NDifTOFF_I:
+> NMAXMD.Main.Initialisation
+> NMAXMD.Main.NMAXMD.NMAX.NMAXSO
+> NMAXMD.Main.NMAXMD.NMAXOZWE
+Info(MG320):The implementation of NMAXMD_deltaminmaxIKL_I (IntegratorKLimited) has to be verified with the help of a dynamic test. (Hint: ArithChecker can be used for this dynamic testing) Occurrences for NMAXMD_deltaminmaxIKL_I:
+> NMAXMD.Main.NMAXMD.NMXREGL
+
+###VALIDATION COMPLETED SUCCESSFULLY WITH 0 Errors, 15 Warnings & 15 Infos.

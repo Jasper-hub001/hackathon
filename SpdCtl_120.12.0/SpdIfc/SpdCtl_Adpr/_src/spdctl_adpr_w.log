@@ -1,0 +1,49 @@
+<!-- File Generated: 09.01.2023 at 18:16:53 -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.2 -->
+<!-- Project: SpdCtl_Adpr_6_3_0 -->
+<!-- Target: Generic:MDG1 -->
+
+
+Note: The file has been modified with additional information by Bosch Internal tool [ASCETaf v1.0.9]
+
+C O D E   G E N E R A T I O N
+Code Generation General
+ASCET-SE
+INFO(MSRMSG0214): MSR-Writer: The variable 'SpdGov_nSetPLo' in component 'SpdCtl_Adpr' is reconfigured as a message in MSRSW data editor.
+setBit_unsigned>>U16 (Interface)
+SpdCtl_Adpr>>Impl (Component)
+Proc_10ms
+INFO(IIa11): Interval (physical) mismatch in assignment to <dn_w_msg> [-8192.0,8191.75] := [-16384.0,16383.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <Index> [0.0,20000.0] := [-16384.0,16383.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <LIGov_nDiff> [-16384.0,16383.5] := [-32767.5,32767.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nstat_w_msg> [-8192.0,8191.75] := [-16384.0,16383.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <SpdCtl_nDiffCnvnVal> [-1280.0,1270.0] := [-16384.0,16383.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <SpdCtl_tEngTCnvnVal> [-48.0,143.25] := [-3549.94,3003.56] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <SpdGov_trqResvRel> [-3276.8,3276.7] := [-26214.0,26213.200012207] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <SpdGov_trqResvRel> [-3276.8,3276.7] := [-26214.0,26213.200012207] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <dn_w_msg> [-32768,32767] := [-65536,65534] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <Index> [0,40000] := [-32768,32767] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <LIGov_nDiff> [-32768,32767] := [-65535,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nstat_w_msg> [-32768,32767] := [-65536,65534] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <SpdCtl_nDiffCnvnVal> [-128,127] := [-1638,1638] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <SpdCtl_tEngTCnvnVal> [0,255] := [-4671,4069] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <SpdGov_trqResvRel> [-32768,32767] := [-262140,262132] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <SpdGov_trqResvRel> [-32768,32767] := [-262140,262132] (will be limited)
+WARNING(WIa7): Implementation mismatch of variable <Epm_nEng> and method argument <Index>
+INFO(): Implementation of Epm_nEng: sint16[-32768..32767, 2*phys + 0]
+INFO(): Implementation of parameter Index: uint16[0..40000, 2*phys + 0]
+WARNING(WIle151): Limitation of <bitPosition> is not generated based on its interval information as <SPDGOV_IARLS_BP> is not limited.
+INFO(): Interval of SPDGOV_IARLS_BP: [0,15]
+INFO(): Worst-case interval of SPDGOV_IARLS_BP, if elements have values outside the specified interval: [0,255]
+WARNING(WIle151): Limitation of <bitPosition> is not generated based on its interval information as <SPDGOV_LOIDL_BP> is not limited.
+INFO(): Interval of SPDGOV_LOIDL_BP: [0,15]
+INFO(): Worst-case interval of SPDGOV_LOIDL_BP, if elements have values outside the specified interval: [0,255]
+WARNING(WIle151): Limitation of <bitPosition> is not generated based on its interval information as <SPDGOV_NMAX_BP> is not limited.
+INFO(): Interval of SPDGOV_NMAX_BP: [0,15]
+INFO(): Worst-case interval of SPDGOV_NMAX_BP, if elements have values outside the specified interval: [0,255]
+WARNING(WIle151): Limitation of <bitPosition> is not generated based on its interval information as <SPDGOV_TRQDEM_BP> is not limited.
+INFO(): Interval of SPDGOV_TRQDEM_BP: [0,15]
+INFO(): Worst-case interval of SPDGOV_TRQDEM_BP, if elements have values outside the specified interval: [0,255]
+SpdCtl_Adpr>>Impl (Interface)
+SpdCtl_Adpr_6_3_0>>Impl (Interface)
+

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.dtd">
+<MSRSW> 
+  <CATEGORY C="bc">Dy-Sched</CATEGORY> 
+  <ADMIN-DATA> 
+	 <LANGUAGE>en</LANGUAGE> 
+	 <COMPANY-DOC-INFOS> 
+		<COMPANY-DOC-INFO> 
+		  <COMPANY-REF>RB</COMPANY-REF> 
+		  <SDGS> 
+			 <SDG GID="RBHead-eASEE-Keywords"> 
+				<SD GID="Filename">spdctl_specpavast.xml</SD> 
+				<SD GID="Author"></SD> 
+				<SD GID="Function">Speed Governor component to Vw\Audi Customer platform</SD> 
+				<SD GID="Domain">SDOM</SD> 
+				<SD GID="User">AUS9BAN</SD> 
+				<SD GID="Date">30.01.2023</SD> 
+				<SD GID="Class">TDATA-S</SD> 
+				<SD GID="Name">spdctl</SD> 
+				<SD GID="Variant">120.3.0</SD> 
+				<SD GID="Revision">0</SD> 
+				<SD GID="Type">XML</SD> 
+				<SD GID="State">AVAILABLE</SD> 
+				<SD GID="UniqueName"></SD> 
+				<SD GID="Component"></SD> 
+				<SD GID="Generated"></SD> 
+				<SD GID="History">
+
+120.3.0; 0     30.01.2023 AUS9BAN
+  Updating Procs
+
+120.2.0; 0     11.11.2020 JUM1COB
+  .
+
+120.1.0; 0     27.11.2019 RSN1COB
+  .
+
+7.9.0; 0     05.10.2016 SNM3SI
+  removing NMAXMD_Proc_50ms
+
+7.8.0; 0     29.01.2016 MRO4COB
+  ..
+
+7.7.0; 1     17.08.2015 PNK4KOR
+  added dllr reini proc
+
+7.7.0; 0     17.07.2015 PNK4KOR
+  No-ReIni: Removal of ReIni in BC SpdCtl
+
+7.6.0; 0     07.05.2014 MRO4COB
+  changing task names
+
+7.5.0; 0     23.08.2013 POV1COB
+  RQONE00177909 : TM2 changes for B58
+
+7.4.0; 0     06.02.2013 PNK4KOR
+  RQONE00088170 : TM1 migration BMW B58 MDG1 - BC SpdCtl
+
+</SD> 
+			 </SDG> 
+		  </SDGS> 
+		</COMPANY-DOC-INFO> 
+	 </COMPANY-DOC-INFOS> 
+	 <DOC-REVISIONS> 
+		<DOC-REVISION> 
+		  <REVISION-LABEL><?xm-replace_text {REVISION-LABEL}?></REVISION-LABEL> 
+		  <STATE><?xm-replace_text {STATE}?></STATE> 
+		  <DATE><?xm-replace_text {DATE}?></DATE> 
+		  <MODIFICATIONS> 
+			 <MODIFICATION> 
+				<CHANGE><?xm-replace_text {CHANGE}?></CHANGE> 
+				<REASON><?xm-replace_text {REASON}?></REASON> 
+			 </MODIFICATION> 
+		  </MODIFICATIONS> 
+		</DOC-REVISION> 
+	 </DOC-REVISIONS> 
+  </ADMIN-DATA> 
+  <INTRODUCTION> 
+	 <P><?xm-replace_text {Introduction text for the usecase}?></P> 
+  </INTRODUCTION> 
+  <SW-SYSTEMS> 
+	 <SW-SYSTEM> 
+		<LONG-NAME>EDC/ME(D)17</LONG-NAME> 
+		<SHORT-NAME>MEDC17</SHORT-NAME> 
+		<INTRODUCTION> 
+		  <P>This is the name of the system for which the pavast file is applied. As it is intended and sold as a common system, we name it MEDC17.</P> 
+		  <NOTE NOTE-TYPE="CAUTION"> 
+			 <P>It is essential, that this short-name is maintained identical across all files in the system. So, do not change it as long as you are within EDC/ME(D)17.</P> 
+		  </NOTE> 
+		  <P></P> 
+		</INTRODUCTION> 
+		<SW-SCHEDULING-SPEC> 
+		  <SW-TASK-SPEC> 
+			 <SW-TASKS> 
+				<SW-TASK> 
+				  <SHORT-NAME>OS_Ini_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS> 
+						  <SW-SERVICE-REF>DLLRIR_Proc_Ini</SW-SERVICE-REF> 
+						  <SW-SERVICE-REF>SpdCtl_Adpr_Proc_Ini</SW-SERVICE-REF><SW-SERVICE-REF>NMAXMD_Proc_Ini</SW-SERVICE-REF> 
+						</SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK> 
+				<SW-TASK ID="ID20197698878856"> 
+				  <SHORT-NAME>OS_ReIni_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS> 
+						</SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK>
+				<SW-TASK ID="ID52688238662945"> 
+				  <SHORT-NAME>OS_IniEnd_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS> 
+						</SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK> 
+				<SW-TASK> 
+				  <SHORT-NAME>OS_SyncS1_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS>
+						</SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK> 
+				<SW-TASK> 
+				  <SHORT-NAME>OS_10ms_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS> 
+						  <SW-SERVICE-REF>LLRNSTAT_Proc_10ms</SW-SERVICE-REF> 						  
+						  <SW-SERVICE-REF>NMAXMD_Proc_10ms</SW-SERVICE-REF> 
+						  <SW-SERVICE-REF>SpdCtl_Adpr_Proc_10ms</SW-SERVICE-REF> 
+						</SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK> 
+				<SW-TASK> 
+				  <SHORT-NAME>OS_20ms_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS><SW-SERVICE-REF>NSTST_Proc_20ms</SW-SERVICE-REF>
+						<SW-SERVICE-REF>LLRNSTAT_Proc_20ms</SW-SERVICE-REF>  	
+						<SW-SERVICE-REF>LLRMR_Proc_20ms</SW-SERVICE-REF> 
+						</SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK> 
+				<SW-TASK> 
+				  <SHORT-NAME>OS_50ms_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS> 
+						   
+						  <SW-SERVICE-REF-SYSCOND> 
+							 <SW-SERVICE-REF>DLLR_Proc_50ms</SW-SERVICE-REF> 
+							 <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>SY_DLLRNPL</SW-SYSTEMCONST-CODED-REF> != 0))</SW-SYSCOND></SW-SERVICE-REF-SYSCOND><SW-SERVICE-REF>NMAXMD_Proc_50ms</SW-SERVICE-REF></SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK> 
+				<SW-TASK> 
+				  <SHORT-NAME>OS_100ms_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS> 
+						  <SW-SERVICE-REF-SYSCOND> 
+							 <SW-SERVICE-REF>DLLR_Proc_100ms</SW-SERVICE-REF> 
+							 <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>SY_DLLRNPL</SW-SYSTEMCONST-CODED-REF> != 0))</SW-SYSCOND></SW-SERVICE-REF-SYSCOND><SW-SERVICE-REF-SYSCOND><SW-SERVICE-REF>NMAXMD_Proc_100ms</SW-SERVICE-REF><SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SPDCTL_VAR_SY</SW-SYSTEMCONST-CODED-REF> == 243)</SW-SYSCOND></SW-SERVICE-REF-SYSCOND> 
+						</SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK> 
+				<SW-TASK> 
+				  <SHORT-NAME>OS_200ms_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS><SW-SERVICE-REF>NSPTS_Proc_200ms</SW-SERVICE-REF><SW-SERVICE-REF>LLRNSTAT_Proc_200ms</SW-SERVICE-REF> 
+						  <SW-SERVICE-REF>DLLR_Proc_200ms</SW-SERVICE-REF> 
+						  <SW-SERVICE-REF>DLLRIR_Proc_200ms</SW-SERVICE-REF> 
+						</SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK> 
+				<SW-TASK> 
+				  <SHORT-NAME>OS_DSM_Clear_Task</SHORT-NAME> 
+				  <SW-PROCESS-LISTS> 
+					 <SW-PROCESS-LIST> 
+						<SHORT-LABEL></SHORT-LABEL> 
+						<SW-SERVICE-REFS> 
+						  <SW-SERVICE-REF>DLLR_Proc_DSM_Clear</SW-SERVICE-REF><SW-SERVICE-REF-SYSCOND><SW-SERVICE-REF>NMAXMD_Proc_DSM_Clear</SW-SERVICE-REF><SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SPDCTL_VAR_SY</SW-SYSTEMCONST-CODED-REF> == 243)</SW-SYSCOND></SW-SERVICE-REF-SYSCOND> 
+						</SW-SERVICE-REFS> 
+					 </SW-PROCESS-LIST> 
+				  </SW-PROCESS-LISTS> 
+				</SW-TASK> 
+			 </SW-TASKS> 
+		  </SW-TASK-SPEC> 
+		</SW-SCHEDULING-SPEC> 
+		<SW-COMPONENT-SPEC> 
+		  <SW-COMPONENTS> 
+			 <SW-FEATURE> 
+				<LONG-NAME></LONG-NAME> 
+				<SHORT-NAME>SpdCtl</SHORT-NAME> 
+				<CATEGORY>STC</CATEGORY> 
+			 </SW-FEATURE> 
+		  </SW-COMPONENTS> 
+		</SW-COMPONENT-SPEC> 
+	 </SW-SYSTEM> 
+  </SW-SYSTEMS> 
+  <MATCHING-DCIS> 
+	 <MATCHING-DCI> 
+		<SHORT-LABEL>ArComp</SHORT-LABEL> 
+	 </MATCHING-DCI> 
+	 <MATCHING-DCI> 
+		<SHORT-LABEL>ArIf</SHORT-LABEL> 
+	 </MATCHING-DCI> 
+  </MATCHING-DCIS> 
+</MSRSW> 

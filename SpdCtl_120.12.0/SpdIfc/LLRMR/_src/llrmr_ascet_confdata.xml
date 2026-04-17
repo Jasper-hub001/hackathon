@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.dtd">
+
+<MSRSW>
+  <CATEGORY>ConfData</CATEGORY>
+  <ADMIN-DATA>
+    <LANGUAGE>en</LANGUAGE>
+    <COMPANY-DOC-INFOS>
+      <COMPANY-DOC-INFO>
+        <COMPANY-REF>RB</COMPANY-REF>
+        <SDGS>
+          <SDG GID="RBHead-eASEE-Keywords">
+            <SD GID="Filename">llrmr_ascet_confdata.xml</SD>
+            <SD GID="Author"></SD>
+            <SD GID="Function">I: Diagramm mit ASCET6.1 angepasst.</SD>
+            <SD GID="Domain">SDOM</SD>
+            <SD GID="User">QVG1KOR</SD>
+            <SD GID="Date">21.03.2025</SD>
+            <SD GID="Class">CONFDATA</SD>
+            <SD GID="Name">llrmr_ascet</SD>
+            <SD GID="Variant">13.2.1_1.3.0</SD>
+            <SD GID="Revision">1</SD>
+            <SD GID="Type">XML</SD>
+            <SD GID="State">AVAILABLE</SD>
+            <SD GID="UniqueName"></SD>
+            <SD GID="Component"></SD>
+            <SD GID="Generated"></SD>
+            <SD GID="FDEF"></SD>
+            <SD GID="History">
+
+13.2.1_1.3.0; 1     21.03.2025 QVG1KOR
+  -
+
+13.2.1_1.3.0; 0     20.03.2025 QVG1KOR
+  -
+
+13.2.1_1.2.0; 0     05.08.2022 DCO2KOR
+  -
+
+13.2.1_1.1.0; 0     22.10.2020 JUM1COB
+  .
+
+13.2.1_1.0.0; 0     02.12.2019 RSN1COB
+  RQONE01594687
+
+13.2.1; 1     26.09.2018 YOI5KOR
+  RQONE01523477: LLRMR correction of measurement point
+
+13.2.1; 0     25.09.2018 YOI5KOR
+  RQONE01523477: correct the error in measurement point
+
+13.2.0; 5     10.07.2018 YOI5KOR
+  update
+
+13.2.0; 4     10.07.2018 YOI5KOR
+  update
+
+13.2.0; 3     05.07.2018 YOI5KOR
+  update
+
+</SD>
+            <SD GID="ASCET-User">QVG1KOR</SD>
+            <SD GID="ASCET-Date">21.03.2025 15:27</SD>
+            <SD GID="ASCET-Component-Name">LLRMR</SD>
+            <SD GID="ASCET-Component-Implementation">IMPL</SD>
+            <SD GID="ASCET-Version/Installation">ASCET V6.4.5 RB-PSEC 1.5</SD>
+            <SD GID="ASCET-MSRSW-Writer-Version">V13.12</SD>
+            <SD GID="ASCET-Target">mdg1</SD>
+          </SDG>
+        </SDGS>
+      </COMPANY-DOC-INFO>
+    </COMPANY-DOC-INFOS>
+  </ADMIN-DATA>
+  <SW-SYSTEMS>
+    <SW-SYSTEM>
+      <LONG-NAME>EDC/ME(D)17</LONG-NAME>
+      <SHORT-NAME>MEDC17</SHORT-NAME>
+      <CONF-SPEC>
+        <CONF-ITEMS>
+          <CONF-SOURCE>
+            <SW-FEATURE-REF>LLRMR</SW-FEATURE-REF>
+          </CONF-SOURCE>
+          <CONF-ITEM>
+            <SHORT-NAME>OS</SHORT-NAME>
+            <CONF-RULES-EDITION>1</CONF-RULES-EDITION>
+            <CONF-ITEMS>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>LLRMR_Proc_20ms</VT>
+              </CONF-ITEM>
+            </CONF-ITEMS>
+          </CONF-ITEM>
+        </CONF-ITEMS>
+      </CONF-SPEC>
+    </SW-SYSTEM>
+  </SW-SYSTEMS>
+  <MATCHING-DCIS>
+    <MATCHING-DCI>
+      <SHORT-LABEL>ConfData</SHORT-LABEL>
+    </MATCHING-DCI>
+  </MATCHING-DCIS>
+</MSRSW>

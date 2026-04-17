@@ -1,0 +1,143 @@
+<!-- File Generated: 21.03.2025 at 15:27:20 (IST) -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.5 -->
+<!-- Project: LLRMR_13_3_0_1_3_0 -->
+<!-- Target: Generic:MDG1 -->
+
+
+Note: The file has been modified with additional information by Bosch Internal tool [ASCETaf v1.1.0]
+
+C O D E   G E N E R A T I O N
+Code Generation General
+ASCET-SE
+WARNING(CGEN0000): cbe::Componentname: Naming convention for component 'LLRMR' is not correct. Component name (CC) and description of functionality (Func) have to be separated by a '_' to get <CC>_<Func>. Component Header and Message Header will not be included and Code Pragmas will not be generated.
+WARNING(CGEN0000): cbe::Componentname: Naming convention for component 'STST' is not correct. Component name (CC) and description of functionality (Func) have to be separated by a '_' to get <CC>_<Func>. Component Header and Message Header will not be included and Code Pragmas will not be generated.
+WARNING(MODELCHK0000): ModelChecker: Component LowpassT: Conversion formula of 'in' in method 'compute' in 'LowpassT:U16' differs from original conversion formula. Conversion formula should be 'ident'  but is 'default'.
+WARNING(MODELCHK0000): ModelChecker: Component LowpassT: Conversion formula of 'initValue' in method 'reset' in 'LowpassT:U16' differs from original conversion formula. Conversion formula should be 'ident'  but is 'default'.
+WARNING(MODELCHK0000): ModelChecker: Component LowpassT: Conversion formula of 'memory' in 'LowpassT:U16' differs from original conversion formula. Conversion formula should be 'ident'  but is 'default'.
+WARNING(MODELCHK0000): ModelChecker: Component LowpassT: Conversion formula of 'return' in method 'out' in 'LowpassT:U16' differs from original conversion formula. Conversion formula should be 'ident'  but is 'default'.
+WARNING(MODELCHK0000): ModelChecker: Component LowpassT: Conversion formula of 'T' in method 'compute' in 'LowpassT:U16' differs from original conversion formula. Conversion formula should be 'ident'  but is 'default'.
+INFO(MSRMSG0166): MSR-Writer: Characteristic table 'SNM06LLUW' in component 'STST' has no input element(s)).
+INFO(MSRMSG0166): MSR-Writer: Characteristic table 'SNS06LLSB' in component 'STST' has no input element(s)).
+INFO(MSRMSG0166): MSR-Writer: Characteristic table 'STM04SAUB' in component 'STST' has no input element(s)).
+getBit_unsigned>>U8 (Interface)
+LLRMR>>Impl (Component)
+Proc_20ms
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t0> [0.0,99.9984741210938] := [0.0,124.900817871094] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t0> [0.0,99.9984741210938] := [0.0,124.900817871094] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t0> [0.0,99.9984741210938] := [0.0,124.900817871094] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t0> [0.0,99.9984741210938] := [0.0,224.899291992188] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t1> [0.0,99.9984741210938] := [-50.0,149.996948242188] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t1> [0.0,99.9984741210938] := [0.0,124.900817871094] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t1> [0.0,99.9984741210938] := [0.0,124.900817871094] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t1> [0.0,99.9984741210938] := [0.0,124.900817871094] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t1> [0.0,99.9984741210938] := [0.0,199.996948242188] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t1> [0.0,99.9984741210938] := [0.0,199.996948242188] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t1> [0.0,99.9984741210938] := [0.0,199.996948242188] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t1> [0.0,99.9984741210938] := [0.0,199.996948242188] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t2> [0.0,99.9984741210938] := [0.0,199.215710163116] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t2> [0.0,99.9984741210938] := [0.0,199.996948242188] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dmr_t2> [0.0,99.9984741210938] := [0.0,199.996948242188] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_dnEngFlt> [-12800.0,12700.0] := [-16384.0,16383.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_ic_t2> [0.0,25.599609375] := [-25.599609375,25.599609375] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_ic_t3> [0.0,3276.7] := [0.0,6553.40000152588] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <Accu_dmrdasm_w> [0.0,99.9984741210938] := [-0.38909912109375,99.9984741210938] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <Accu_dmresll_w> [0.0,99.9984741210938] := [-0.38909912109375,99.9984741210938] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <Accu_dmresnw_w> [0.0,99.9984741210938] := [-0.38909912109375,99.9984741210938] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <Accu_dmrestm_w> [0.0,99.9984741210938] := [-0.38909912109375,99.9984741210938] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <Accu_dmresto_w> [0.0,99.9984741210938] := [-0.38909912109375,99.9984741210938] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <Accu_dmresub_w> [0.0,99.9984741210938] := [-0.38909912109375,99.9984741210938] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <ddmrllr_w> [0.0,99.9984741210938] := [-99.9984741210938,99.9984741210938] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <dmresb_w> [0.0,99.9984741210938] := [0.0,199.993896530941] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <dmresb_w> [0.0,99.9984741210938] := [0.0,398.431420326233] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <ducpa> [-100.0,99.21875] := [-99.609375,99.609375] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <in> [0.0,99.9984741210938] := [0.0,199.996948242188] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <LLRMR_facCorrAlti> [0.0,3.984375] := [0.0,3.99993896484375] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <LLRMR_nSetPLoDiff> [-1280.0,1270.0] := [-16384.0,16383.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <LLRMR_tEngCooltDs> [-48.0,143.25] := [-3549.94,3003.56] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <LLRMR_tmst> [-48.0,143.25] := [-3549.94,3003.56] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <LLRMR_tOilSwmp> [-48.0,143.25] := [-3549.94,3003.56] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <LLRMR_TqResvLoc> [0.0,99.9984741210938] := [-3200.0,3324.80316162109] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <LLRMR_uBatt> [0.0,25.599609375] := [-655.36,655.34] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <LLRMR_vVeh> [0.0,318.75] := [-327.68,327.67] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t0> [0,65535] := [0,147390] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t0> [0,65535] := [0,81855] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t0> [0,65535] := [0,81855] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t0> [0,65535] := [0,81855] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t1> [0,65535] := [-32768,98302] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t1> [0,65535] := [0,131070] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t1> [0,65535] := [0,131070] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t1> [0,65535] := [0,131070] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t1> [0,65535] := [0,131070] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t1> [0,65535] := [0,81855] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t1> [0,65535] := [0,81855] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t1> [0,65535] := [0,81855] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t2> [0,65535] := [0,130558] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t2> [0,65535] := [0,131070] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dmr_t2> [0,65535] := [0,131070] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_dnEngFlt> [-128,127] := [-163,163] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_ic_t2> [0,65535] := [-65535,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_ic_t3> [0,32767] := [0,65534] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <Accu_dmrdasm_w> [0,65535] := [-255,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <Accu_dmresll_w> [0,65535] := [-255,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <Accu_dmresnw_w> [0,65535] := [-255,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <Accu_dmrestm_w> [0,65535] := [-255,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <Accu_dmresto_w> [0,65535] := [-255,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <Accu_dmresub_w> [0,65535] := [-255,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <ddmrllr_w> [0,65535] := [-65535,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <dmresb_w> [0,65535] := [0,131068] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <dmresb_w> [0,65535] := [0,261116] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <in> [0,65535] := [0,131070] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <LLRMR_nSetPLoDiff> [-128,127] := [-1638,1638] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <LLRMR_tEngCooltDs> [0,255] := [-4671,4069] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <LLRMR_tmst> [0,255] := [-4671,4069] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <LLRMR_tOilSwmp> [0,255] := [-4671,4069] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <LLRMR_TqResvLoc> [0,65535] := [-2097152,2178943] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <LLRMR_uBatt> [0,65535] := [-1677722,1677671] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <LLRMR_vVeh> [0,255] := [-262,262] (will be limited)
+INFO(IMdl46): reduced assigment without side effects to EMPTY statement
+INFO(IMdl46): reduced assigment without side effects to EMPTY statement
+INFO(IMdl46): reduced assigment without side effects to EMPTY statement
+WARNING(WIle20): optional arithmetic service </<l s16 u8 u8 u16> not found, will use alternative code
+WARNING(WIle20): optional arithmetic service <GETHIGHPART> not found, will use alternative code
+WARNING(WIle20): optional arithmetic service <GETHIGHPART> not found, will use alternative code
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI04LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI04LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI04LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI04LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI04LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI04LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI04LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI08LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI08LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI08LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SMI08LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNM06LLUW"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "SNS06LLSB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "STA04LLUB"
+WARNING(WMdl721): Interpolation potentially performed on a char table without previous search on "STM04SAUB"
+LLRMR>>Impl (Interface)
+LLRMR_13_3_0_1_3_0>>Impl (Interface)
+STST>>Impl (Component)
+process
+INFO(IIa11): Interval (physical) mismatch in assignment to <dns_loc> [-1280.0,1270.0] := [-16384.0,16383.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nmot_w_loc> [0.0,32767.5] := [-16384.0,16383.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <tmot_loc> [-48.0,143.25] := [-3549.94,3003.56] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <dns_loc> [-128,127] := [-1638,1638] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nmot_w_loc> [0,65535] := [-32768,32767] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <tmot_loc> [0,255] := [-4671,4069] (will be limited)
+

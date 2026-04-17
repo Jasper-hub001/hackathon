@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.dtd">
+
+<MSRSW>
+  <CATEGORY>PaVaSt</CATEGORY>
+  <ADMIN-DATA>
+    <LANGUAGE>en</LANGUAGE>
+    <COMPANY-DOC-INFOS>
+      <COMPANY-DOC-INFO>
+        <COMPANY-REF>RB</COMPANY-REF>
+        <SDGS>
+          <SDG GID="RBHead-eASEE-Keywords">
+            <SD GID="Filename">nstst_pavast.xml</SD>
+            <SD GID="Author"></SD>
+            <SD GID="Function">This version is created by migration tool</SD>
+            <SD GID="Domain">SDOM</SD>
+            <SD GID="User">MRO4COB</SD>
+            <SD GID="Date">26.12.2016</SD>
+            <SD GID="Class">TDATA</SD>
+            <SD GID="Name">nstst</SD>
+            <SD GID="Variant">5.1.0</SD>
+            <SD GID="Revision">3</SD>
+            <SD GID="Type">XML</SD>
+            <SD GID="State">AVAILABLE</SD>
+            <SD GID="UniqueName"></SD>
+            <SD GID="Component"></SD>
+            <SD GID="Generated"></SD>
+            <SD GID="FDEF"></SD>
+            <SD GID="History">
+
+5.1.0; 3     26.12.2016 MRO4COB
+  .
+
+5.1.0; 2     05.12.2016 MRO4COB
+  .
+
+5.1.0; 1     06.09.2016 DMH1HC
+  Function Migration
+
+5.1.0; 0     26.08.2016 DMH1HC
+  -
+
+5.0.0; 6     12.08.2015 SAX1COB
+  #AutoGenerateVersionComment(RQ1Only)#
+
+5.0.0; 5     06.07.2015 GEB2FR
+  Dependency on SY_NSTST removed
+
+5.0.0; 4     28.05.2015 ELW2SI
+  #AutoGenerateVersionComment(RQ1Only)#
+  Migration to MDG1
+  rework after review
+
+5.0.0; 3     13.04.2015 JUT2ABT
+  Small docu change - visibility of Break hierarchy
+
+5.0.0; 2     31.03.2015 JUT2ABT
+  Added syc.h #include and pragma
+  Changed NoReIni IMPL to ReIni
+
+5.0.0; 1     30.03.2015 JUT2ABT
+  MDG1 migration TM1
+
+</SD>
+            <SD GID="ASCET-User">mro4cob</SD>
+            <SD GID="ASCET-Date">26.12.2016 11:42</SD>
+            <SD GID="ASCET-Component-Name">NSTST</SD>
+            <SD GID="ASCET-Component-Implementation">IMPL</SD>
+            <SD GID="ASCET-Version/Installation">ASCET V6.2.1 RB-DGS 2.3</SD>
+            <SD GID="ASCET-MSRSW-Writer-Version">V10.9</SD>
+            <SD GID="ASCET-Target">mdg1</SD>
+          </SDG>
+        </SDGS>
+      </COMPANY-DOC-INFO>
+    </COMPANY-DOC-INFOS>
+  </ADMIN-DATA>
+  <SW-SYSTEMS>
+    <SW-SYSTEM>
+      <SHORT-NAME>MEDC17</SHORT-NAME>
+      <SW-DATA-DICTIONARY-SPEC>
+        <SW-UNITS>
+          <SW-UNIT>
+            <SHORT-NAME>Grad_040C</SHORT-NAME>
+            <SW-UNIT-DISPLAY>Grad C</SW-UNIT-DISPLAY>
+            <SI-UNIT>tbd</SI-UNIT>
+          </SW-UNIT>
+          <SW-UNIT>
+            <SHORT-NAME>U_057min</SHORT-NAME>
+            <SW-UNIT-DISPLAY>U/min</SW-UNIT-DISPLAY>
+            <SI-UNIT>tbd</SI-UNIT>
+          </SW-UNIT>
+          <SW-UNIT>
+            <SHORT-NAME>no_sw_unit</SHORT-NAME>
+            <SW-UNIT-DISPLAY></SW-UNIT-DISPLAY>
+            <SI-UNIT>tbd</SI-UNIT>
+          </SW-UNIT>
+        </SW-UNITS>
+        <SW-VARIABLES>
+          <SW-VARIABLE>
+            <SHORT-NAME>dnststmin_msg</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-ADDR-METHOD-REF>MediumNoReIniMsg</SW-ADDR-METHOD-REF>
+              <SW-BASE-TYPE-REF>sint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-CODE-SYNTAX-REF>Msg</SW-CODE-SYNTAX-REF>
+              <SW-COMPU-METHOD-REF>nmot_q10</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC__055128_127</SW-DATA-CONSTR-REF>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+              <SW-VARIABLE-ACCESS-IMPL-POLICY>SELECTABLE</SW-VARIABLE-ACCESS-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>nsmodtst_msg</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-ADDR-METHOD-REF>MediumNoReIniMsg</SW-ADDR-METHOD-REF>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-CODE-SYNTAX-REF>Msg</SW-CODE-SYNTAX-REF>
+              <SW-COMPU-METHOD-REF>OneToOne</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+              <SW-VARIABLE-ACCESS-IMPL-POLICY>SELECTABLE</SW-VARIABLE-ACCESS-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>nsoloffs_msg</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-ADDR-METHOD-REF>MediumNoReIniMsg</SW-ADDR-METHOD-REF>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-CODE-SYNTAX-REF>Msg</SW-CODE-SYNTAX-REF>
+              <SW-COMPU-METHOD-REF>nmot_ub_q10</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+              <SW-VARIABLE-ACCESS-IMPL-POLICY>SELECTABLE</SW-VARIABLE-ACCESS-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>nsoltst_msg</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-ADDR-METHOD-REF>MediumNoReIniMsg</SW-ADDR-METHOD-REF>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-CODE-SYNTAX-REF>Msg</SW-CODE-SYNTAX-REF>
+              <SW-COMPU-METHOD-REF>nmot_q10</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+              <SW-VARIABLE-ACCESS-IMPL-POLICY>SELECTABLE</SW-VARIABLE-ACCESS-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>B_nswo1_msg</SHORT-NAME>
+            <CATEGORY>BIT</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>CILCN_bIdl</SHORT-NAME>
+            <CATEGORY>BIT</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>Gbx_stGearLvrVal</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-COMPU-METHOD-REF>OneToOne</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>I14229Appl_nIdlSpdSet</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-BASE-TYPE-REF>uint16</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-COMPU-METHOD-REF>nmot_uw_q0p25</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_65535</SW-DATA-CONSTR-REF>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>PT_stTraType</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-COMPU-METHOD-REF>OneToOne</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>Tra_numGear</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-BASE-TYPE-REF>sint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-COMPU-METHOD-REF>OneToOne</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC__055128_127</SW-DATA-CONSTR-REF>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+          <SW-VARIABLE>
+            <SHORT-NAME>evtmod_msg</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-COMPU-METHOD-REF>temp_ub_q0p75_o48</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+              <SW-IMPL-POLICY>MESSAGE</SW-IMPL-POLICY>
+            </SW-DATA-DEF-PROPS>
+          </SW-VARIABLE>
+        </SW-VARIABLES>
+        <SW-CALPRMS>
+          <SW-CALPRM>
+            <SHORT-NAME>CILCNNSTST</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-ADDR-METHOD-REF>DataSlow</SW-ADDR-METHOD-REF>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-WRITE</SW-CALIBRATION-ACCESS>
+              <SW-CODE-SYNTAX-REF>Val</SW-CODE-SYNTAX-REF>
+              <SW-COMPU-METHOD-REF>nmot_q10</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+              <SW-RECORD-LAYOUT-REF>RB_Val_Wu8</SW-RECORD-LAYOUT-REF>
+            </SW-DATA-DEF-PROPS>
+          </SW-CALPRM>
+          <SW-CALPRM>
+            <SHORT-NAME>DNEVTMOD</SHORT-NAME>
+            <CATEGORY>CURVE_INDIVIDUAL</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-ADDR-METHOD-REF>DataSlow</SW-ADDR-METHOD-REF>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-WRITE</SW-CALIBRATION-ACCESS>
+              <SW-CALPRM-AXIS-SET>
+                <SW-CALPRM-AXIS>
+                  <SW-AXIS-INDEX>1</SW-AXIS-INDEX>
+                  <SW-AXIS-INDIVIDUAL>
+                    <SW-VARIABLE-REFS>
+                      <SW-VARIABLE-REF>evtmod_msg</SW-VARIABLE-REF>
+                    </SW-VARIABLE-REFS>
+                    <SW-COMPU-METHOD-REF>temp_ub_q0p75_o48</SW-COMPU-METHOD-REF>
+                    <SW-MAX-AXIS-POINTS>8</SW-MAX-AXIS-POINTS>
+                    <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+                  </SW-AXIS-INDIVIDUAL>
+                  <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+                </SW-CALPRM-AXIS>
+              </SW-CALPRM-AXIS-SET>
+              <SW-CODE-SYNTAX-REF>IpoCurve_U8_U8</SW-CODE-SYNTAX-REF>
+              <SW-COMPU-METHOD-REF>nmot_ub_q10</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+              <SW-RECORD-LAYOUT-REF>RB_Curve_U8_U8</SW-RECORD-LAYOUT-REF>
+            </SW-DATA-DEF-PROPS>
+          </SW-CALPRM>
+          <SW-CALPRM>
+            <SHORT-NAME>MODNSTST</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-ADDR-METHOD-REF>DataSlow</SW-ADDR-METHOD-REF>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-WRITE</SW-CALIBRATION-ACCESS>
+              <SW-CODE-SYNTAX-REF>Val</SW-CODE-SYNTAX-REF>
+              <SW-COMPU-METHOD-REF>OneToOne</SW-COMPU-METHOD-REF>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+              <SW-RECORD-LAYOUT-REF>RB_Val_Wu8</SW-RECORD-LAYOUT-REF>
+            </SW-DATA-DEF-PROPS>
+          </SW-CALPRM>
+        </SW-CALPRMS>
+        <SW-SYSTEMCONSTS>
+          <SW-SYSTEMCONST>
+            <SHORT-NAME>SY_AFIMVAR</SHORT-NAME>
+            <CATEGORY>ADJUSTABLE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+            </SW-DATA-DEF-PROPS>
+          </SW-SYSTEMCONST>
+          <SW-SYSTEMCONST>
+            <SHORT-NAME>SY_NSTST</SHORT-NAME>
+            <CATEGORY>ADJUSTABLE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+            </SW-DATA-DEF-PROPS>
+          </SW-SYSTEMCONST>
+          <SW-SYSTEMCONST>
+            <SHORT-NAME>TRA_MT</SHORT-NAME>
+            <CATEGORY>ADJUSTABLE</CATEGORY>
+            <SW-DATA-DEF-PROPS>
+              <SW-BASE-TYPE-REF>uint8</SW-BASE-TYPE-REF>
+              <SW-CALIBRATION-ACCESS>READ-ONLY</SW-CALIBRATION-ACCESS>
+              <SW-DATA-CONSTR-REF>DataConstrC_0_255</SW-DATA-CONSTR-REF>
+            </SW-DATA-DEF-PROPS>
+          </SW-SYSTEMCONST>
+        </SW-SYSTEMCONSTS>
+        <SW-COMPU-METHODS>
+          <SW-COMPU-METHOD>
+            <SHORT-NAME>nmot_q10</SHORT-NAME>
+            <CATEGORY>RAT_FUNC</CATEGORY>
+            <SW-UNIT-REF>no_sw_unit</SW-UNIT-REF>
+            <SW-COMPU-PHYS-TO-INTERNAL>
+              <SW-COMPU-SCALES>
+                <SW-COMPU-SCALE>
+                  <SW-COMPU-RATIONAL-COEFFS>
+                    <SW-COMPU-NUMERATOR>
+                      <VF>0</VF>
+                      <VF>1.0/10.0</VF>
+                    </SW-COMPU-NUMERATOR>
+                    <SW-COMPU-DENOMINATOR>
+                      <VF>1</VF>
+                    </SW-COMPU-DENOMINATOR>
+                  </SW-COMPU-RATIONAL-COEFFS>
+                </SW-COMPU-SCALE>
+              </SW-COMPU-SCALES>
+            </SW-COMPU-PHYS-TO-INTERNAL>
+          </SW-COMPU-METHOD>
+          <SW-COMPU-METHOD>
+            <SHORT-NAME>nmot_ub_q10</SHORT-NAME>
+            <CATEGORY>RAT_FUNC</CATEGORY>
+            <SW-UNIT-REF>U_057min</SW-UNIT-REF>
+            <SW-COMPU-PHYS-TO-INTERNAL>
+              <SW-COMPU-SCALES>
+                <SW-COMPU-SCALE>
+                  <SW-COMPU-RATIONAL-COEFFS>
+                    <SW-COMPU-NUMERATOR>
+                      <VF>0</VF>
+                      <VF>1.0/10.0</VF>
+                    </SW-COMPU-NUMERATOR>
+                    <SW-COMPU-DENOMINATOR>
+                      <VF>1</VF>
+                    </SW-COMPU-DENOMINATOR>
+                  </SW-COMPU-RATIONAL-COEFFS>
+                </SW-COMPU-SCALE>
+              </SW-COMPU-SCALES>
+            </SW-COMPU-PHYS-TO-INTERNAL>
+          </SW-COMPU-METHOD>
+          <SW-COMPU-METHOD>
+            <SHORT-NAME>nmot_uw_q0p25</SHORT-NAME>
+            <CATEGORY>RAT_FUNC</CATEGORY>
+            <SW-UNIT-REF>no_sw_unit</SW-UNIT-REF>
+            <SW-COMPU-PHYS-TO-INTERNAL>
+              <SW-COMPU-SCALES>
+                <SW-COMPU-SCALE>
+                  <SW-COMPU-RATIONAL-COEFFS>
+                    <SW-COMPU-NUMERATOR>
+                      <VF>0</VF>
+                      <VF>4</VF>
+                    </SW-COMPU-NUMERATOR>
+                    <SW-COMPU-DENOMINATOR>
+                      <VF>1</VF>
+                    </SW-COMPU-DENOMINATOR>
+                  </SW-COMPU-RATIONAL-COEFFS>
+                </SW-COMPU-SCALE>
+              </SW-COMPU-SCALES>
+            </SW-COMPU-PHYS-TO-INTERNAL>
+          </SW-COMPU-METHOD>
+          <SW-COMPU-METHOD>
+            <SHORT-NAME>OneToOne</SHORT-NAME>
+            <CATEGORY>RAT_FUNC</CATEGORY>
+            <SW-UNIT-REF>no_sw_unit</SW-UNIT-REF>
+            <SW-COMPU-PHYS-TO-INTERNAL>
+              <SW-COMPU-SCALES>
+                <SW-COMPU-SCALE>
+                  <SW-COMPU-RATIONAL-COEFFS>
+                    <SW-COMPU-NUMERATOR>
+                      <VF>0</VF>
+                      <VF>1</VF>
+                    </SW-COMPU-NUMERATOR>
+                    <SW-COMPU-DENOMINATOR>
+                      <VF>1</VF>
+                    </SW-COMPU-DENOMINATOR>
+                  </SW-COMPU-RATIONAL-COEFFS>
+                </SW-COMPU-SCALE>
+              </SW-COMPU-SCALES>
+            </SW-COMPU-PHYS-TO-INTERNAL>
+          </SW-COMPU-METHOD>
+          <SW-COMPU-METHOD>
+            <SHORT-NAME>temp_ub_q0p75_o48</SHORT-NAME>
+            <CATEGORY>RAT_FUNC</CATEGORY>
+            <SW-UNIT-REF>Grad_040C</SW-UNIT-REF>
+            <SW-COMPU-PHYS-TO-INTERNAL>
+              <SW-COMPU-SCALES>
+                <SW-COMPU-SCALE>
+                  <SW-COMPU-RATIONAL-COEFFS>
+                    <SW-COMPU-NUMERATOR>
+                      <VF>64</VF>
+                      <VF>4.0/3.0</VF>
+                    </SW-COMPU-NUMERATOR>
+                    <SW-COMPU-DENOMINATOR>
+                      <VF>1</VF>
+                    </SW-COMPU-DENOMINATOR>
+                  </SW-COMPU-RATIONAL-COEFFS>
+                </SW-COMPU-SCALE>
+              </SW-COMPU-SCALES>
+            </SW-COMPU-PHYS-TO-INTERNAL>
+          </SW-COMPU-METHOD>
+        </SW-COMPU-METHODS>
+        <SW-DATA-CONSTRS>
+          <SW-DATA-CONSTR>
+            <SHORT-NAME>DataConstrC_0_255</SHORT-NAME>
+            <SW-DATA-CONSTR-RULE>
+              <SW-INTERNAL-CONSTRS>
+                <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
+                <UPPER-LIMIT INTERVAL-TYPE="CLOSED">255</UPPER-LIMIT>
+              </SW-INTERNAL-CONSTRS>
+            </SW-DATA-CONSTR-RULE>
+          </SW-DATA-CONSTR>
+          <SW-DATA-CONSTR>
+            <SHORT-NAME>DataConstrC_0_65535</SHORT-NAME>
+            <SW-DATA-CONSTR-RULE>
+              <SW-INTERNAL-CONSTRS>
+                <LOWER-LIMIT INTERVAL-TYPE="CLOSED">0</LOWER-LIMIT>
+                <UPPER-LIMIT INTERVAL-TYPE="CLOSED">65535</UPPER-LIMIT>
+              </SW-INTERNAL-CONSTRS>
+            </SW-DATA-CONSTR-RULE>
+          </SW-DATA-CONSTR>
+          <SW-DATA-CONSTR>
+            <SHORT-NAME>DataConstrC__055128_127</SHORT-NAME>
+            <SW-DATA-CONSTR-RULE>
+              <SW-INTERNAL-CONSTRS>
+                <LOWER-LIMIT INTERVAL-TYPE="CLOSED">-128</LOWER-LIMIT>
+                <UPPER-LIMIT INTERVAL-TYPE="CLOSED">127</UPPER-LIMIT>
+              </SW-INTERNAL-CONSTRS>
+            </SW-DATA-CONSTR-RULE>
+          </SW-DATA-CONSTR>
+        </SW-DATA-CONSTRS>
+        <SW-SERVICES>
+          <SW-SERVICE>
+            <SHORT-NAME>NSTST_Proc_20ms</SHORT-NAME>
+            <CATEGORY>PROCESS</CATEGORY>
+            <SW-SERVICE-RETURN>
+              <SW-DATA-DEF-PROPS>
+                <SW-BASE-TYPE-REF>void</SW-BASE-TYPE-REF>
+              </SW-DATA-DEF-PROPS>
+            </SW-SERVICE-RETURN>
+            <SW-SERVICE-ARGS>
+              <SW-SERVICE-ARG>
+                <SW-DATA-DEF-PROPS>
+                  <SW-BASE-TYPE-REF>void</SW-BASE-TYPE-REF>
+                </SW-DATA-DEF-PROPS>
+              </SW-SERVICE-ARG>
+            </SW-SERVICE-ARGS>
+            <SW-SERVICE-ACCESSED-ELEMENT-SETS>
+              <SW-SERVICE-ACCESSED-ELEMENT-SET>
+                <SW-ACCESSED-VARIABLES>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>B_nswo1_msg</SW-VARIABLE-REF>
+                    <SW-VARIABLE-USAGE>READ</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>CILCN_bIdl</SW-VARIABLE-REF>
+                    <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0) &amp;&amp; (<SW-SYSTEMCONST-CODED-REF>SY_AFIMVAR</SW-SYSTEMCONST-CODED-REF> == 5))</SW-SYSCOND>
+                    <SW-VARIABLE-USAGE>READ</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>Gbx_stGearLvrVal</SW-VARIABLE-REF>
+                    <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                    <SW-VARIABLE-USAGE>READ</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>I14229Appl_nIdlSpdSet</SW-VARIABLE-REF>
+                    <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                    <SW-VARIABLE-USAGE>READ</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>PT_stTraType</SW-VARIABLE-REF>
+                    <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                    <SW-VARIABLE-USAGE>READ</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>Tra_numGear</SW-VARIABLE-REF>
+                    <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                    <SW-VARIABLE-USAGE>READ</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>dnststmin_msg</SW-VARIABLE-REF>
+                    <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                    <SW-VARIABLE-USAGE>WRITE</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>evtmod_msg</SW-VARIABLE-REF>
+                    <SW-VARIABLE-USAGE>READ</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>nsmodtst_msg</SW-VARIABLE-REF>
+                    <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0) &amp;&amp; (<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> &gt; 1))</SW-SYSCOND>
+                    <SW-VARIABLE-USAGE>WRITE</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>nsoloffs_msg</SW-VARIABLE-REF>
+                    <SW-VARIABLE-USAGE>WRITE</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                  <SW-ACCESSED-VARIABLE>
+                    <SW-VARIABLE-REF>nsoltst_msg</SW-VARIABLE-REF>
+                    <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                    <SW-VARIABLE-USAGE>WRITE</SW-VARIABLE-USAGE>
+                    <SW-VARIABLE-ACCESS-IMPL>OPTIMIZED</SW-VARIABLE-ACCESS-IMPL>
+                  </SW-ACCESSED-VARIABLE>
+                </SW-ACCESSED-VARIABLES>
+              </SW-SERVICE-ACCESSED-ELEMENT-SET>
+            </SW-SERVICE-ACCESSED-ELEMENT-SETS>
+          </SW-SERVICE>
+        </SW-SERVICES>
+      </SW-DATA-DICTIONARY-SPEC>
+      <SW-COMPONENT-SPEC>
+        <SW-COMPONENTS>
+          <SW-FEATURE>
+            <SHORT-NAME>NSTST</SHORT-NAME>
+            <CATEGORY>FCT</CATEGORY>
+            <SW-FEATURE-OWNED-ELEMENTS>
+              <SW-FEATURE-ELEMENTS>
+                <SW-CALPRM-REFS>
+                  <SW-CALPRM-REF-SYSCOND>
+                    <SW-CALPRM-REF>CILCNNSTST</SW-CALPRM-REF>
+                    <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0) &amp;&amp; (<SW-SYSTEMCONST-CODED-REF>SY_AFIMVAR</SW-SYSTEMCONST-CODED-REF> == 5))</SW-SYSCOND>
+                  </SW-CALPRM-REF-SYSCOND>
+                  <SW-CALPRM-REF>DNEVTMOD</SW-CALPRM-REF>
+                  <SW-CALPRM-REF-SYSCOND>
+                    <SW-CALPRM-REF>MODNSTST</SW-CALPRM-REF>
+                    <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0) &amp;&amp; (<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> &gt; 1))</SW-SYSCOND>
+                  </SW-CALPRM-REF-SYSCOND>
+                </SW-CALPRM-REFS>
+                <SW-SERVICE-REFS>
+                  <SW-SERVICE-REF>NSTST_Proc_20ms</SW-SERVICE-REF>
+                </SW-SERVICE-REFS>
+                <SW-VARIABLE-REFS>
+                  <SW-VARIABLE-REF-SYSCOND>
+                    <SW-VARIABLE-REF>dnststmin_msg</SW-VARIABLE-REF>
+                    <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                  </SW-VARIABLE-REF-SYSCOND>
+                  <SW-VARIABLE-REF-SYSCOND>
+                    <SW-VARIABLE-REF>nsmodtst_msg</SW-VARIABLE-REF>
+                    <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0) &amp;&amp; (<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> &gt; 1))</SW-SYSCOND>
+                  </SW-VARIABLE-REF-SYSCOND>
+                  <SW-VARIABLE-REF>nsoloffs_msg</SW-VARIABLE-REF>
+                  <SW-VARIABLE-REF-SYSCOND>
+                    <SW-VARIABLE-REF>nsoltst_msg</SW-VARIABLE-REF>
+                    <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                  </SW-VARIABLE-REF-SYSCOND>
+                </SW-VARIABLE-REFS>
+              </SW-FEATURE-ELEMENTS>
+            </SW-FEATURE-OWNED-ELEMENTS>
+            <SW-FEATURE-INTERFACES>
+              <SW-FEATURE-INTERFACE>
+                <SHORT-NAME>NSTST_Ex</SHORT-NAME>
+                <CATEGORY>EXPORT</CATEGORY>
+                <SW-INTERFACE-EXPORTS>
+                  <SW-INTERFACE-EXPORT>
+                    <SW-INTERFACE-EXPORT-SCOPE>
+                      <SW-INTERFACE-EXPORT-LEVEL>PARENT</SW-INTERFACE-EXPORT-LEVEL>
+                    </SW-INTERFACE-EXPORT-SCOPE>
+                    <SW-FEATURE-ELEMENTS>
+                      <SW-VARIABLE-REFS>
+                        <SW-VARIABLE-REF-SYSCOND>
+                          <SW-VARIABLE-REF>dnststmin_msg</SW-VARIABLE-REF>
+                          <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                        </SW-VARIABLE-REF-SYSCOND>
+                        <SW-VARIABLE-REF-SYSCOND>
+                          <SW-VARIABLE-REF>nsmodtst_msg</SW-VARIABLE-REF>
+                          <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0) &amp;&amp; (<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> &gt; 1))</SW-SYSCOND>
+                        </SW-VARIABLE-REF-SYSCOND>
+                        <SW-VARIABLE-REF>nsoloffs_msg</SW-VARIABLE-REF>
+                        <SW-VARIABLE-REF-SYSCOND>
+                          <SW-VARIABLE-REF>nsoltst_msg</SW-VARIABLE-REF>
+                          <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                        </SW-VARIABLE-REF-SYSCOND>
+                      </SW-VARIABLE-REFS>
+                    </SW-FEATURE-ELEMENTS>
+                  </SW-INTERFACE-EXPORT>
+                </SW-INTERFACE-EXPORTS>
+              </SW-FEATURE-INTERFACE>
+              <SW-FEATURE-INTERFACE>
+                <SHORT-NAME>NSTST_Im</SHORT-NAME>
+                <CATEGORY>IMPORT</CATEGORY>
+                <SW-INTERFACE-IMPORTS>
+                  <SW-INTERFACE-IMPORT>
+                    <SW-FEATURE-ELEMENTS>
+                      <SW-SYSTEMCONST-REFS>
+                        <SW-SYSTEMCONST-REF-SYSCOND>
+                          <SW-SYSTEMCONST-REF>SY_AFIMVAR</SW-SYSTEMCONST-REF>
+                          <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                        </SW-SYSTEMCONST-REF-SYSCOND>
+                        <SW-SYSTEMCONST-REF>SY_NSTST</SW-SYSTEMCONST-REF>
+                        <SW-SYSTEMCONST-REF-SYSCOND>
+                          <SW-SYSTEMCONST-REF>TRA_MT</SW-SYSTEMCONST-REF>
+                          <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                        </SW-SYSTEMCONST-REF-SYSCOND>
+                      </SW-SYSTEMCONST-REFS>
+                      <SW-VARIABLE-REFS>
+                        <SW-VARIABLE-REF>B_nswo1_msg</SW-VARIABLE-REF>
+                        <SW-VARIABLE-REF-SYSCOND>
+                          <SW-VARIABLE-REF>CILCN_bIdl</SW-VARIABLE-REF>
+                          <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0) &amp;&amp; (<SW-SYSTEMCONST-CODED-REF>SY_AFIMVAR</SW-SYSTEMCONST-CODED-REF> == 5))</SW-SYSCOND>
+                        </SW-VARIABLE-REF-SYSCOND>
+                        <SW-VARIABLE-REF-SYSCOND>
+                          <SW-VARIABLE-REF>Gbx_stGearLvrVal</SW-VARIABLE-REF>
+                          <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                        </SW-VARIABLE-REF-SYSCOND>
+                        <SW-VARIABLE-REF-SYSCOND>
+                          <SW-VARIABLE-REF>I14229Appl_nIdlSpdSet</SW-VARIABLE-REF>
+                          <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                        </SW-VARIABLE-REF-SYSCOND>
+                        <SW-VARIABLE-REF-SYSCOND>
+                          <SW-VARIABLE-REF>PT_stTraType</SW-VARIABLE-REF>
+                          <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                        </SW-VARIABLE-REF-SYSCOND>
+                        <SW-VARIABLE-REF-SYSCOND>
+                          <SW-VARIABLE-REF>Tra_numGear</SW-VARIABLE-REF>
+                          <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_NSTST</SW-SYSTEMCONST-CODED-REF> != 0)</SW-SYSCOND>
+                        </SW-VARIABLE-REF-SYSCOND>
+                        <SW-VARIABLE-REF>evtmod_msg</SW-VARIABLE-REF>
+                      </SW-VARIABLE-REFS>
+                    </SW-FEATURE-ELEMENTS>
+                  </SW-INTERFACE-IMPORT>
+                </SW-INTERFACE-IMPORTS>
+              </SW-FEATURE-INTERFACE>
+            </SW-FEATURE-INTERFACES>
+          </SW-FEATURE>
+        </SW-COMPONENTS>
+      </SW-COMPONENT-SPEC>
+      <SW-INSTANCE-SPEC>
+        <SW-INSTANCE-TREE>
+          <SHORT-NAME>NSTST</SHORT-NAME>
+          <CATEGORY>TEST_INIT_VALUES</CATEGORY>
+          <SW-INSTANCE>
+            <SHORT-NAME>CILCNNSTST</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-FEATURE-REF>NSTST</SW-FEATURE-REF>
+            <SW-INSTANCE-PROPS-VARIANTS>
+              <SW-INSTANCE-PROPS-VARIANT>
+                <SW-AXIS-CONTS>
+                  <SW-AXIS-CONT>
+                    <SW-UNIT-REF>no_sw_unit</SW-UNIT-REF>
+                    <SW-AXIS-INDEX>0</SW-AXIS-INDEX>
+                    <SW-VALUES-PHYS>
+                      <V>0.0</V>
+                    </SW-VALUES-PHYS>
+                  </SW-AXIS-CONT>
+                </SW-AXIS-CONTS>
+              </SW-INSTANCE-PROPS-VARIANT>
+            </SW-INSTANCE-PROPS-VARIANTS>
+          </SW-INSTANCE>
+          <SW-INSTANCE>
+            <SHORT-NAME>DNEVTMOD</SHORT-NAME>
+            <CATEGORY>CURVE_INDIVIDUAL</CATEGORY>
+            <SW-FEATURE-REF>NSTST</SW-FEATURE-REF>
+            <SW-INSTANCE-PROPS-VARIANTS>
+              <SW-INSTANCE-PROPS-VARIANT>
+                <SW-AXIS-CONTS>
+                  <SW-AXIS-CONT>
+                    <SW-UNIT-REF>U_057min</SW-UNIT-REF>
+                    <SW-AXIS-INDEX>0</SW-AXIS-INDEX>
+                    <SW-VALUES-PHYS>
+                      <V>0.0</V>
+                      <V>100.0</V>
+                      <V>120.0</V>
+                      <V>430.0</V>
+                      <V>850.0</V>
+                      <V>1280.0</V>
+                      <V>1710.0</V>
+                      <V>2550.0</V>
+                    </SW-VALUES-PHYS>
+                  </SW-AXIS-CONT>
+                  <SW-AXIS-CONT>
+                    <SW-UNIT-REF>Grad_040C</SW-UNIT-REF>
+                    <SW-AXIS-INDEX>1</SW-AXIS-INDEX>
+                    <SW-VALUES-PHYS>
+                      <V>-48.0</V>
+                      <V>-40.5</V>
+                      <V>-39.0</V>
+                      <V>-15.75</V>
+                      <V>15.75</V>
+                      <V>48.0</V>
+                      <V>80.25</V>
+                      <V>143.25</V>
+                    </SW-VALUES-PHYS>
+                  </SW-AXIS-CONT>
+                </SW-AXIS-CONTS>
+              </SW-INSTANCE-PROPS-VARIANT>
+            </SW-INSTANCE-PROPS-VARIANTS>
+          </SW-INSTANCE>
+          <SW-INSTANCE>
+            <SHORT-NAME>MODNSTST</SHORT-NAME>
+            <CATEGORY>VALUE</CATEGORY>
+            <SW-FEATURE-REF>NSTST</SW-FEATURE-REF>
+            <SW-INSTANCE-PROPS-VARIANTS>
+              <SW-INSTANCE-PROPS-VARIANT>
+                <SW-AXIS-CONTS>
+                  <SW-AXIS-CONT>
+                    <SW-UNIT-REF>no_sw_unit</SW-UNIT-REF>
+                    <SW-AXIS-INDEX>0</SW-AXIS-INDEX>
+                    <SW-VALUES-PHYS>
+                      <V>0</V>
+                    </SW-VALUES-PHYS>
+                  </SW-AXIS-CONT>
+                </SW-AXIS-CONTS>
+              </SW-INSTANCE-PROPS-VARIANT>
+            </SW-INSTANCE-PROPS-VARIANTS>
+          </SW-INSTANCE>
+        </SW-INSTANCE-TREE>
+      </SW-INSTANCE-SPEC>
+      <SW-COLLECTION-SPEC>
+        <SW-COLLECTIONS>
+          <SW-COLLECTION>
+            <SHORT-NAME>H_C_FILES</SHORT-NAME>
+            <CATEGORY>PROCOL_COMP</CATEGORY>
+            <SW-COLLECTION-CONT>
+              <SW-FEATURE-REFS>
+                <SW-FEATURE-REF>NSTST</SW-FEATURE-REF>
+              </SW-FEATURE-REFS>
+            </SW-COLLECTION-CONT>
+          </SW-COLLECTION>
+        </SW-COLLECTIONS>
+      </SW-COLLECTION-SPEC>
+    </SW-SYSTEM>
+  </SW-SYSTEMS>
+</MSRSW>

@@ -1,0 +1,450 @@
+<!-- File Generated: 28.04.2025 at 10:21:47 (IST) -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.5 -->
+<!-- Project: DLLRp_8_27_0 -->
+<!-- Target: Generic:MDG1 [V6.4.5-0214] -->
+
+
+Note: The file has been modified with additional information by Bosch Internal tool [ASCETaf v1.1.0]
+
+DLLR_IMPL (SlowNoReIni)
+=======================
+
+  variables
+  =========
+
+    name                      memloc       read        write           message   allow   direct  scope     memory    formula               datatype  min(int)  max(int)  min(phys)  max(phys)           array    display    formula unit    message group
+                                                                       type      direct  access                                                                                                         size     format 
+                                                                                 access                                                                                                                                 
+    ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    AirSys_rChrgCyl           ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_q0p02344          sint16    -32768    32767     -768.0     767.9765625         ---      ---        %    
+    B_anpulser                ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_anpulser_msg            ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_cdllr                   ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_cdllr_msg               ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_cdllrkh                 ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_cdllrkh_msg             ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_clllrcs                 SlowNoReIni  Proc_200ms  Proc_200ms      message   true    true    exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+                                                       Proc_DSM_Clear                                                                                                                                                   
+    B_clllrh                  SlowNoReIni  Proc_200ms  Proc_200ms      message   true    true    exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+                                                       Proc_DSM_Clear                                                                                                                                                   
+    B_clllrkh                 SlowNoReIni  Proc_200ms  Proc_200ms      message   true    true    exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+                                                       Proc_DSM_Clear                                                                                                                                                   
+    B_clllrm                  SlowNoReIni  Proc_200ms  Proc_200ms      message   true    true    exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+                                                       Proc_DSM_Clear                                                                                                                                                   
+    B_dknolu                  ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dkpu                    ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllr                    SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllr_msg                SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrakt                 SlowNoReIni  Proc_100ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrakt_msg             SlowNoReIni  Proc_100ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrcs                  SlowNoReIni              Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrcs_msg              SlowNoReIni              Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrcsa                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrcsa_msg             SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrcsres               SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrcsres_msg           SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrcsrl                SlowNoReIni              Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrcsrl_msg            SlowNoReIni              Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrcum                 SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+                                           Proc_50ms                                                                                                                                                                    
+    B_dllrebd                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrfg                  SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrfg_msg              SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrfgw                 SlowNoReIni              Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrfgw_msg             SlowNoReIni              Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrh                   SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrh_msg               SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrkh                  SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrkh_msg              SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrkha                 SlowNoReIni              Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrkha_msg             SlowNoReIni              Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrm                   SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dllrm_msg               SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dnllcs                  SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dnllcs_msg              SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_dreset                  SlowNoReIni  Proc_100ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+                                           Proc_50ms                                                                                                                                                                    
+    B_dresetcum               SlowNoReIni  Proc_100ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+                                           Proc_50ms                                                                                                                                                                    
+    B_ednllrh                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_ednllrkh                SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_ednllrm                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_edpllrh                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_edpllrkh                SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_edpllrm                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_edsllrcs                SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_edsllrcs_msg            SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_edxllrh                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_edxllrkh                SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_edxllrm                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_ells                    ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_ells_msg                ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_esmnllr                 SlowNoReIni              Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_esmnllr_msg             SlowNoReIni              Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_esmxllr                 SlowNoReIni              Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_esmxllr_msg             SlowNoReIni              Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_esnpllr                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_esnpllrg                SlowNoReIni  Proc_200ms  Proc_50ms       variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_fanfg                   ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_fanfg_msg               ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_hldllrcs                SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_hldllrcs_msg            SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_hldllrh                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_hldllrkh                SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_hldllrm                 SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_ll                      ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_ll_msg                  ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_lldiac                  ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_lldiac_msg              ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_lldiat                  SlowNoReIni              Proc_200ms      variable  ---     ---     exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_lldiat_msg              SlowNoReIni              Proc_200ms      message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_llrilimn                ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_llrilimn_msg            ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_llrilimnbmw             ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_llrilimnbmw_msg         ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_master                  ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_nldg                    ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_nmot                    ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_nswo1                   ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_nswo1_msg               ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_plant                   ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_plant_msg               ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_sa                      ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_sa_msg                  ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_saold                   SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_stend                   ---          Proc_200ms                  variable  ---     ---     imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    CEngDsT_t                 ---          Proc_200ms                  message   ---     false   imported  Volatile  Temp_Cels             sint16    -32768    32767     -3549.94   3003.56             ---      ---        °C    
+    cntcs                     SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        ---    
+    cntdllcs                  SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        ---    
+    cntdllrncs                SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        ---    
+    cntncs                    SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        ---    
+    CoEng_stMai               ---          Proc_200ms                  message   ---     false   imported  Volatile  CoEng_stMai_VERB      uint16    0         65535     0          65535               ---      ---        ---    
+    Com_nEMSpdUnFlt           ---          Proc_200ms                  message   ---     false   imported  Volatile  nmot_sw_q0p5          sint16    -32768    32767     -16384.0   16383.5             ---      ---        U/min    
+    CONCW_stHybGenn           ---          Proc_200ms                  message   ---     false   imported  Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        ---    
+    DLLR_ctReIni              SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        ---    
+    DLLR_dnOTmp               SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  nmot_ub_q10           sint8     -128      127       -1280.0    1270.0              ---      ---        1/min    
+    DLLR_dnUTmp               SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  nmot_ub_q10           sint8     -128      127       -1280.0    1270.0              ---      ---        1/min    
+    DLLR_facSpdErr            SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  fak_sw_b5             sint16    -32768    32767     -5.0       4.99984741210938    ---      ---        -    
+    DLLR_facSpdErrHi          SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  fak_sw_b5             sint16    -32768    32767     -5.0       4.99984741210938    6        ---        -    
+    DLLR_facSysRdr            SlowNoReIni  Proc_200ms  Proc_200ms      message   true    false   exported  Volatile  fak_sw_b5             sint16    -32768    32767     -5.0       4.99984741210938    ---      ---        -    
+    DLLR_flgCatHeatgDfcActv   SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    DLLR_flgCsersDiagDfcActv  SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    DLLR_flgDiagModChg        SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    DLLR_flgHomModDfcActv     SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    DLLR_flgSpdThdExcdd       SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    DLLR_flgWrOkSpdErr        SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    DLLR_flgWrReqd            SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    DLLR_nMaxDif              SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  nmot_ub_q10           sint8     -128      127       -1280.0    1270.0              ---      ---        1/min    
+    DLLR_nrRstArr             SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0          255                 ---      ---        ---    
+    DLLR_nrSpdErrActStcMod    SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint16    0         65535     0.0        65535.0             ---      ---        ---    
+    DLLR_nSetPLoDiff          SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  nmot_sw_q0p5          sint16    -32768    32767     -16384.0   16383.5             ---      ---        U/min    
+    DLLR_ratNrmFltValSpdErr   SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  fak_sw_b5             sint16    -32768    32767     -5.0       4.99984741210938    ---      ---        -    
+    DLLR_rlmdver              SlowNoReIni              Proc_200ms      variable  ---     ---     exported  Volatile  rel_ub_q0p75          uint16    0         133       0.0        99.75               ---      ---        %    
+    DLLR_rlmdver_msg          SlowNoReIni              Proc_200ms      message   true    false   exported  Volatile  rel_ub_q0p75          uint16    0         133       0.0        99.75               ---      ---        %    
+    DLLR_stDiag               SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        ---    
+    DLLR_stDiagOld            SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        ---    
+    DLLR_stStc                SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0          255                 ---      ---        ---    
+    DLLR_stVscIdleCtrlActv    SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    DLLR_tiDebActStcMod       SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  t200msxs_ub_b51       uint8     0         255       0.0        51.0                ---      ---        s    
+    dllr_tmotLoc              SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  temp_ub_q0p75_o48     uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+    DLLR_tqEngR               SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    dllrdasa                  SlowNoReIni              Proc_200ms      variable  ---     ---     exported  Volatile  dez                   uint8     0         255       0          255                 ---      ---        ---    
+    dllrdasa_msg              SlowNoReIni              Proc_200ms      message   true    false   exported  Volatile  dez                   uint8     0         255       0.0        255.0               ---      ---        ---    
+    dmllri_w                  ---          Proc_200ms                  variable  ---     ---     imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    dmllri_w_msg              ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    dmllribmw_w               ---          Proc_200ms                  variable  ---     ---     imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    dmllribmw_w_msg           ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    dnmotactv                 SlowNoReIni  Proc_100ms  Proc_100ms      variable  ---     ---     local     Volatile  nmot_sw_q0p25         sint16    -32768    32767     -8192.0    8191.75             ---      ---        U/min    
+    dns                       ---          Proc_200ms                  variable  ---     ---     imported  Volatile  nmotd_sb_q10          sint8     -128      127       -1280.0    1270.0              ---      ---        1/min    
+    dnsbmw                    ---          Proc_200ms                  variable  ---     ---     imported  Volatile  nmotd_sb_q10          sint8     -128      127       -1280.0    1270.0              ---      ---        1/min    
+    dnsbmw_msg                ---          Proc_200ms                  message   ---     false   imported  Volatile  nmotd_sb_q10          sint8     -128      127       -1280.0    1270.0              ---      ---        1/min    
+    DSM_TripChgFinshd         ---          Proc_200ms                  message   ---     true    imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    ElMGov_bElecDrv           ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    EngStrt_bStrtEnd          ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    Epm_nEng                  ---          Proc_100ms                  message   ---     false   imported  Volatile  EngN                  sint16    -32768    32767     -16384.0   16383.5             ---      ---        rpm    
+                                           Proc_200ms                                                                                                                                                                   
+                                           Proc_50ms                                                                                                                                                                    
+    Epm_stOpMode              ---          Proc_200ms                  message   ---     false   imported  Volatile  Epm_stOpMode_State_t  uint8     0         255       0          255                 ---      ---        ---    
+    Epm_stSpd                 ---          Proc_200ms                  message   ---     false   imported  Volatile  Epm_stSpd_t           uint8     0         255       0          255                 ---      ---        ---    
+    ExhMgT_flgCatHeatgCsers   ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    fho                       ---          Proc_200ms                  variable  ---     ---     imported  Volatile  fak_ub_b4             uint8     0         255       0.0        3.984375            ---      ---        -    
+    GlbDa_stTrqDem            ---          Proc_200ms                  message   ---     false   imported  Volatile  OneToOne              uint16    0         65535     0.0        65535.0             ---      ---        ---    
+    HESrv_stMSid              ---          Proc_200ms                  message   ---     false   imported  Volatile  dez                   uint8     0         255       0.0        255.0               ---      ---        ---    
+    HLSDem_bShrtTrpSpdRmp     ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    HLSDem_nSetPLo            ---          Proc_100ms                  message   ---     false   imported  Volatile  nmot_sw_q0p5          sint16    -32768    32767     -16384.0   16383.5             ---      ---        U/min    
+    HLSDem_nSetPLoDiff        ---          Proc_200ms                  message   ---     false   imported  Volatile  nmot_sw_q0p5          sint16    -32768    32767     -16384.0   16383.5             ---      ---        U/min    
+    HLSDem_nSetPLoDiffEng     ---          Proc_200ms                  message   ---     false   imported  Volatile  nmot_sw_q0p5          sint16    -32768    32767     -16384.0   16383.5             ---      ---        U/min    
+    InjSys_ratFuM             ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_uw_b3072          uint16    0         65535     0.0        3071.953125         ---      ---        %    
+    LIGov_bExtTrqDem          ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    LIGov_bFrzIDiag           ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    LIGov_bInactv             ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    LIGov_trqMax              ---          Proc_200ms                  message   ---     false   imported  Volatile  md_sw_q0p1            sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    LIGov_trqMin              ---          Proc_200ms                  message   ---     false   imported  Volatile  md_sw_q0p1            sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    LIGov_trqPreCtl           ---          Proc_200ms                  message   ---     false   imported  Volatile  md_sw_q0p1            sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    limax_w                   ---          Proc_200ms                  variable  ---     ---     imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    limax_w_msg               ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    limaxbmw_w                ---          Proc_200ms                  variable  ---     ---     imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    limaxbmw_w_msg            ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    limin_w                   ---          Proc_200ms                  variable  ---     ---     imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    limin_w_msg               ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    liminbmw_w                ---          Proc_200ms                  variable  ---     ---     imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    liminbmw_w_msg            ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_sw_b100           sint16    -32768    32767     -100.0     99.9969482421875    ---      ---        %    
+    mdverl_w                  ---          Proc_200ms                  variable  ---     ---     imported  Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    mdverl_w_msg              ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    nllkhbmw_w                ---          Proc_200ms                  variable  ---     ---     imported  Volatile  nmot_uw_q0p25         uint16    0         65535     0.0        16383.75            ---      ---        U/min    
+    nllkhbmw_w_msg            ---          Proc_200ms                  message   ---     false   imported  Volatile  nmot_uw_q0p25         uint16    0         65535     0.0        16383.75            ---      ---        U/min    
+    nmot_w                    ---          Proc_100ms                  variable  ---     ---     imported  Volatile  nmot_uw_q0p25         uint16    0         65535     0.0        16383.75            ---      ---        U/min    
+                                           Proc_200ms                                                                                                                                                                   
+                                           Proc_50ms                                                                                                                                                                    
+    nmotdiff_w                SlowNoReIni  Proc_50ms   Proc_50ms       variable  ---     ---     local     Volatile  nmot_uw_q0p25         sint16    -32768    32767     -8192.0    8191.75             ---      ---        U/min    
+    nmotdifff_w               SlowNoReIni  Proc_50ms   Proc_200ms      variable  ---     ---     local     Volatile  nmot_uw_q0p25         uint16    0         65535     0.0        16383.75            ---      ---        U/min    
+                                                       Proc_50ms                                                                                                                                                        
+    nmotdifq_w                SlowNoReIni  Proc_50ms   Proc_50ms       variable  ---     ---     local     Volatile  nmot_uw_q0p25         uint16    0         65535     0.0        16383.75            ---      ---        U/min    
+    nmotgneg                  SlowNoReIni  Proc_100ms  Proc_100ms      variable  ---     ---     local     Volatile  nmot_sw_q0p25         uint16    0         65535     0.0        16383.75            ---      ---        U/min    
+                                           Proc_200ms  Proc_200ms                                                                                                                                                       
+    nmotgpos                  SlowNoReIni  Proc_100ms  Proc_100ms      variable  ---     ---     local     Volatile  nmot_sw_q0p25         uint16    0         65535     0.0        16383.75            ---      ---        U/min    
+                                           Proc_200ms  Proc_200ms                                                                                                                                                       
+    nmotold_w                 SlowNoReIni  Proc_50ms   Proc_50ms       variable  ---     ---     local     Volatile  nmot_uw_q0p25         uint16    0         65535     0.0        16383.75            ---      ---        U/min    
+    nolddllr                  SlowNoReIni  Proc_100ms  Proc_100ms      variable  ---     ---     local     Volatile  nmot_uw_q0p25         uint16    0         65535     0.0        16383.75            ---      ---        U/min    
+    nsdllrcs                  SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  nmot_ub_q10           uint8     0         255       0.0        2550.0              ---      ---        1/min    
+    nstat                     ---          Proc_100ms                  variable  ---     ---     imported  Volatile  nmot_ub_q10           uint8     0         255       0.0        2550.0              ---      ---        1/min    
+    nstat_w                   ---          Proc_100ms                  variable  ---     ---     imported  Volatile  nmot_sw_q0p25         sint16    -32768    32767     -8192.0    8191.75             ---      ---        U/min    
+    nstat_w_msg               ---          Proc_100ms                  message   ---     false   imported  Volatile  nmot_sw_q0p25         sint16    -32768    32767     -8192.0    8191.75             ---      ---        U/min    
+    nstatdiag                 ---          Proc_200ms                  variable  ---     ---     imported  Volatile  nmot_ub_q10           uint8     0         255       0.0        2550.0              ---      ---        1/min    
+    nstatdiag_msg             ---          Proc_200ms                  message   ---     false   imported  Volatile  nmot_ub_q10           uint8     0         255       0.0        2550.0              ---      ---        1/min    
+    nstatdiag_w               ---          Proc_200ms                  variable  ---     ---     imported  Volatile  nmot_sw_q0p25         sint16    -32768    32767     -8192.0    8191.75             ---      ---        U/min    
+    nstatdiag_w_msg           ---          Proc_200ms                  message   ---     false   imported  Volatile  nmot_sw_q0p25         sint16    -32768    32767     -8192.0    8191.75             ---      ---        U/min    
+    nstatold                  SlowNoReIni  Proc_100ms  Proc_100ms      variable  ---     ---     local     Volatile  nmot_sw_q0p25         sint16    -32768    32767     -8192.0    8191.75             ---      ---        U/min    
+    PEnv_facCorrAlti          ---          Proc_200ms                  message   ---     false   imported  Volatile  fak_uw_b4             uint16    0         65535     0.0        3.99993896484375    ---      ---        -    
+    PT_stTraType              ---          Proc_200ms                  message   ---     false   imported  Volatile  OneToOne              uint8     0         255       0          255                 ---      ---        ---    
+    rl                        ---          Proc_200ms                  variable  ---     ---     imported  Volatile  rel_ub_q0p75          uint8     0         255       0.0        191.25              ---      ---        %    
+    rl_msg                    ---          Proc_200ms                  message   ---     false   imported  Volatile  rel_ub_q0p75          uint8     0         255       0.0        191.25              ---      ---        %    
+    RngMod_trqLos             ---          Proc_200ms                  message   ---     false   imported  Volatile  md_sw_q0p1            sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SpdGov_trqFltDiag         ---          Proc_200ms                  message   ---     false   imported  Volatile  md_sw_q0p1            sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SpdGov_trqFltHyb          ---          Proc_200ms                  message   ---     false   imported  Volatile  md_sw_q0p1            sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SSwM_nEMSpdReq            ---          Proc_200ms                  message   ---     false   imported  Volatile  nmot_sw_q0p5          sint16    -32768    32767     -16384.0   16383.5             ---      ---        U/min    
+    SSwM_stHEVIdlCtlReq       ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    SSwM_stVscIdleCtrlActv    ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    stdllrcs                  SlowNoReIni  Proc_200ms  Proc_200ms      variable  ---     ---     local     Volatile  OneToOne              uint8     0         255       0          255                 ---      ---        ---    
+    SwSABMW_nDesNCrksft       ---          Proc_200ms                  message   ---     false   imported  Volatile  nmot_q1               sint16    -32768    32767     -32768.0   32767.0             ---      ---        U/min    
+    SwSABMW_StCatHt           ---          Proc_200ms                  message   ---     false   imported  Volatile  dez                   uint8     0         255       0.0        255.0               ---      ---        ---    
+    SyC_ctPostDrvLeave        ---          Proc_200ms                  message   ---     false   imported  Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        ---    
+    SyC_stSub                 ---          Proc_100ms                  message   ---     false   imported  Volatile  ExeCon_State_02       uint8     0         255       0          255                 ---      ---        ---    
+                                           Proc_200ms                                                                                                                                                                   
+                                           Proc_50ms                                                                                                                                                                    
+    T15_st                    ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    tans                      ---          Proc_200ms                  variable  ---     ---     imported  Volatile  temp_ub_q0p75_o48     uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+    tans_msg                  ---          Proc_200ms                  message   ---     false   imported  Volatile  temp_ub_q0p75_o48     uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+    ThrVlv_flgLimpModeB1      ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    ThrVlv_flgReqFuCutOffB1   ---          Proc_200ms                  message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    tmot                      ---          Proc_200ms                  variable  ---     ---     imported  Volatile  temp_ub_q0p75_o48     uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+    tnst_w                    ---          Proc_200ms                  variable  ---     ---     imported  Volatile  t10msxs_uw_b655p35    uint16    0         65535     0.0        655.35              ---      ---        s    
+    tnst_w_msg                ---          Proc_200ms                  message   ---     false   imported  Volatile  t10msxs_uw_b655p35    uint16    0         65535     0.0        655.35              ---      ---        s    
+    VehV_v                    ---          Proc_200ms                  message   ---     false   imported  Volatile  vel_q0p01             sint16    -32768    32767     -327.68    327.67              ---      ---        km/h    
+    vfzg                      ---          Proc_200ms                  variable  ---     ---     imported  Volatile  vfzg_ub_q1p25         uint8     0         255       0.0        318.75              ---      ---        km/h    
+
+
+  parameter
+  =========
+
+    name                         memloc    read        scope     formula             datatype    min(int)    max(int)    min(phys)    max(phys)      number of      axis                        interpolation    display        formula unit
+                                                                                                                                                     axis points    source                                       format     
+    -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    CWDLLR                       DataSlow  Proc_100ms  local     dez                 uint8       0           255         0            255            ---            ---                         ---              ---            ---    
+                                           Proc_200ms                                                                                                                                                                       
+    DASA                         DataSlow  Proc_200ms  local     dez                 uint8       0           255         0.0          255.0          ---            ---                         ---              ---            ---    
+    DLLR_nDiagTestOfs_C          DataSlow  Proc_200ms  local     nmot_sw_q0p5        sint16      -32768      32767       -16384.0     16383.5        ---            ---                         ---              ---            U/min    
+    DLLR_nrCatHeatgMaxSpdErr_C   DataSlow  Proc_200ms  local     OneToOne            uint16      0           65535       0            65535          ---            ---                         ---              ---            ---    
+    DLLR_nrCatHeatgMinSpdErr_C   DataSlow  Proc_200ms  local     OneToOne            uint16      0           65535       0            65535          ---            ---                         ---              ---            ---    
+    DLLR_nrHomMaxSpdErr_C        DataSlow  Proc_200ms  local     OneToOne            uint16      0           65535       0            65535          ---            ---                         ---              ---            ---    
+    DLLR_nrHomMinSpdErr_C        DataSlow  Proc_200ms  local     OneToOne            uint16      0           65535       0            65535          ---            ---                         ---              ---            ---    
+    DLLR_nrLeanMaxSpdErr_C       DataSlow  Proc_200ms  local     OneToOne            uint16      0           65535       0            65535          ---            ---                         ---              ---            ---    
+    DLLR_nrLeanMinSpdErr_C       DataSlow  Proc_200ms  local     OneToOne            uint16      0           65535       0            65535          ---            ---                         ---              ---            ---    
+    DLLR_stDiagTest_CW           DataSlow  Proc_200ms  local     OneToOne            uint8       0           255         0            255            ---            ---                         ---              ---            ---    
+    DLLR_swtDiagCum_C            DataSlow  Proc_200ms  local     Identity            bool        0           1           0            1              ---            ---                         ---              ---            ---    
+    DLLR_swtRstCum_C             DataSlow  Proc_50ms   local     Identity            bool        0           1           0            1              ---            ---                         ---              ---            ---    
+    DLLR_ThdnPl_C                DataSlow  Proc_50ms   local     nmot_uw_q0p25       uint16      0           65535       0.0          16383.75       ---            ---                         ---              ---            U/min    
+    DLLRGPO                      DataSlow  Proc_200ms  local     OneToOne            sint8       -128        127         -128         127            ---            ---                         ---              ---            ---    
+    DLLRMCT                      DataSlow  Proc_200ms  local     OneToOne            uint8       0           255         0            255            ---            ---                         ---              ---            ---    
+    DNDLLRCS                     DataSlow  Proc_200ms  local     nmot_ub_q10         uint8       0           255         0.0          2550.0         ---            ---                         ---              ---            1/min    
+    DNDLLRCSW                    DataSlow  Proc_200ms  local     nmot_sw_q0p25       sint16      0           32767       0.0          8191.75        ---            ---                         ---              ---            U/min    
+    DNDLLRO                      DataSlow  Proc_200ms  local     nmotd_sb_q10        sint8       0           127         0.0          1270.0         ---            ---                         ---              ---            1/min    
+    DNDLLROKH                    DataSlow  Proc_200ms  local     nmotd_sb_q10        sint8       0           127         0.0          1270.0         ---            ---                         ---              ---            1/min    
+    DNDLLROKT                    DataSlow  Proc_200ms  local     nmotd_sb_q10        sint8       0           127         0.0          1270.0         ---            ---                         ---              ---            1/min    
+    DNDLLRU                      DataSlow  Proc_200ms  local     nmotd_sb_q10        sint8       -128        0           -1280.0      0.0            ---            ---                         ---              ---            1/min    
+    DNDLLRUKH                    DataSlow  Proc_200ms  local     nmotd_sb_q10        sint8       -128        0           -1280.0      0.0            ---            ---                         ---              ---            1/min    
+    DNDLLRUKT                    DataSlow  Proc_200ms  local     nmotd_sb_q10        sint8       -128        0           -1280.0      0.0            ---            ---                         ---              ---            1/min    
+    DNMOTG                       DataSlow  Proc_100ms  local     nmot_uw_q0p25       sint16      -32768      0           -8192.0      0.0            ---            ---                         ---              ---            U/min    
+    FHDLLR                       DataSlow  Proc_200ms  local     fak_ub_b4           uint8       0           255         0.0          3.984375       ---            ---                         ---              ---            -    
+    KFRLMDVER                    DataSlow  Proc_200ms  local     rel_ub_q0p75        uint16      0           133         0.0          99.75          3,5            DLLR_tqEngR,dllr_tmotLoc    linear           ---,---,---    %    
+    KFRLMDVERKH                  DataSlow  Proc_200ms  local     rel_ub_q0p75        uint16      0           133         0.0          99.75          3,5            DLLR_tqEngR,dllr_tmotLoc    linear           ---,---,---    %    
+    LIGov_bDeactvGovrLimMax_C    DataSlow  Proc_200ms  local     Identity            bool        0           1           0            1              ---            ---                         ---              ---            ---    
+    LIGov_bDeactvGovrLimMin_C    DataSlow  Proc_200ms  local     Identity            bool        0           1           0            1              ---            ---                         ---              ---            ---    
+    LIGov_rChrgCylLos_CUR        DataSlow  Proc_200ms  local     rel_q0p02344        sint16      -32768      32767       -768.0       767.9765625    3              RngMod_trqLos               linear           ---,---        %    
+    LIGov_rChrgCylLosCH_CUR      DataSlow  Proc_200ms  local     rel_q0p02344        sint16      -32768      32767       -768.0       767.9765625    3              RngMod_trqLos               linear           ---,---        %    
+    LIGov_stGlbDaExtTrqDemMsk_C  DataSlow  Proc_200ms  local     OneToOne            uint16      0           65535       0            65535          ---            ---                         ---              ---            ---    
+    LIGov_trqMaxOfs_C            DataSlow  Proc_200ms  local     md_sw_q0p1          sint16      -32768      32767       -3276.8      3276.7         ---            ---                         ---              ---            Nm    
+    LIGov_trqMinOfs_C            DataSlow  Proc_200ms  local     md_sw_q0p1          sint16      -32768      32767       -3276.8      3276.7         ---            ---                         ---              ---            Nm    
+    NMOTGNP                      DataSlow  Proc_200ms  local     nmot_uw_q0p25       uint16      0           65535       0.0          16383.75       ---            ---                         ---              ---            U/min    
+    RKDLLR                       DataSlow  Proc_200ms  local     rel_uw_b3072        uint16      0           65535       0.0          3071.953125    ---            ---                         ---              ---            %    
+    STOLDLLRCS                   DataSlow  Proc_200ms  local     nmot_ub_q10         uint8       0           255         0.0          2550.0         ---            ---                         ---              ---            1/min    
+    TADLLR                       DataSlow  Proc_200ms  local     temp_ub_q0p75_o48   uint8       0           255         -48.0        143.25         ---            ---                         ---              ---            Grad C    
+    TDLLFG1                      DataSlow  Proc_200ms  local     t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLFGKH                     DataSlow  Proc_200ms  local     t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLR                        DataSlow  Proc_200ms  local     t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLRCS                      DataSlow  Proc_200ms  local     t_q0p2              uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLRFA                      DataSlow  Proc_200ms  local     t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLRMN                      DataSlow  Proc_200ms  exported  t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLRMNKH                    DataSlow  Proc_200ms  exported  t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLRMX                      DataSlow  Proc_200ms  exported  t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLRMXKH                    DataSlow  Proc_200ms  exported  t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLRNF                      DataSlow  Proc_200ms  local     t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLRNFKH                    DataSlow  Proc_200ms  local     t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TDLLRNPL                     DataSlow  Proc_50ms   local     t_q0p05             uint16      1           65535       0.05         3276.75        ---            ---                         ---              ---            s    
+    TDLLRPL                      DataSlow  Proc_200ms  local     t200msxs_ub_b51     uint8       0           255         0.0          51.0           ---            ---                         ---              ---            s    
+    TMDLLRKHO                    DataSlow  Proc_200ms  local     temp_ub_q0p75_o48   uint8       0           255         -48.0        143.25         ---            ---                         ---              ---            Grad C    
+    TMDLLRKHU                    DataSlow  Proc_200ms  local     temp_ub_q0p75_o48   uint8       0           255         -48.0        143.25         ---            ---                         ---              ---            Grad C    
+    TMDLLRO                      DataSlow  Proc_200ms  local     temp_ub_q0p75_o48   uint8       0           255         -48.0        143.25         ---            ---                         ---              ---            Grad C    
+    TMDLLRU                      DataSlow  Proc_200ms  local     temp_ub_q0p75_o48   uint8       0           255         -48.0        143.25         ---            ---                         ---              ---            Grad C    
+    TNSTDLLR                     DataSlow  Proc_200ms  local     t10msxs_uw_b655p35  uint16      0           65535       0.0          655.35         ---            ---                         ---              ---            s    
+    TNSTSTKH                     DataSlow  Proc_200ms  local     t10msxs_uw_b655p35  uint16      0           65535       0.0          655.35         ---            ---                         ---              ---            s    
+    VFZGDLLR                     DataSlow  Proc_200ms  local     vfzg_ub_q1p25       uint8       0           255         0.0          318.75         ---            ---                         ---              ---            km/h    
+
+
+  system constants
+  ================
+
+    name                      category    read            scope     formula               datatype    min(int)    max(int)    min(phys)    max(phys)      formula unit
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    CMNPROGTYPE_SC            adjustable  Proc_200ms      imported  Identity              uint8       0           1           0            1              ---    
+    COENG_ST_RUNNING          stable      Proc_200ms      imported  CoEng_stMai_VERB      uint16      0           65535       0            65535          ---    
+    DSM_DEBOUNCE_PERCENT_00   adjustable  Proc_200ms      imported  OneToOne              uint32      0           4294967295  0            4294967295     ---    
+    DSM_DEBOUNCE_PERCENT_100  adjustable  Proc_200ms      imported  OneToOne              uint32      0           4294967295  0            4294967295     ---    
+    DSM_FAULT_PERCENT_00      adjustable  Proc_200ms      imported  OneToOne              uint32      0           4294967295  0            4294967295     ---    
+    DSM_FAULT_PERCENT_100     adjustable  Proc_200ms      imported  OneToOne              uint32      0           4294967295  0            4294967295     ---    
+    DSM_TST_READY             adjustable  Proc_200ms      imported  OneToOne              uint32      0           4294967295  0            4294967295     ---    
+    ECLTYP_SY                 adjustable  Proc_200ms      imported  dez                   uint8       0           255         0            255            ---    
+    ECUNUM_SY                 adjustable  Proc_200ms      imported  dez                   uint8       0           255         0            255            ---    
+    EPM_MODE_BACKUP_CRS       fixed       Proc_200ms      imported  Epm_stOpMode_State_t  uint8       0           255         0            255            ---    
+    EPM_SPD_ZERO              fixed       Proc_200ms      imported  Epm_stSpd_t           uint8       0           255         0            255            ---    
+    HEVTYP_SY                 adjustable  Proc_200ms      imported  dez                   uint8       0           255         0            255            ---    
+    HIGHSTATYENGNRNGRESL_SC   adjustable  Proc_100ms      imported  Identity              uint8       0           1           0            1              ---    
+                                          Proc_200ms                                                                                                  
+    IDLEGOVCUST_SY            adjustable  Proc_200ms      imported  Identity              uint8       0           1           0            1              ---    
+    LAYER_NEMO_SY             adjustable  Proc_200ms      imported  ident                 uint16      0           65535       0.0          65535.0        ---    
+    LIGOV_SEPPRECTL_SY        adjustable  Proc_200ms      imported  Identity              uint8       0           1           0            1              ---    
+    MDG1MSGCNCPT_SC           adjustable  Proc_100ms      imported  Identity              uint8       0           1           0            1              ---    
+                                          Proc_200ms                                                                                                  
+                                          Proc_50ms                                                                                                   
+    SPDCTL_HYB_SC             adjustable  Proc_200ms      imported  Identity              uint8       0           1           0            1              ---    
+    SPDCTL_NSWO1DEFD_SC       adjustable  Proc_200ms      imported  OneToOne              uint16      0           65535       0            65535          ---    
+    SPDCTL_VAR_SY             adjustable  Proc_200ms      imported  dez                   uint8       0           255         0            255            ---    
+    SY_BDE                    adjustable  Proc_200ms      imported  Identity              bool        0           1           0            1              ---    
+                                          Proc_DSM_Clear                                                                                              
+    SY_DFPMFFR                adjustable  Proc_200ms      imported  Identity              uint8       0           1           0            1              ---    
+    SY_DISDPLT                adjustable  Proc_200ms      imported  Identity              bool        0           1           0            1              ---    
+    SY_DLLRNPL                adjustable  Proc_100ms      imported  Identity              bool        0           1           0            1              ---    
+                                          Proc_200ms                                                                                                  
+                                          Proc_50ms                                                                                                   
+                                          Proc_DSM_Clear                                                                                              
+    SY_EGAS                   adjustable  Proc_200ms      imported  Identity              uint8       0           1           0            1              ---    
+    SY_HMM                    adjustable  Proc_200ms      imported  Identity              uint8       0           1           0            1              ---    
+                                          Proc_DSM_Clear                                                                                              
+    SY_HOS                    adjustable  Proc_200ms      imported  Identity              uint8       0           1           0            1              ---    
+                                          Proc_DSM_Clear                                                                                              
+    SY_PTL                    adjustable  Proc_200ms      imported  Identity              bool        0           1           0            1              ---    
+    SY_SCH                    adjustable  Proc_200ms      imported  Identity              uint8       0           1           0            1              ---    
+                                          Proc_DSM_Clear                                                                                              
+    SY_TKAA                   adjustable  Proc_200ms      imported  Identity              bool        0           1           0            1              ---    
+    SYC_DRIVE                 fixed       Proc_100ms      imported  OneToOne              uint8       0           255         0            255            ---    
+                                          Proc_200ms                                                                                                  
+                                          Proc_50ms                                                                                                   
+    SYSDIAG_NROBDOBSVRCFG_SC  adjustable  Proc_200ms      imported  dez                   sint16      -32768      32767       -32768       32767          ---    
+    SYSDIAG_STNRMTYPUP_SC     stable      Proc_200ms      imported  OneToOne              uint8       0           255         0            255            ---    
+    TRATYPE_MT_SY             adjustable  Proc_200ms      imported  OneToOne              uint8       0           255         0            255            ---    
+
+
+  methods
+  =======
+
+    class                  implementation                 method                 componenttype                  memloc-code    called by       memloc-data
+    --------------------------------------------------------------------------------------------------------------------------------------------------------
+    DSM_GETDFCDISBLST      IMPL                           DFCDisblSt             Methodcalls only <full name>   ---            Proc_200ms      ---        
+    DFES_DFCCLRREQUEST     IMPL                           DFES_DFCClrRequest     Methodcalls only <full name>   ---            Proc_DSM_Clear  ---        
+    DSCHED_GETINHIB        IMPL                           DSCHED_getInhib        Methodcalls only <full name>   ---            Proc_200ms      ---        
+    DSCHED_RESETREADY      IMPL                           DSCHED_resetReady      Methodcalls only <full name>   ---            Proc_200ms      ---        
+    DSCHED_SETREADY        IMPL                           DSCHED_setReady        Methodcalls only <full name>   ---            Proc_200ms      ---        
+    DSM_CREATSUSFRZFRM     IMPL                           DSM_CreatSusFrzFrm     Methodcalls only <full name>   ---            Proc_200ms      ---        
+    DSM_DLTSUSFRZFRM       IMPL                           DSM_DltSusFrzFrm       Methodcalls only <full name>   ---            Proc_200ms      ---        
+    DSM_GETDSCPERMISSION   IMPL                           DSM_GetDscPermission   Methodcalls only <full name>   ---            Proc_200ms      ---        
+    DSM_REPCHECK           IMPL                           DSM_RepCheck           Methodcalls only <full name>   ---            Proc_200ms      ---        
+    PARAMUNUSED_LOGIC      U8                             PARAM_UNUSED           Methodcalls only <short name>  ---            Proc_200ms      ---        
+    SYSDIAG_RPRTNRMFLTVAL  IMPL                           SysDiag_RprtNrmFltVal  Public Class                   NoCodemem      Proc_200ms      ---        
+    BITWISEAND             U16                            calc                   Service Routine                ---            Proc_200ms      ---        
+    COUNTER                U8_XRAM_SLOWNOREINI            compute                Service Routine                ---            Proc_200ms      SlowNoReIni
+    EDGEBI                 U8_SLOWNOREINI                 compute                Service Routine                ---            Proc_200ms      SlowNoReIni
+    EDGEFALLING            U8_SLOWNOREINI                 compute                Service Routine                ---            Proc_200ms      SlowNoReIni
+    EDGERISING             U8_XRAM_SLOWNOREINI            compute                Service Routine                ---            Proc_200ms      SlowNoReIni
+    LOWPASST               U16_NMOT_SW_QOP05_SLOWNOREINI  compute                Service Routine                ---            Proc_50ms       SlowNoReIni
+    STOPWATCH              U8_200MS_SLOWNOREINI           compute                Service Routine                ---            Proc_200ms      SlowNoReIni
+    TIMERRETRIGGER         U8_200MS_SLOWNOREINI           compute                Service Routine                ---            Proc_200ms      SlowNoReIni
+    TURNOFFDELAYVARIABLE   U8_200MS_SLOWNOREINI           compute                Service Routine                ---            Proc_200ms      SlowNoReIni
+    TURNONDELAYVARIABLE    U8_200MS_SLOWNOREINI           compute                Service Routine                ---            Proc_200ms      SlowNoReIni
+    GETBIT_UNSIGNED        U8                             getBit                 Service Routine                ---            Proc_100ms      ---        
+                                                                                                                               Proc_200ms                 
+    DSM_DFCTYPETOIDX       IMPL                           idxDFC                 Methodcalls only <full name>   ---            Proc_200ms      ---        
+    CLOSEDINTERVAL         U8_TEMP_UB_Q0P75_O48           out                    Service Routine                ---            Proc_200ms      ---        
+    COUNTER                U8_XRAM_SLOWNOREINI            out                    Service Routine                ---            Proc_200ms      SlowNoReIni
+    EDGEBI                 U8_SLOWNOREINI                 out                    Service Routine                ---            Proc_200ms      SlowNoReIni
+    EDGEFALLING            U8_SLOWNOREINI                 out                    Service Routine                ---            Proc_200ms      SlowNoReIni
+    EDGERISING             U8_XRAM_SLOWNOREINI            out                    Service Routine                ---            Proc_200ms      SlowNoReIni
+    LOWPASST               U16_NMOT_SW_QOP05_SLOWNOREINI  out                    Service Routine                ---            Proc_50ms       SlowNoReIni
+    SRV_MULDIV             S16_SLOWNOREINI                out                    Service Routine                ---            Proc_200ms      ---        
+    STOPWATCH              U8_200MS_SLOWNOREINI           out                    Service Routine                ---            Proc_200ms      SlowNoReIni
+    TIMERRETRIGGER         U8_200MS_SLOWNOREINI           out                    Service Routine                ---            Proc_200ms      SlowNoReIni
+    TURNOFFDELAYVARIABLE   U8_200MS_SLOWNOREINI           out                    Service Routine                ---            Proc_200ms      SlowNoReIni
+    TURNONDELAYVARIABLE    U8_200MS_SLOWNOREINI           out                    Service Routine                ---            Proc_200ms      SlowNoReIni
+    COUNTER                U8_XRAM_SLOWNOREINI            reset                  Service Routine                ---            Proc_200ms      SlowNoReIni
+    LOWPASST               U16_NMOT_SW_QOP05_SLOWNOREINI  reset                  Service Routine                ---            Proc_200ms      SlowNoReIni
+                                                                                                                               Proc_50ms                  
+    STOPWATCH              U8_200MS_SLOWNOREINI           reset                  Service Routine                ---            Proc_200ms      SlowNoReIni
+    TIMERRETRIGGER         U8_200MS_SLOWNOREINI           start                  Service Routine                ---            Proc_200ms      SlowNoReIni
+
+
+  class instances
+  ===============
+
+    instance                    class                  implementation                 calibration
+    ------------------------------------------------------------------------------------------------
+    DLLR_B_dllrimnTONV_I        TurnOnDelayVariable    U8_200MS_SLOWNOREINI           READ-WRITE
+    DLLR_B_llrhearTONV_I        TurnOnDelayVariable    U8_200MS_SLOWNOREINI           READ-WRITE
+    DLLR_B_mnllrTONV_I          TurnOnDelayVariable    U8_200MS_SLOWNOREINI           READ-WRITE
+    DLLR_B_mxllrTONV_I          TurnOnDelayVariable    U8_200MS_SLOWNOREINI           READ-WRITE
+    DLLR_B_npllrTONV_I          TurnOnDelayVariable    U8_200MS_SLOWNOREINI           READ-WRITE
+    DLLR_DebErrSW_I             StopWatch              U8_200MS_SLOWNOREINI           READ-WRITE
+    DLLR_B_dllrhEB_I            EdgeBi                 U8_SLOWNOREINI                 NOT-ACCESSIBLE
+    DLLR_B_dllrkhEB_I           EdgeBi                 U8_SLOWNOREINI                 NOT-ACCESSIBLE
+    DLLR_B_dllrmEB_I            EdgeBi                 U8_SLOWNOREINI                 NOT-ACCESSIBLE
+    DLLR_B_ednllrhER_I          EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_B_ednllrmER_I          EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_B_edpllrhER_I          EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_B_edxllrhER_I          EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_B_edxllrmER_I          EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_B_fanfgTOFFV_I         TurnOffDelayVariable   U8_200MS_SLOWNOREINI           NOT-ACCESSIBLE
+    DLLR_B_llTONV_I             TurnOnDelayVariable    U8_200MS_SLOWNOREINI           NOT-ACCESSIBLE
+    DLLR_BedxllrkhER_I          EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_Csers1ER_I             EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_CsersRls2ER_I          EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_CsersRlsEF_I           EdgeFalling            U8_SLOWNOREINI                 NOT-ACCESSIBLE
+    DLLR_CsersTR_I              TimerRetrigger         U8_200MS_SLOWNOREINI           NOT-ACCESSIBLE
+    DLLR_DeltaYLT_I             LowpassT               U16_NMOT_SW_QOP05_SLOWNOREINI  NOT-ACCESSIBLE
+    DLLR_RprtNrmFltValSpdErr    SysDiag_RprtNrmFltVal  IMPL                           NOT-ACCESSIBLE
+    DLLR_TDLLFGKHTONV_I         TurnOnDelayVariable    U8_200MS_SLOWNOREINI           NOT-ACCESSIBLE
+    DLLR_dasaCTR_I              Counter                U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_ednllrcsER_I           EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_ednllrkhER_I           EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_edpllrkhER_I           EdgeRising             U8_XRAM_SLOWNOREINI            NOT-ACCESSIBLE
+    DLLR_flgMaxErrDecrEdgeEF_I  EdgeFalling            U8_SLOWNOREINI                 NOT-ACCESSIBLE
+    DLLR_flgMinErrDecrEdgeEF_I  EdgeFalling            U8_SLOWNOREINI                 NOT-ACCESSIBLE
+
+

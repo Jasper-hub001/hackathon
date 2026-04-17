@@ -1,0 +1,144 @@
+<!-- Tool: ModelChecker+: 2.3.0 -->
+<!-- ASCET Version: V6.4.5 RB-PSEC 1.5 -->
+<!-- Project: DLLRIRp_8_11_0 -->
+<!-- Predecessor: DLLRIRp_8_10_0_2 -->
+<!-- File Generated: 20.03.2025 at 18:37:04 (IST) -->
+<!-- File Generated: 20.03.2025 at 13:07:04 (UTC) -->
+
+
+------------------------------------------------------------
+ModelChecker+ Options:
+------------------------------------------------------------
+ASLInstanceNamingConvention-(NG106)= TRUE
+AslComponentChecker-(MG322)= TRUE
+BasicBlocksChecker-(MG300)= TRUE
+Bit-(IG108)= TRUE
+ContinuousSequence-(MG306)= TRUE
+DSM-(MG316)= TRUE
+DataInterval-(IG113)= TRUE
+DataTypeChecker-(IG117)= TRUE
+Delay-(IG112)= TRUE
+ETASElementCheck-(MG309)= TRUE
+Edge-(IG110)= TRUE
+ElementUsage-(MG302)= TRUE
+ExtendedInterface-(MG313)= TRUE
+FloatElementNamingConvention-(NG108)= TRUE
+ForbiddenElement-(MG305)= TRUE
+FormulaChecker-(IG104)= TRUE
+FunctionArgumentNamingConvention-(NG104)= TRUE
+Hierarchy-(MG311)= TRUE
+Hysteresis-(IG107)= TRUE
+ImplementationCastNamingConvention-(NG105)= TRUE
+ImplementationType-(IG109)= TRUE
+ImportedScopeChecker-(MG321)= TRUE
+LowPass-Filter-(IG106)= TRUE
+MSRSWDataCheck-(IG114)= TRUE
+Matrix-(MG319)= TRUE
+MeasurementPoint-(MG317)= TRUE
+MemoryLocation-(IG105)= TRUE
+ModuleCheck-(MG310)= TRUE
+ModuleNamingConvention-(NG102)= TRUE
+Multiplexer-(MG301)= TRUE
+NamingConvention-(MG308)= TRUE
+ObsoleteASLClasses-(MG312)= TRUE
+OneDimensionalTable-(IG115)= TRUE
+PageSizeChecker-(MG323)= TRUE
+ProcessLocalVariableNamingConvention-(NG103)= TRUE
+ProcessName-(MG307)= TRUE
+ProjectNamingConvention-(NG101)= TRUE
+ProlongationChecker-(MG324)= TRUE
+ReadWriteCheck-(MG303)= TRUE
+SelfDefinedClassNamingConvention-(NG107)= TRUE
+SystemConstantCheck-(IG116)= TRUE
+TwoDimensionalTable-(IG102)= TRUE
+UnitChecker-(IG101)= TRUE
+UvmChecker-(MG320)= TRUE
+
+
+------------------------------------------------------------
+STATISTICS:
+------------------------------------------------------------
+All                  :37
+Error                :1
+Warning              :4
+Info                 :32
+General Information:0
+Rules Disabled:0
+
+
+------------------------------------------------------------
+R E S U L T
+------------------------------------------------------------
+Error(NG101): Folder "DLLRIR_8_11_0" containing Project must follow the naming convention <<Id>_<Func>>_<Alternative>_<Release>_<Bugfix> or <<Id>_<Func>>_<Alternative>_<Release>_<Bugfix>_<Alternative>_<Release>_<Bugfix>
+Warning(NG101): Project name "DLLRIRp_8_11_0" must follow the naming convention <<Id>_<Func>>p_<Alternative>_<Release>_<Bugfix> or <<Id>_<Func>>p_<Alternative>_<Release>_<Bugfix>_<Alternative>_<Release>_<Bugfix>
+Warning(MG308.1):Name of the parameter "TDLKHNUM" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TDLLRMNUM" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TDLLRNUM" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Info(MG322):Instance DLLRIR_B_dllrcsnumSW_I (StopWatch) is used more than once and has local storing elements.
+Info(MG322):Instance DLLRIR_B_dllrhnumSW_I (StopWatch) is used more than once and has local storing elements.
+Info(MG322):Instance DLLRIR_B_dllrkhnumSW_I (StopWatch) is used more than once and has local storing elements.
+Info(MG322):Instance DLLRIR_B_dllrmnumSW_I (StopWatch) is used more than once and has local storing elements.
+Info(MG300.6):This pattern increases the software complexity due to large nested code blocks. Kindly restructure. SubDiagram: Main/ImpDenInh/NoTorqueDemand
+Info(MG316.2): The name of the FId "FID_BLLRCS" is spelled wrong.Prefix must start with "FId_"
+Info(MG316.2): The name of the FId "FID_BLLRH" is spelled wrong.Prefix must start with "FId_"
+Info(MG316.2): The name of the FId "FID_BLLRKH" is spelled wrong.Prefix must start with "FId_"
+Info(MG316.2): The name of the FId "FID_BLLRM" is spelled wrong.Prefix must start with "FId_"
+Info(MG316.2): The name of the FId "FID_CLLCSV" is spelled wrong.Prefix must start with "FId_"
+Info(MG316.2): The name of the FId "FID_CLLKHV" is spelled wrong.Prefix must start with "FId_"
+Info(MG316.2): The name of the FId "FID_CLLRCSV" is spelled wrong.Prefix must start with "FId_"
+Info(MG316.2): The name of the FId "FID_CLLRHV" is spelled wrong.Prefix must start with "FId_"
+Info(MG316.2): The name of the FId "FID_CLLRHV_1" is spelled wrong.Prefix must start with "FId_"
+Info(MG316.2): The name of the FId "FID_CLLRMV" is spelled wrong.Prefix must start with "FId_"
+Info(MG308.2):Name of hierarchy connector "inner::active" is different to the name of the connected element "_b_dllrhrls/Proc_200ms" SubDiagram: Main/ImpDenInh
+Info(MG308.2):Name of hierarchy connector "inner::active" is different to the name of the connected element "_b_dllrmrls/Proc_200ms" SubDiagram: Main/ImpDenInh
+Info(MG308.2):Name of hierarchy connector "outer::tested" is different to the name of the connected element "_z_tmp/Proc_200ms" SubDiagram: Main/ImpNumCompl
+Info(MG323): The design within the subsystem Main/ImpNumCompl is too large for the page. Please rearrange the design or add a subsystem for a better overview.
+Info(MG323): The design within the subsystem Main/Init is too large for the page. Please rearrange the design or add a subsystem for a better overview.
+Info(MG320):The implementation of DLLRIR_B_dllrcsSW_I (StopWatch) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrcsSW_I:
+> DLLRIR.Main.ImpDenInh.Release_Denom_CSMX
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrcsnumSW_I (StopWatch) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrcsnumSW_I:
+> DLLRIR.Main.ImpNumCompl
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrh2TONV_I (TurnOnDelayVariable) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrh2TONV_I:
+> DLLRIR.Main.ImpDenInh.Release_Denom_HOM
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrhCTR_I (Counter) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrhCTR_I:
+> DLLRIR.Main.ImpDenInh.Release_Denom_HOM
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrhcum10SW_I (StopWatch) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrhcum10SW_I:
+> DLLRIR.Main.ImpDenInh.Release_Denom_HOM
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrhnumSW_I (StopWatch) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrhnumSW_I:
+> DLLRIR.Main.ImpNumCompl
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrkhSW_I (StopWatch) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrkhSW_I:
+> DLLRIR.Main.ImpDenInh.Release_Denom_CSM
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrkhnumSW_I (StopWatch) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrkhnumSW_I:
+> DLLRIR.Main.ImpNumCompl
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrm2TONV_I (TurnOnDelayVariable) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrm2TONV_I:
+> DLLRIR.Main.ImpDenInh.Release_Denom_Lean
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrmCTR_I (Counter) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrmCTR_I:
+> DLLRIR.Main.ImpDenInh.Release_Denom_Lean
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrmcum10SW_I (StopWatch) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrmcum10SW_I:
+> DLLRIR.Main.ImpDenInh.Release_Denom_Lean
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+Info(MG320):The implementation of DLLRIR_B_dllrmnumSW_I (StopWatch) has to be verified with the help of a dynamic test. Occurrences for DLLRIR_B_dllrmnumSW_I:
+> DLLRIR.Main.ImpNumCompl
+> DLLRIR.Main.Init
+> DLLRIR.Main.REINI
+
+###VALIDATION COMPLETED SUCCESSFULLY WITH 1 Errors, 4 Warnings & 32 Infos.

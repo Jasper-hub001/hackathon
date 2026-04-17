@@ -1,0 +1,50 @@
+<!-- File Generated: 20.03.2025 at 14:56:38 -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.5 -->
+<!-- Project: LLRNSTATp_22_3_0_1_3_0 -->
+<!-- Target: Generic:MDG1 -->
+
+C O D E   G E N E R A T I O N
+DSM_FIdType>>Impl (Interface)
+DSM_GetDscPermission>>Impl (Component)
+DSM_GetDscPermission
+INFO(IIa16): Increment/decrement operation on <inc> without limitation
+INFO(IIa16): Increment/decrement operation on <index> without limitation
+DSM_GetDscPermission>>Impl (Interface)
+Code Generation General
+ASCET-SE
+WARNING(CGEN0000): cbe::Componentname: Naming convention for component 'LLRNSTAT' is not correct. Component name (CC) and description of functionality (Func) have to be separated by a '_' to get <CC>_<Func>. Component Header and Message Header will not be included and Code Pragmas will not be generated.
+WARNING(MSRMSG0196): MSR-Writer: Check access of element 'nstateng' in component 'LLRNSTAT:IMPL' failed: Local variable has to be configured as message because it is accessed in more than one process (Proc_10ms,Proc_20ms).
+INFO(MSRMSG0212): MSR-Writer: The message 'nsolbas_msg' in component 'LLRNSTAT' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0214): MSR-Writer: The variable 'sfgArray' in component 'DSM_GetDscPermission' is reconfigured as a message in MSRSW data editor.
+getBit_unsigned>>U8 (Interface)
+getBitU8>>U8 (Interface)
+LLRNSTAT>>Impl (Component)
+Proc_10ms
+Proc_20ms
+INFO(IIa11): Interval (physical) mismatch in assignment to <HLSDem_nSetPLoDiff> [-16384.0,16383.5] := [-32767.5,32767.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nstatsyerr> [0.0,2550.0] := [0.0,327670.0] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nstattmp> [0.0,2550.0] := [-1280.0,3820.0] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nstattmp> [0.0,2550.0] := [0.0,32767.0] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nstattmp> [0.0,2550.0] := [0.0,327670.0] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nstattmp> [0.0,2550.0] := [0.0,327670.0] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nstattmp> [0.0,2550.0] := [0.0,327670.0] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nstattmp> [0.0,2550.0] := [0.0,327670.0] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <nstattmp> [0.0,2550.0] := [0.0,5100.0] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <SpdLoHi_tCEngDsLoc> [-48.0,143.25] := [-3549.94,3003.56] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <HLSDem_nSetPLoDiff> [-32768,32767] := [-65535,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nstatsyerr> [0,255] := [0,32767] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nstattmp> [0,255] := [-128,382] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nstattmp> [0,255] := [0,3276] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nstattmp> [0,255] := [0,32767] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nstattmp> [0,255] := [0,32767] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nstattmp> [0,255] := [0,32767] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nstattmp> [0,255] := [0,32767] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <nstattmp> [0,255] := [0,510] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <SpdLoHi_tCEngDsLoc> [0,255] := [-4671,4069] (will be limited)
+INFO(IMdl623): Operation with reciprocal value behaves differently than before ASCET V6.2
+LLRNSTAT>>Impl (Interface)
+INFO(IMdl624): Init value of reciprocal element is generated differently than before ASCET V6.2
+INFO(IMdl624): Init value of reciprocal element is generated differently than before ASCET V6.2
+INFO(IMdl624): Init value of reciprocal element is generated differently than before ASCET V6.2
+LLRNSTATp_22_3_0_1_3_0>>Impl (Interface)
+

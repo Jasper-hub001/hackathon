@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:ML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.ml.dtd">
+<MSRSW>
+    <!--File is edited by LEA [17-07-2024, 07:20:26]-->
+    <CATEGORY SI="DGS01">Fs</CATEGORY>
+    <ADMIN-DATA>
+        <LANGUAGE>de</LANGUAGE>
+        <USED-LANGUAGES>
+            <L-10 L="de">de</L-10>
+            <L-10 L="en">en</L-10>
+            <L-10 L="fr">fr</L-10>
+            <L-10 L="it">it</L-10>
+        </USED-LANGUAGES>
+        <COMPANY-DOC-INFOS>
+            <COMPANY-DOC-INFO>
+                <COMPANY-REF>RB</COMPANY-REF>
+                <SDGS>
+                    <SDG GID="RBHead-eASEE-Keywords">
+                        <SD GID="pDQI" SI="GREEN">100%</SD>
+                        <SD GID="Filename">nspts_fs.xml</SD>
+                        <SD GID="Author"/>
+                        <SD GID="Function">This version is created by migration tool</SD>
+                        <SD GID="Domain">SDOM</SD>
+                        <SD GID="User">KIRD1KOR</SD>
+                        <SD GID="Date">16.07.2024</SD>
+                        <SD GID="Class">TDOC</SD>
+                        <SD GID="Name">nspts</SD>
+                        <SD GID="Variant">7.2.0</SD>
+                        <SD GID="Revision">0</SD>
+                        <SD GID="Type">XML</SD>
+                        <SD GID="State">AVAILABLE</SD>
+                        <SD GID="UniqueName"/>
+                        <SD GID="Component"/>
+                        <SD GID="Generated"/>
+                        <SD GID="History">
+
+7.2.0; 0     16.07.2024 KIRD1KOR
+  -
+
+7.0.0; 3     29.05.2015 ZUS5WI
+  -TM rework after review
+
+7.0.0; 2     26.02.2015 ZUS5WI
+  -TM Step 2
+
+7.0.0; 1     23.02.2015 ZUS5WI
+  - TM Step 1
+
+7.0.0; 0     20.02.2015 ZUS5WI
+  -TM ASCET version change
+
+5.1.0; 0     11.03.2013 KMA4COB
+  Removal of ac inhibit from cabin heat idle jack up request
+
+5.0.0; 0     10.02.2012 HSU1COB
+  Initial import from Nestor 
+       Object in Nestor : 
+       Domain :ARCUS
+       Class :FKTB
+       Object name :NSPTS
+       Variant :13.20
+       Revision :1
+
+</SD>
+                    </SDG>
+                </SDGS>
+            </COMPANY-DOC-INFO>
+        </COMPANY-DOC-INFOS>
+    </ADMIN-DATA>
+    <SW-SYSTEMS>
+        <SW-SYSTEM>
+            <LONG-NAME>
+                <L-4 L="de">EDC/ME(D)</L-4>
+                <L-4 L="en">EDC/ME(D)</L-4>
+                <L-4 L="fr">EDC/ME(D)</L-4>
+                <L-4 L="it">EDC/ME(D)</L-4>
+            </LONG-NAME>
+            <SHORT-NAME>MEDC17</SHORT-NAME>
+            <SW-COMPONENT-SPEC>
+                <SW-COMPONENTS>
+                    <SW-FEATURE F-ID-CLASS="SW-FEATURE" F-NAMESPACE="CHAPTER DEF-ITEM FIGURE FORMULA PRM SDG STD SW-ADDR-METHOD SW-AXIS-TYPE SW-BASE-TYPE SW-CALPRM SW-CALPRM-PROTOTYPE SW-CLASS SW-CLASS-ATTR-IMPL SW-CLASS-INSTANCE SW-CLASS-PROTOTYPE SW-CODE-SYNTAX SW-COMPU-METHOD SW-DATA-CONSTR SW-FEATURE-INTERFACE SW-FEATURE-VARIANT SW-GENERIC-AXIS-PARAM-TYPE SW-RECORD-LAYOUT SW-SERVICE SW-SERVICE-ARG SW-SERVICE-PROTOTYPE SW-SERVICE-RETURN SW-SYSTEMCONST SW-TEMPLATE SW-UNIT SW-VARIABLE SW-VARIABLE-PROTOTYPE SYNOPSIS TABLE TOPIC XDOC XFILE XREF-TARGET">
+                        <LONG-NAME>
+                            <L-4 L="de">NSPTS</L-4>
+                            <L-4 L="en">NSPTS</L-4>
+                            <L-4 L="fr">NSPTS</L-4>
+                            <L-4 L="it">NSPTS</L-4>
+                        </LONG-NAME>
+                        <SHORT-NAME>NSPTS</SHORT-NAME>
+                        <CATEGORY>FCT</CATEGORY>
+                        <ADMIN-DATA>
+                            <LANGUAGE>de</LANGUAGE>
+                            <USED-LANGUAGES>
+                                <L-10 L="de">de</L-10>
+                                <L-10 L="en">en</L-10>
+                                <L-10 L="fr">fr</L-10>
+                                <L-10 L="it">it</L-10>
+                            </USED-LANGUAGES>
+                        </ADMIN-DATA>
+                        <SW-FEATURE-DEF/>
+                        <SW-FEATURE-DESC>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE" ID="ID38697457703930">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">NSPTS/Main</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>NSPTS.Main</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <VERBATIM ALLOW-BREAK="1" xml:space="preserve">
+                                <L-5 L="de">
+1. Aufgabe der Funktion
+-----------------------
+
+Dieses Modul fordert im Nachstart bei nicht eingelegter Fahrstufe eine Drehzahlanhebung für die Leerlaufdrehzahl an.
+
+2. Aufbau der Funktion
+----------------------
+
+Dieses Modul ist im Aufbau identisch mit den anderen Modulen zur Anforderung einer Erhöhung der Leerlaufsolldrehzahl und
+besitzt die gleichen Schnittstellen (s. %LLRNSUE). Die Anforderung zur Erhöhung der Solldrehzahl wird an die Funktion %LLRNSTAT,
+die die sämtlichen Anforderungen koordiniert und die angeforderte Solldrehzahl filtert, gesendet. Die angeforderte Solldrehzahl
+wird im Normalfall in der Koordination erst beim nächsten TIPIN, also bei aktiven Gasgeben des Fahrers übernommen und zusätzlich
+gefiltert (Art der defaulmäßigen Umsetzung).
+Über eine Bitleiste hat dieses Modul die Möglichkeit, die angeforderte Drehzahlerhöhung unmittelbar (d. h. ohne auf einen TIPIN
+zu warten) sowie eine Deaktivierung des Filters anzufordern.
+
+3. Inhalt der Funktion
+----------------------
+
+Im Nachstart für nicht eingelegte Fahrstufe wird eine Leerlauf-Solldrehzahl durch das Kennfeld <TT TYPE="SW-CALPRM">SpdLoHi_nDesIdleSpdAftStrt_GMAP</TT> oder den Applikationsparameter
+<TT TYPE="SW-CALPRM">SpdLoHi_nIdleSpdAftStrtTDpdt_C</TT>, abhängig von der Zeit nach dem Startende und von der Motortemperatur, vorgegeben. Für den Stop-Start Modus (<TT TYPE="SW-VARIABLE">B_stostamap_msg</TT> oder <TT TYPE="SW-VARIABLE">B_fs_msg</TT>)
+wird dieses Kennfeld durch Null erstetzt. Sobald <TT TYPE="SW-VARIABLE">B_fs_msg</TT> einmal auf TRUE stand bleibt die Umschaltung auf 0 für den gesamten Fahrzyklus aktiv.
+Die angeforderte Drehzahl <TT TYPE="SW-VARIABLE">nsolpts_msg</TT> wird dann an %LLRNSTAT weitergeleitet und wird dort beim nächsten TIPIN übernommen und
+zusätzlich gefiltert.
+
++-----------------------------------+------------------------------+------------------------+
+|              Feature              | Erhöhung unmittelbar wirksam |  Filtern deaktivieren  |
++-----------------------------------+------------------------------+------------------------+
+|             Nachstart             |               -              |           -            |
++-----------------------------------+------------------------------+------------------------+
+</L-5>
+                                <L-5 L="en">
+1. Task of the function
+-----------------------
+The module requires an increase in engine speed for the idle run engine speed after start (post-start).
+
+2. Structure of the function
+----------------------
+This module is identical in structure to other modules for the requirement of an increase in idle run desired engine speed and
+has the same interfaces (see %LLRNSUE). The requirement for the increase of the desired engine speed is sent to the function
+%LLRNSTAT that co-ordinates the entire requirements and the filters the requires desired engine speed.
+The desired engine speed that is required is, in the normal case, taken over in the co-ordination only during the next TIPIN,
+i.e., during active acceleration of the driver and is additionally filtered (Type of the default conversion).
+This module has the possibility via a bit strip to demand the required engine speed increase immediately (i.e., without waiting
+for a TIPIN) as well as a deactivation of the filter.
+
+3. Content of the function
+----------------------
+A desired idle speed is defined for post-start with disengaged gear by the characteristic map <TT TYPE="SW-CALPRM">SpdLoHi_nDesIdleSpdAftStrt_GMAP</TT> or calibration parameter
+<TT TYPE="SW-CALPRM">SpdLoHi_nIdleSpdAftStrtTDpdt_C</TT> depending on engine temperature, ambient temperature and time after start. For the Stop-Start mode (<TT TYPE="SW-VARIABLE">B_stostamap_msg</TT> or <TT TYPE="SW-VARIABLE">B_fs_msg</TT>)
+this map is replaced by a zero.If <TT TYPE="SW-VARIABLE">B_fs_msg</TT> is set to TRUE the map will stay replaced by 0 until the end of the current drive cycle.
+
++-----------------------------------+------------------------------+------------------------+
+|              Feature              | Raise immediately effective  |  Filters deactivated   |
++-----------------------------------+------------------------------+------------------------+
+|          post-start               |               -              |           -            |
++-----------------------------------+------------------------------+------------------------+
+</L-5>
+                                <L-5 L="fr">
+                                    <?xm-replace_text {L-5}?>
+                                </L-5>
+                                <L-5 L="it">
+                                    <?xm-replace_text {L-5}?>
+                                </L-5>
+                            </VERBATIM>
+                            <VERBATIM ALLOW-BREAK="1" xml:space="preserve">
+                                <L-5 L="de">
+Die angeforderte Drehzahl kann über <TT TYPE="SW-CALPRM">SpdLoHi_nDesIdleSpdAftStrt_GMAP</TT> appliziert werden.
+
+SW-ERSTBEDATUNG:
+================
+
+Kennlinien / Kennfelder:
+------------------------
+SpdLoHi_nDesIdleSpdAftStrt_GMAP
+          StNr.                 0          1          2          3          4          5
+          tnst_w_msg            0.00       130.0      260.0 	 390.0  	520.0  	   650.0
+          CEngDsT_tStrt  ---------------------------------------------------------------------
+                A:       -48.0  10.0       50.0       100.0      150.0      200.0      250.0
+                B:       -9.8   300.0      350.0      400.0      450.0      500.0      550.0
+                C:       28.5   600.0      650.0      700.0      750.0      800.0      850.0
+                D:       66.8   900.0      950.0      1000.0     1050.0     1100.0     1150.0
+                E:       105.0  1200.0     1250.0     1300.0     1350.0     1400.0     1500.0
+                F:       143.3  1600.0     1700.0     1800.0     1900.0     2000.0     2550.0
+</L-5>
+                                <L-5 L="en">
+The desired engine speed is defined in <TT TYPE="SW-CALPRM">SpdLoHi_nDesIdleSpdAftStrt_GMAP</TT>.
+
+FIRST CALIBRATION:
+=================
+
+Characteristics / Maps:
+-----------------------
+SpdLoHi_nDesIdleSpdAftStrt_GMAP
+          StNr.                 0          1          2          3          4          5
+          tnst_w_msg            0.00       130.0      260.0 	    390.0  	   520.0  	   650.0
+          CEngDsT_tStrt  ---------------------------------------------------------------------
+                A:       -48.0  10.0       50.0       100.0      150.0      200.0      250.0
+                B:       -9.8   300.0      350.0      400.0      450.0      500.0      550.0
+                C:       28.5   600.0      650.0      700.0      750.0      800.0      850.0
+                D:       66.8   900.0      950.0      1000.0     1050.0     1100.0     1150.0
+                E:       105.0  1200.0     1250.0     1300.0     1350.0     1400.0     1500.0
+                F:       143.3  1600.0     1700.0     1800.0     1900.0     2000.0     2550.0
+</L-5>
+                                <L-5 L="fr">
+                                    <?xm-replace_text {L-5}?>
+                                </L-5>
+                                <L-5 L="it">
+                                    <?xm-replace_text {L-5}?>
+                                </L-5>
+                            </VERBATIM>
+                            <VERBATIM ALLOW-BREAK="1" xml:space="preserve">
+                                <L-5 L="de">
+Bei Integration dieser Funktion muss SY_NSPTS entsprechend zu 1 oder 2 gesetzt werden. Erläuterung bzw. Beispiele sind
+Block FB sowie APP der %LLRNSTAT zu entnehmen.
+
+Quantisierungen
+===============
+
+Imported
++--------------+---------------------+-----------------------+-----------------------------------------+
+|RAM-Zelle     |  physikal. Bereich  |     Quantisierung     | Anmerkungen                             |
++--------------+---------------------+-----------------------+-----------------------------------------+
+|B_nswo1_msg   |  0/1                | 1 Bit                 |                                         |
+|tnst_w_msg    |  0...655.35 s       | 0.01 s     ,16 Bit    |                                         |
++--------------+---------------------+-----------------------+-----------------------------------------+
+
+Exported
++--------------+---------------------+-----------------------+-----------------------------------------+
+|RAM-Zelle     |  physikal. Bereich  |     Quantisierung     | Anmerkungen                             |
++--------------+---------------------+-----------------------+-----------------------------------------+
+|nsolpts_msg   |  0...2550 U/min     | 10 U/min   , 8 Bit    |                                         |
+|tnst_msg      |  0...255 s          | 1 s        , 8 Bit    |                                         |
++--------------+---------------------+-----------------------+-----------------------------------------+
+
++--------------------------------+-------------------+-------------------+---------------------+-------+-----+------+-----------+
+|Parameter                       |   physikalischer  | zulässiger        | Quantisierung       |Umrech.|Anz. |Inter-| Anmerkung |
+|                                |      Bereich      | Wertebereich      |                     |tabelle|Sourc|polat.|           |
++--------------------------------+-------------------+-------------------+---------------------+-------+-----+------+-----------+
+|SpdLoHi_nDesIdleSpdAftStrt_GMAP | 0...2550 U/min    | 0...2550 U/min    | 10 U/min      8 Bit |  n10  | 6,6 | ja   |     -     |
++--------------------------------+-------------------+-------------------+---------------------+-------+-----+------+-----------+
+</L-5>
+                                <L-5 L="en">
+                                    <?xm-replace_text {L-5}?>
+                                </L-5>
+                                <L-5 L="fr">
+                                    <?xm-replace_text {L-5}?>
+                                </L-5>
+                                <L-5 L="it">
+                                    <?xm-replace_text {L-5}?>
+                                </L-5>
+                            </VERBATIM>
+                        </SW-FEATURE-DESC>
+                        <SW-APPLICATION-NOTES/>
+                        <ADD-INFO VIEW="INTERNAL"/>
+                    </SW-FEATURE>
+                </SW-COMPONENTS>
+            </SW-COMPONENT-SPEC>
+        </SW-SYSTEM>
+    </SW-SYSTEMS>
+</MSRSW>

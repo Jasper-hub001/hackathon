@@ -1,0 +1,79 @@
+<!-- File Generated: 31.07.2024 at 10:37:24 -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.4 -->
+<!-- Project: NMAXMDp_3_13_1 -->
+<!-- Target: Generic:MDG1 -->
+
+C O D E   G E N E R A T I O N
+Code Generation General
+ASCET-SE
+WARNING(CGEN0000): cbe::Componentname: Naming convention for component 'NMAXMD' is not correct. Component name (CC) and description of functionality (Func) have to be separated by a '_' to get <CC>_<Func>. Component Header and Message Header will not be included and Code Pragmas will not be generated.
+INFO(MSRMSG0139): MSR-Writer: The MSRSW-Editor entry 'bool' in field 'codesyntax' for element 'Dfftl_bLowRng' in 'NMAXMD' overwrites PaVaSt information. Please make sure this is the desired behaviour.
+INFO(MSRMSG0139): MSR-Writer: The MSRSW-Editor entry 'NRDRVMOD_SC' in field 'xmaxsize' for element 'KFDNMAXH' in 'NMAXMD' overwrites PaVaSt information. Please make sure this is the desired behaviour.
+INFO(MSRMSG0139): MSR-Writer: The MSRSW-Editor entry 'NRDRVMOD_SC' in field 'ymaxsize' for element 'KFDNSOZW' in 'NMAXMD' overwrites PaVaSt information. Please make sure this is the desired behaviour.
+INFO(MSRMSG0139): MSR-Writer: The MSRSW-Editor entry 'NRDRVMOD_SC' in field 'ymaxsize' for element 'KFTNMXLR' in 'NMAXMD' overwrites PaVaSt information. Please make sure this is the desired behaviour.
+INFO(MSRMSG0139): MSR-Writer: The MSRSW-Editor entry 'NRDRVMOD_SC' in field 'ymaxsize' for element 'KFTNMXPR' in 'NMAXMD' overwrites PaVaSt information. Please make sure this is the desired behaviour.
+INFO(MSRMSG0212): MSR-Writer: The message 'kinmx' in component 'NMAXMD' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0214): MSR-Writer: The variable 'kinmx' in component 'NMAXMD' is reconfigured as a message in MSRSW data editor.
+getBit_unsigned>>U8 (Interface)
+NMAXMD>>Impl (Component)
+Proc_100ms
+INFO(IIa11): Interval (physical) mismatch in assignment to <NMAXMD_tiOverSpd> [0.0,6553.5] := [0.1,6553.6] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <NMAXMD_tiOverSpd> [0,65535] := [1,65536] (will be limited)
+Proc_10ms
+INFO(IIa11): Interval (physical) mismatch in assignment to <dmnmxi_w> [0.0,99.9984741210938] := [0.0,799.98779296875] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <dmnmxp_w> [-100.0,99.9969482421875] := [-6375.0,6374.80545043945] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <dnsi_w> [-8192.0,8191.75] := [-16383.75,16383.75] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <EngPrt_trqLimMech> [0.0,3276.7] := [0.0,6527.900390625] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <EngPrt_trqLimMech> [0.0,3276.7] := [0.0,6553.40000152588] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <EngPrt_trqLimMechCtOff> [0.0,3276.7] := [0.0,6553.40000152588] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <EngPrt_trqLimMechLead> [0.0,3276.7] := [0.0,6527.900390625] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <EngPrt_trqLimMechLead> [0.0,3276.7] := [0.0,6553.40000152588] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <fakprot> [0.0,0.99609375] := [0.0,1.9921875] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <high> [0.0,99.9984741210938] := [0.0,51197.6562738419] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <low> [0.0,99.9984741210938] := [0.0,51197.6562738419] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <NMAXMD_ngfil_wloc> [-12800.16384,12799.77321] := [-16384.0,16383.5] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <NMAXMD_nmot_wloc> [0.0,16383.75] := [-16384.0,16383.75] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <NMAXMD_nmotpr_wloc> [0.0,16383.75] := [-65280.835584,81662.593371] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <NMAXMD_nSpdMaxThd> [0.0,16383.75] := [-1073741824.0,16883.75] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <NMAXMD_nSpdMaxThd> [0.0,16383.75] := [0.0,32767.5] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <dmnmxi_w> [0,65535] := [0,524280] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <dmnmxp_w> [-32768,32767] := [-2088960,2088896] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <dnsi_w> [-32768,32767] := [-65535,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <EngPrt_trqLimMech> [0,32767] := [0,65279] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <EngPrt_trqLimMech> [0,32767] := [0,65534] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <EngPrt_trqLimMechCtOff> [0,32767] := [0,65534] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <EngPrt_trqLimMechLead> [0,32767] := [0,65279] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <EngPrt_trqLimMechLead> [0,32767] := [0,65534] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <fakprot> [0,255] := [0,510] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <high> [0,65535] := [0,33552896] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <low> [0,65535] := [0,33552896] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <NMAXMD_ngfil_wloc> [-32768,32767] := [-41943,41942] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <NMAXMD_nmot_wloc> [0,65535] := [-65536,65535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <NMAXMD_nmotpr_wloc> [0,65535] := [-261124,326651] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <NMAXMD_nSpdMaxThd> [0,65535] := [-2147483648,67535] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <NMAXMD_nSpdMaxThd> [0,65535] := [0,131070] (will be limited)
+INFO(IIa31): Arithmetic (rescaling) operation overflows by 1 bits (will be handled by using limit service routine)
+INFO(IIa31): Arithmetic (rescaling) operation overflows by 1 bits (will be handled by using limit service routine)
+INFO(IIa31): Arithmetic (rescaling) operation overflows by 13 bits (will be handled by using limit service routine)
+INFO(IIa31): Arithmetic (rescaling) operation overflows by 16 bits (will be handled by using limit service routine)
+INFO(IIa31): Arithmetic (specified ADD) operation overflows by 2 bits (will be handled by using limit service routine)
+WARNING(WIa12): Interval (physical) mismatch in assignment to <NMAXMD_nsberhyb_wloc> [0.0,16383.75] := [0.0,32767.5] (will NOT be limited)
+INFO(): You may want to change the limitation flags of NMAXMD_nsberhyb_wloc
+WARNING(WIa7): Implementation mismatch of variable <INMAXX> and method argument <mx>
+INFO(): Implementation of INMAXX: uint8[0..255, 64/25*phys + 0]
+INFO(): Implementation of parameter mx: uint16[0..65535, 2048/25*phys + 0]
+WARNING(WIa7): Implementation mismatch of variable <kinmx> and method argument <K>
+INFO(): Implementation of kinmx: uint8[0..255, 32768/625*phys + 0]
+INFO(): Implementation of parameter K: uint16[0..65535, 8388608/625*phys + 0]
+WARNING(WIa7): Implementation mismatch of variable <NMAXMD_relTqIntegIni> and method argument <initValue>
+INFO(): Implementation of NMAXMD_relTqIntegIni: uint16[0..65535, 16384/25*phys + 0]
+INFO(): Implementation of parameter initValue: uint16[0..65535, 2048/25*phys + 0]
+WARNING(WIle20): optional arithmetic service <GETHIGHPART> not found, will use alternative code
+Proc_50ms
+INFO(IIa11): Interval (physical) mismatch in assignment to <nsber> [0.0,16320.0] := [0.0,16383.75] (will be limited)
+WARNING(WIle20): optional arithmetic service <GETHIGHPART> not found, will use alternative code
+Proc_DSM_Clear
+Proc_Ini
+NMAXMD>>Impl (Interface)
+NMAXMDp_3_13_1>>Impl (Interface)
+

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.dtd">
+
+<MSRSW>
+  <CATEGORY>ConfData</CATEGORY>
+  <ADMIN-DATA>
+    <LANGUAGE>en</LANGUAGE>
+    <COMPANY-DOC-INFOS>
+      <COMPANY-DOC-INFO>
+        <COMPANY-REF>RB</COMPANY-REF>
+        <SDGS>
+          <SDG GID="RBHead-eASEE-Keywords">
+            <SD GID="Filename">llrnstat_ascet_confdata.xml</SD>
+            <SD GID="Author"></SD>
+            <SD GID="Function">-</SD>
+            <SD GID="Domain">SDOM</SD>
+            <SD GID="User">QVG1KOR</SD>
+            <SD GID="Date">18.03.2025</SD>
+            <SD GID="Class">CONFDATA</SD>
+            <SD GID="Name">llrnstat_ascet</SD>
+            <SD GID="Variant">22.3.0_1.3.0</SD>
+            <SD GID="Revision">0</SD>
+            <SD GID="Type">XML</SD>
+            <SD GID="State">AVAILABLE</SD>
+            <SD GID="UniqueName"></SD>
+            <SD GID="Component"></SD>
+            <SD GID="Generated"></SD>
+            <SD GID="FDEF"></SD>
+            <SD GID="History">
+
+22.3.0_1.3.0; 0     18.03.2025 QVG1KOR
+  -
+
+22.3.0_1.2.0; 1     07.09.2020 RPS5COB
+  .
+
+22.3.0_1.2.0; 0     05.07.2020 RPS5COB
+  .
+
+22.3.0_1.1.0; 2     24.06.2019 CHC1COB
+  ,
+
+22.3.0_1.1.0; 1     21.06.2019 CHC1COB
+  ,
+
+22.3.0_1.1.0; 0     31.05.2019 CHC1COB
+  RQONE01761822
+
+22.3.0; 1     17.10.2018 ARR6KOR
+  #AutoGenerateVersionComment(RQ1Only)#
+
+22.3.0; 0     28.08.2018 ARR6KOR
+  RQONE01307806 : SpdCtl takeover of 10002968 : Require Separate LIGov_nLimHi Threshold For Catalyst Heating and Warming to P6 project
+
+22.2.0; 2     08.05.2018 MRO4COB
+  .
+
+22.2.0; 1     27.03.2018 MRO4COB
+  ..
+
+</SD>
+            <SD GID="ASCET-User">QVG1KOR</SD>
+            <SD GID="ASCET-Date">20.03.2025 14:56</SD>
+            <SD GID="ASCET-Component-Name">LLRNSTAT</SD>
+            <SD GID="ASCET-Component-Implementation">IMPL</SD>
+            <SD GID="ASCET-Version/Installation">ASCET V6.4.5 RB-PSEC 1.5</SD>
+            <SD GID="ASCET-MSRSW-Writer-Version">V13.12</SD>
+            <SD GID="ASCET-Target">mdg1</SD>
+          </SDG>
+        </SDGS>
+      </COMPANY-DOC-INFO>
+    </COMPANY-DOC-INFOS>
+  </ADMIN-DATA>
+  <SW-SYSTEMS>
+    <SW-SYSTEM>
+      <LONG-NAME>EDC/ME(D)17</LONG-NAME>
+      <SHORT-NAME>MEDC17</SHORT-NAME>
+      <CONF-SPEC>
+        <CONF-ITEMS>
+          <CONF-SOURCE>
+            <SW-FEATURE-REF>LLRNSTAT</SW-FEATURE-REF>
+          </CONF-SOURCE>
+          <CONF-ITEM>
+            <SHORT-NAME>OS</SHORT-NAME>
+            <CONF-RULES-EDITION>1</CONF-RULES-EDITION>
+            <CONF-ITEMS>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <SW-SYSCOND>((<SW-SYSTEMCONST-CODED-REF>HEVTYP_SY</SW-SYSTEMCONST-CODED-REF> &gt; 0) || (<SW-SYSTEMCONST-CODED-REF>CMBENGSLFRUN_SY</SW-SYSTEMCONST-CODED-REF> &gt; 0))</SW-SYSCOND>
+                <VT>LLRNSTAT_Proc_10ms</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>LLRNSTAT_Proc_200ms</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>LLRNSTAT_Proc_20ms</VT>
+              </CONF-ITEM>
+            </CONF-ITEMS>
+          </CONF-ITEM>
+        </CONF-ITEMS>
+      </CONF-SPEC>
+    </SW-SYSTEM>
+  </SW-SYSTEMS>
+  <MATCHING-DCIS>
+    <MATCHING-DCI>
+      <SHORT-LABEL>ConfData</SHORT-LABEL>
+    </MATCHING-DCI>
+  </MATCHING-DCIS>
+</MSRSW>

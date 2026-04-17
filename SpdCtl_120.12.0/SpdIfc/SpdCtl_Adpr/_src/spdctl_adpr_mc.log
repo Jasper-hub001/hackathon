@@ -1,0 +1,66 @@
+<!-- Tool: ModelChecker+: 2.0.0 -->
+<!-- ASCET Version: V6.4.5 RB-PSEC 1.2 -->
+<!-- Project: SpdCtl_Adpr_6_3_0 -->
+<!-- No predecessor - new FC variant -->
+<!-- File Generated: 09.01.2023 at 18:15:44 -->
+
+
+------------------------------------------------------------
+ModelChecker+ Options:
+------------------------------------------------------------
+AslComponentChecker-(MG322)= TRUE
+BasicBlocksChecker-(MG300)= TRUE
+Bit-(IG108)= TRUE
+CommonSubexpressionEliminationChecker-(MG333)= TRUE
+ContinuousSequence-(MG306)= TRUE
+DSM-(MG316)= TRUE
+DataInterval-(IG113)= TRUE
+DataTypeChecker-(IG117)= TRUE
+Delay-(IG112)= TRUE
+ETASElementCheck-(MG309)= TRUE
+Edge-(IG110)= TRUE
+ElementUsage-(MG302)= TRUE
+ExtendedInterface-(MG313)= TRUE
+FlipFlop-(MG315)= TRUE
+ForbiddenElement-(MG305)= TRUE
+FormulaChecker-(IG104)= TRUE
+Hierarchy-(MG311)= TRUE
+Hysteresis-(IG107)= TRUE
+ImplementationType-(IG109)= TRUE
+ImportedScopeChecker-(MG321)= TRUE
+LowPass-Filter-(IG106)= TRUE
+MSRSWDataCheck-(IG114)= TRUE
+Matrix-(MG319)= TRUE
+MeasurementPoint-(MG317)= TRUE
+MemoryLocation-(IG105)= TRUE
+ModuleCheck-(MG310)= TRUE
+Multiplexer-(MG301)= TRUE
+NamingConvention-(MG308)= TRUE
+ObsoleteASLClasses-(MG312)= TRUE
+OneDimensionalTable-(IG115)= TRUE
+PageSizeChecker-(MG323)= TRUE
+ProcessName-(MG307)= TRUE
+ReadWriteCheck-(MG303)= TRUE
+SystemConstantCheck-(IG116)= TRUE
+TwoDimensionalTable-(IG102)= TRUE
+UnitChecker-(IG101)= TRUE
+UvmChecker-(MG320)= TRUE
+
+
+------------------------------------------------------------
+STATISTICS:
+------------------------------------------------------------
+All                  :1
+Error                :0
+Warning              :0
+Info                 :1
+General Information:0
+Rules Disabled:0
+
+
+------------------------------------------------------------
+R E S U L T
+------------------------------------------------------------
+Info(MG308.2):Name of hierarchy connector "inner::SpdGov_st" is different to the name of the connected element "_stActual/Proc_10ms" X=170, Y=1120 SubDiagram: Main/SpdCtl_Adpr
+
+###VALIDATION COMPLETED SUCCESSFULLY WITH 0 Errors, 0 Warnings & 1 Infos.

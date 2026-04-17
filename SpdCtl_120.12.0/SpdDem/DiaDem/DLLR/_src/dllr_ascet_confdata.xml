@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.dtd">
+
+<MSRSW>
+  <CATEGORY>ConfData</CATEGORY>
+  <ADMIN-DATA>
+    <LANGUAGE>en</LANGUAGE>
+    <COMPANY-DOC-INFOS>
+      <COMPANY-DOC-INFO>
+        <COMPANY-REF>RB</COMPANY-REF>
+        <SDGS>
+          <SDG GID="RBHead-eASEE-Keywords">
+            <SD GID="Filename">dllr_ascet_confdata.xml</SD>
+            <SD GID="Author"></SD>
+            <SD GID="Function">-</SD>
+            <SD GID="Domain">SDOM</SD>
+            <SD GID="User">DCO2KOR</SD>
+            <SD GID="Date">28.04.2025</SD>
+            <SD GID="Class">CONFDATA</SD>
+            <SD GID="Name">dllr_ascet</SD>
+            <SD GID="Variant">8.27.0</SD>
+            <SD GID="Revision">1</SD>
+            <SD GID="Type">XML</SD>
+            <SD GID="State">AVAILABLE</SD>
+            <SD GID="UniqueName"></SD>
+            <SD GID="Component"></SD>
+            <SD GID="Generated"></SD>
+            <SD GID="FDEF"></SD>
+            <SD GID="History">
+
+8.27.0; 1     28.04.2025 DCO2KOR
+  -
+
+8.27.0; 0     16.04.2025 DCO2KOR
+  -
+
+8.26.0; 1     18.11.2022 QVL1KOR
+  -
+
+8.26.0; 0     15.11.2022 QVL1KOR
+  -
+
+8.25.0; 0     12.11.2020 TDS1KOR
+  #AutoGenerateVersionComment(RQ1Only)#
+
+8.24.0; 0     01.06.2020 JJO1KOR
+  .
+
+8.23.0; 1     14.03.2019 MEH3WI
+  checkin after rework because of review
+
+8.23.0; 0     11.01.2019 USB83WI
+  Ready for review
+
+8.22.0; 0     26.11.2018 USB83WI
+  To continue develpoment
+
+8.21.0; 1     20.04.2017 MWS2SI
+  -
+
+</SD>
+            <SD GID="ASCET-User">DCO2KOR</SD>
+            <SD GID="ASCET-Date">28.04.2025 10:21</SD>
+            <SD GID="ASCET-Component-Name">DLLR</SD>
+            <SD GID="ASCET-Component-Implementation">IMPL</SD>
+            <SD GID="ASCET-Version/Installation">ASCET V6.4.5 RB-PSEC 1.5</SD>
+            <SD GID="ASCET-MSRSW-Writer-Version">V13.12</SD>
+            <SD GID="ASCET-Target">mdg1</SD>
+          </SDG>
+        </SDGS>
+      </COMPANY-DOC-INFO>
+    </COMPANY-DOC-INFOS>
+  </ADMIN-DATA>
+  <SW-SYSTEMS>
+    <SW-SYSTEM>
+      <LONG-NAME>EDC/ME(D)17</LONG-NAME>
+      <SHORT-NAME>MEDC17</SHORT-NAME>
+      <CONF-SPEC>
+        <CONF-ITEMS>
+          <CONF-SOURCE>
+            <SW-FEATURE-REF>DLLR</SW-FEATURE-REF>
+          </CONF-SOURCE>
+          <CONF-ITEM>
+            <SHORT-NAME>OS</SHORT-NAME>
+            <CONF-RULES-EDITION>1</CONF-RULES-EDITION>
+            <CONF-ITEMS>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_DLLRNPL</SW-SYSTEMCONST-CODED-REF>)</SW-SYSCOND>
+                <VT>DLLR_Proc_100ms</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>DLLR_Proc_200ms</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SY_DLLRNPL</SW-SYSTEMCONST-CODED-REF>)</SW-SYSCOND>
+                <VT>DLLR_Proc_50ms</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>DLLR_Proc_DSM_Clear</VT>
+              </CONF-ITEM>
+            </CONF-ITEMS>
+          </CONF-ITEM>
+        </CONF-ITEMS>
+      </CONF-SPEC>
+    </SW-SYSTEM>
+  </SW-SYSTEMS>
+  <MATCHING-DCIS>
+    <MATCHING-DCI>
+      <SHORT-LABEL>ConfData</SHORT-LABEL>
+    </MATCHING-DCI>
+  </MATCHING-DCIS>
+</MSRSW>

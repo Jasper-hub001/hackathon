@@ -1,0 +1,451 @@
+@startuml SpdCtl_120_12_0_flowcharts
+title SpdCtl_120.12.0 - Functional Logic Flowcharts
+
+skinparam activityStyle uml2
+skinparam shadowing false
+skinparam defaultTextAlignment left
+skinparam ArrowColor #2C3E50
+skinparam ActivityBackgroundColor #ECF0F1
+skinparam ActivityBorderColor #34495E
+
+partition "DLLR - SpdDem Module" {
+  note right
+    **Module Purpose:**
+    Drag Limit Load Reserve - manages speed reserve and engine drag limiting
+  end note
+  start
+  :Check Operating Mode and System State;
+  note right
+    **Purpose:** Ensures system is in correct mode before executing control logic
+    **Validation Checks:**
+    • SyC_stSub ≠ SYC_DRIVE
+      (System not in normal driving mode)
+  end note
+  if (System State Valid?) then (yes)
+    :Continue to execute module logic;
+    note right
+      **What happens when proceeding:**
+      • Execute reset/initialization checks
+      • Perform control calculations
+      • Update output variables
+      • Interface with other modules
+      • Provide control signals/values
+      ---
+      This means the function continues
+      to the next flowchart steps below
+    end note
+  else (no)
+    :Exit function immediately - No processing;
+    note right
+      **What happens:**
+      • Function returns without executing any logic
+      • All variables retain their previous values
+      • No calculations or updates performed
+      **Why:** Safety mechanism - control logic only
+      runs when vehicle is in active DRIVE mode
+    end note
+  endif
+  if (Reset/Initialization Required?) then (yes)
+    :Reset module to safe state;
+    note right
+      **Why:** Resets control parameters when system restarts or conditions change (e.g., drive mode exit)
+      ---
+      **Actions performed:**
+      • Set control variables to zero/safe defaults
+      • Clear accumulated values and counters
+      • Reset filters and delay timers
+      • Prepare for fresh calculation cycle
+      ---
+      **Trigger Conditions:**
+      • B_dreset
+        B_dreset (Reset flag/trigger)
+      • B_dresetcum
+        B_dresetcum (Reset flag/trigger)
+    end note
+  else (no)
+    :Continue with normal control operation;
+    note right
+      **What this means:**
+      • No reset is needed
+      • Use existing variable values
+      • Continue to next calculation step
+      • Maintains continuity from previous cycle
+    end note
+  endif
+  :Calculate DLLR Control Parameters;
+  note right
+    **Functional Purpose:**
+    Calculates engine drag limits and speed reserves to prevent engine over-speed and maintain smooth speed transitions
+    ---
+    **Key Output Variables:**
+    • dnmotactv (Engine/motor speed)
+    • dnmotactv (Engine/motor speed)
+    • dnmotactv (Engine/motor speed)
+    • dnmotactv (Engine/motor speed)
+    • nolddllr
+    ---
+    **Processing Details:**
+    Operations: 9 multiply + 10 add + 16 subtract + 30 limit/range check
+    ---
+    **What this means:**
+    • Multiply: Scale values (e.g., convert units, apply gains)
+    • Divide: Normalize or calculate ratios
+    • Add/Subtract: Compute differences, errors, corrections
+    • Limit checks: Prevent out-of-range values (safety)
+  end note
+  :Speed Control Processing;
+  note right
+    **Purpose:** Monitor and regulate engine/motor
+    rotation speed to maintain target values
+    ---
+    **Key Parameters Processed:**
+    • dnmotactv (Engine/motor speed)
+    • dnmotactv (Engine/motor speed)
+    • dnmotactv (Engine/motor speed)
+    ---
+    **Example Operations:**
+    • Calculate speed difference (actual vs target)
+    • Apply filters to remove noise
+    • Determine control corrections needed
+  end note
+  stop
+}
+
+partition "DLLRIR - SpdDem Module" {
+  note right
+    **Module Purpose:**
+    Drag Limit Re-initialization - handles reset and initialization of drag limit
+  end note
+  start
+  :Initialize module variables and state;
+  note right
+    Functions: DLLRIR_Proc_Ini
+  end note
+  :Check Operating Mode and System State;
+  note right
+    **Purpose:** Ensures system is in correct mode before executing control logic
+    **Validation Checks:**
+    • SyC_stSub ≠ SYC_DRIVE
+      (System not in normal driving mode)
+  end note
+  if (System State Valid?) then (yes)
+    :Continue to execute module logic;
+    note right
+      **What happens when proceeding:**
+      • Execute reset/initialization checks
+      • Perform control calculations
+      • Update output variables
+      • Interface with other modules
+      • Provide control signals/values
+      ---
+      This means the function continues
+      to the next flowchart steps below
+    end note
+  else (no)
+    :Exit function immediately - No processing;
+    note right
+      **What happens:**
+      • Function returns without executing any logic
+      • All variables retain their previous values
+      • No calculations or updates performed
+      **Why:** Safety mechanism - control logic only
+      runs when vehicle is in active DRIVE mode
+    end note
+  endif
+  stop
+}
+
+partition "LLRMR - SpdIfc Module" {
+  note right
+    **Module Purpose:**
+    Load Limit Reserve Manager - manages torque reserve for longitudinal control
+  end note
+  start
+  :Calculate LLRMR Control Parameters;
+  note right
+    **Functional Purpose:**
+    Calculates longitudinal torque reserves needed for vehicle acceleration and speed control
+    ---
+    **Key Output Variables:**
+    • LLRMR_tEngCooltDs (Temperature)
+    • LLRMR_vVeh
+    • LLRMR_tmst (State/status)
+    • LLRMR_TqResvFsLoc (Torque reserve)
+    • LLRMR_TqResvFsLoc (Torque reserve)
+    ---
+    **Processing Details:**
+    Operations: 4 multiply + 7 divide + 16 add + 11 subtract + 32 limit/range check
+    ---
+    **What this means:**
+    • Multiply: Scale values (e.g., convert units, apply gains)
+    • Divide: Normalize or calculate ratios
+    • Add/Subtract: Compute differences, errors, corrections
+    • Limit checks: Prevent out-of-range values (safety)
+  end note
+  :Interface with other modules/functions;
+  note right
+    **Purpose:** Exchange data and coordinate
+    with other control modules
+    ---
+    **Function Calls:**
+    • LLRMR_LgtMtn_Y_Ax_Search()
+      → Lookup calibration data from tables/maps
+    • LLRMR_rl_X_Ax_Search()
+      → Lookup calibration data from tables/maps
+    ---
+    **Connected Modules:** LLRMR
+    **Data Flow:**
+    Input: Read sensor values, calibration tables
+    Output: Provide calculated results to other modules
+  end note
+  :Speed Control Processing;
+  note right
+    **Purpose:** Monitor and regulate engine/motor
+    rotation speed to maintain target values
+    ---
+    **Key Parameters Processed:**
+    • _dnEngFlt (Engine/motor speed)
+    ---
+    **Example Operations:**
+    • Calculate speed difference (actual vs target)
+    • Apply filters to remove noise
+    • Determine control corrections needed
+  end note
+  :Torque Control Processing;
+  note right
+    **Purpose:** Calculate and reserve engine torque
+    needed for vehicle acceleration and control
+    ---
+    **Key Parameters Processed:**
+    • SpdGov_tqResvLgtCtrl (Torque reserve)
+    • SpdGov_tqResvLgtCtrl (Torque reserve)
+    • LLRMR_TqResvFsLoc (Torque reserve)
+    ---
+    **Example Operations:**
+    • Calculate available torque reserve
+    • Apply limits based on operating conditions
+    • Provide reserve for quick acceleration
+  end note
+  stop
+}
+
+partition "SpdCtl_Adpr - SpdIfc Module" {
+  note right
+    **Module Purpose:**
+    Speed Control Adapter - interfaces between speed control and other systems
+  end note
+  start
+  :Initialize module variables and state;
+  note right
+    Functions: SpdCtl_Adpr_Proc_Ini
+  end note
+  :Calculate SpdCtl_Adpr Control Parameters;
+  note right
+    **Functional Purpose:**
+    Converts and adapts speed control signals between different control units
+    ---
+    **Key Output Variables:**
+    • SpdGov_trqResvRel (Torque reserve)
+    • LIGov_nDiff
+    • nstat_w_msg (Engine/motor speed)
+    • dn_w_msg
+    • SpdCtl_nDiffCnvnVal
+    ---
+    **Processing Details:**
+    Operations: 2 multiply + 2 divide + 2 subtract + 6 limit/range check
+    ---
+    **What this means:**
+    • Multiply: Scale values (e.g., convert units, apply gains)
+    • Divide: Normalize or calculate ratios
+    • Add/Subtract: Compute differences, errors, corrections
+    • Limit checks: Prevent out-of-range values (safety)
+  end note
+  :Interface with other modules/functions;
+  note right
+    **Purpose:** Exchange data and coordinate
+    with other control modules
+    ---
+    **Function Calls:**
+    • SMI04LLUB_Search()
+      → Lookup calibration data from tables/maps
+    • SMI08LLUB_Search()
+      → Lookup calibration data from tables/maps
+    • SNS06LLSB_Search()
+      → Lookup calibration data from tables/maps
+    • STA04LLUB_Search()
+      → Lookup calibration data from tables/maps
+    • STM04SAUB_Search()
+      → Lookup calibration data from tables/maps
+    ---
+    **Connected Modules:** STM04SAUB, SMI08LLUB, SMI04LLUB, STA04LLUB, SNS06LLSB
+    **Data Flow:**
+    Input: Read sensor values, calibration tables
+    Output: Provide calculated results to other modules
+  end note
+  :Torque Control Processing;
+  note right
+    **Purpose:** Calculate and reserve engine torque
+    needed for vehicle acceleration and control
+    ---
+    **Key Parameters Processed:**
+    • SpdGov_trqResvRel (Torque reserve)
+    • LIGov_bExtTrqDem (Torque value)
+    • SpdGov_trqFlt (Filtered torque)
+    ---
+    **Example Operations:**
+    • Calculate available torque reserve
+    • Apply limits based on operating conditions
+    • Provide reserve for quick acceleration
+  end note
+  stop
+}
+
+partition "NMAXMD - SpdLeg Module" {
+  note right
+    **Module Purpose:**
+    N-Maximum Management - monitors and manages maximum engine speed protection
+  end note
+  start
+  :Initialize module variables and state;
+  note right
+    Functions: NMAXMD_Proc_Ini
+  end note
+  :Calculate NMAXMD Control Parameters;
+  note right
+    **Functional Purpose:**
+    Monitors engine speed and triggers protection mechanisms if maximum speed is exceeded
+    ---
+    **Key Output Variables:**
+    • NMAXMD_tiOverSpd (Limit/threshold)
+    ---
+    **Processing Details:**
+    Operations: 1 add + 1 limit/range check
+    ---
+    **What this means:**
+    • Multiply: Scale values (e.g., convert units, apply gains)
+    • Divide: Normalize or calculate ratios
+    • Add/Subtract: Compute differences, errors, corrections
+    • Limit checks: Prevent out-of-range values (safety)
+  end note
+  :Interface with other modules/functions;
+  note right
+    **Purpose:** Exchange data and coordinate
+    with other control modules
+    ---
+    **Function Calls:**
+    • EEPROM_WRITE_IMPL_write_NMAXMD_bOverSpd()
+      → Store data to non-volatile memory
+    • EEPROM_WRITE_IMPL_write_NMAXMD_bOverSpd()
+      → Store data to non-volatile memory
+    ---
+    **Connected Modules:** EEPROM
+    **Data Flow:**
+    Input: Read sensor values, calibration tables
+    Output: Provide calculated results to other modules
+  end note
+  stop
+}
+
+partition "NSTST - SpdLoHi Module" {
+  note right
+    **Module Purpose:**
+    N-Static Target Speed - manages static target speed setpoints
+  end note
+  start
+  :Calculate NSTST Control Parameters;
+  note right
+    **Functional Purpose:**
+    Determines target idle speed based on engine temperature and operating conditions
+    ---
+    **Key Output Variables:**
+    • nsoltst_msg (State/status)
+    • nsoltst_msg (State/status)
+    ---
+    **Processing Details:**
+    Operations: 2 divide + 2 limit/range check
+    ---
+    **What this means:**
+    • Multiply: Scale values (e.g., convert units, apply gains)
+    • Divide: Normalize or calculate ratios
+    • Add/Subtract: Compute differences, errors, corrections
+    • Limit checks: Prevent out-of-range values (safety)
+  end note
+  stop
+}
+
+partition "LLRNSTAT - SpdLoHi Module" {
+  note right
+    **Module Purpose:**
+    Load Limit Reserve N-Static - manages reserve for static speed control
+  end note
+  start
+  :Calculate LLRNSTAT Control Parameters;
+  note right
+    **Functional Purpose:**
+    Manages torque reserves for maintaining stable idle and low-speed operation
+    ---
+    **Key Output Variables:**
+    • nstattmp (Engine/motor speed)
+    • ns_tmp1
+    • SpdLoHi_tCEngDsLoc
+    • nstattmp (Engine/motor speed)
+    • _t1sint16
+    ---
+    **Processing Details:**
+    Operations: 4 multiply + 4 divide + 2 add + 2 subtract + 4 limit/range check
+    ---
+    **What this means:**
+    • Multiply: Scale values (e.g., convert units, apply gains)
+    • Divide: Normalize or calculate ratios
+    • Add/Subtract: Compute differences, errors, corrections
+    • Limit checks: Prevent out-of-range values (safety)
+  end note
+  stop
+}
+
+partition "NSPTS - SpdLoHi Module" {
+  note right
+    **Module Purpose:**
+    N-Setpoint Target Speed - calculates and manages speed setpoints
+  end note
+  start
+  :Calculate NSPTS Control Parameters;
+  note right
+    **Functional Purpose:**
+    Calculates speed setpoints for idle speed control after engine start
+    ---
+    **Key Output Variables:**
+    • tnst_msg (State/status)
+    • SpdLoHi_tEngStrt (Temperature)
+    • _envt
+    • _cengdst (State/status)
+    ---
+    **Processing Details:**
+    Operations: 4 divide + 3 subtract + 4 limit/range check
+    ---
+    **What this means:**
+    • Multiply: Scale values (e.g., convert units, apply gains)
+    • Divide: Normalize or calculate ratios
+    • Add/Subtract: Compute differences, errors, corrections
+    • Limit checks: Prevent out-of-range values (safety)
+  end note
+  :Interface with other modules/functions;
+  note right
+    **Purpose:** Exchange data and coordinate
+    with other control modules
+    ---
+    **Function Calls:**
+    • SpdLoHi_tiTiAftStrt_AXIS_Search()
+      → Lookup calibration data from tables/maps
+    • SpdLoHi_tEngT_AXIS_Search()
+      → Lookup calibration data from tables/maps
+    ---
+    **Connected Modules:** SpdLoHi
+    **Data Flow:**
+    Input: Read sensor values, calibration tables
+    Output: Provide calculated results to other modules
+  end note
+  stop
+}
+
+@enduml

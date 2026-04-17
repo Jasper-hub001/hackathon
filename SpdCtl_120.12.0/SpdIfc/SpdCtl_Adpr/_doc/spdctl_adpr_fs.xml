@@ -1,0 +1,1053 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:ML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.ml.dtd">
+<MSRSW>
+    <!--File is edited by LEA [13-04-2023, 04:30:01]-->
+    <CATEGORY C="Template Version 2.2" SI="DGS01">Fs</CATEGORY>
+    <ADMIN-DATA>
+        <LANGUAGE>de</LANGUAGE>
+        <USED-LANGUAGES>
+            <L-10 L="de">de</L-10>
+            <L-10 L="en">en</L-10>
+        </USED-LANGUAGES>
+        <COMPANY-DOC-INFOS>
+            <COMPANY-DOC-INFO>
+                <COMPANY-REF>RB</COMPANY-REF>
+                <SDGS>
+                    <SDG GID="RBHead-eASEE-Keywords">
+                        <SD GID="DQI" SI="GREEN">100%</SD>
+                        <SD GID="Filename"/>
+                        <SD GID="Author"/>
+                        <SD GID="Function"/>
+                        <SD GID="Domain"/>
+                        <SD GID="User"/>
+                        <SD GID="Date"/>
+                        <SD GID="Class"/>
+                        <SD GID="Name"/>
+                        <SD GID="Variant"/>
+                        <SD GID="Revision"/>
+                        <SD GID="Type"/>
+                        <SD GID="State"/>
+                        <SD GID="UniqueName"/>
+                        <SD GID="Component"/>
+                        <SD GID="Generated"/>
+                        <SD GID="History"/>
+                    </SDG>
+                </SDGS>
+            </COMPANY-DOC-INFO>
+        </COMPANY-DOC-INFOS>
+    </ADMIN-DATA>
+    <SW-SYSTEMS>
+        <SW-SYSTEM>
+            <LONG-NAME>
+                <L-4 L="de">EDC/ME(D)</L-4>
+                <L-4 L="en">EDC/ME(D)</L-4>
+            </LONG-NAME>
+            <SHORT-NAME>MEDC17</SHORT-NAME>
+            <SW-COMPONENT-SPEC>
+                <SW-COMPONENTS>
+                    <SW-FEATURE>
+                        <SHORT-NAME>SpdCtl_Adpr</SHORT-NAME>
+                        <CATEGORY>FCT</CATEGORY>
+                        <SW-FEATURE-DEF/>
+                        <SW-FEATURE-DESC>
+                            <CHAPTER SI="SW-FUNCTIONAL-DESC">
+                                <LONG-NAME>
+                                    <L-4 L="de">Funktionalität</L-4>
+                                    <L-4 L="en">Functionality</L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>func_desc</SHORT-NAME>
+                                <CHAPTER SI="SW-FUNCTION-DESC">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Funktionsverhalten</L-4>
+                                        <L-4 L="en">Function behaviour </L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>normal_mode</SHORT-NAME>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="de">SpdCtl_Adpr_6_3_0/Main</L-4>
+                                                <L-4 L="en">SpdCtl_Adpr_6_3_0/Main</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SpdCtl_Adpr_6_3_0.Main</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="FOR-ALL">
+                                            <GRAPHIC SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="de">SpdCtl_Adpr/Main</L-4>
+                                                <L-4 L="en">SpdCtl_Adpr/Main</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SpdCtl_Adpr.Main</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="FOR-ALL">
+                                            <GRAPHIC SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="de">SpdCtl_Adpr/Main/SpdCtl_Adpr</L-4>
+                                                <L-4 L="en">SpdCtl_Adpr/Main/SpdCtl_Adpr</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SpdCtl_Adpr.Main.SpdCtl_Adpr</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="FOR-ALL">
+                                            <GRAPHIC SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de">Die aktuelle Sollwertabweichung  <TT TYPE="SW-VARIABLE">LIGov_nDiff</TT> )wird basierend auf der  Differenz zwischen  der effektiven  stationären(<TT TYPE="SW-VARIABLE">HLSDem_nSetPLo</TT> )und  der mittleren Drehzahl eines Zylindersegments berechnet  (<TT TYPE="SW-VARIABLE">Epm_nEng</TT>) . Die effektive stationäre Leerlaufdrehzahl, <TT TYPE="SW-VARIABLE">HLSDem_nSetPLo</TT> wird basierend auf <TT TYPE="SW-VARIABLE">nstat_w_msg</TT>, der stationären Bezugsdrehzahl berechnet. Alle Ausgangsmomente <TT TYPE="SW-VARIABLE">SpdGov_trqFlt</TT>, <TT TYPE="SW-VARIABLE">SpdGov_trqFltDiag</TT>, <TT TYPE="SW-VARIABLE">SpdGov_trqLead</TT>, <TT TYPE="SW-VARIABLE">SpdGov_trqSet</TT> werden mit Null initialisiert.(<TT TYPE="SW-VARIABLE">dn_w_msg</TT>) wird basierend auf (<TT TYPE="SW-VARIABLE">LIGov_nDiff</TT>),Die aktuelle Sollwertabweichung<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1 </TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_33</TT>
+                                        </L-1>
+                                        <L-1 L="en">Current setpoint deviation (<TT TYPE="SW-VARIABLE">LIGov_nDiff</TT>) is calculated based on the difference betweeen Effective steady-state idle speed( <TT TYPE="SW-VARIABLE">HLSDem_nSetPLo</TT>),and Average engine speed of one cylinder segment (<TT TYPE="SW-VARIABLE">Epm_nEng</TT>). Effective steady-state idle speed(<TT TYPE="SW-VARIABLE">HLSDem_nSetPLo</TT>)is  calculated based on stationary reference speed(<TT TYPE="SW-VARIABLE">nstat_w_msg</TT>).All output torques,<TT TYPE="SW-VARIABLE">SpdGov_trqFlt</TT>,<TT TYPE="SW-VARIABLE">SpdGov_trqFltDiag</TT>, <TT TYPE="SW-VARIABLE">SpdGov_trqLead</TT>,<TT TYPE="SW-VARIABLE">SpdGov_trqSet</TT>are initialized with Zero.<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_33</TT>
+                                        </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de">(<TT TYPE="SW-VARIABLE">dn_w_msg</TT>) wird gegründet auf aktuelle Regeldifferenz Leerlaufregler (<TT TYPE="SW-VARIABLE">LIGov_nDiff</TT>)</L-1>
+                                        <L-1 L="en">(<TT TYPE="SW-VARIABLE">dn_w_msg</TT>) calculated based on current setpoint deviation (<TT TYPE="SW-VARIABLE">LIGov_nDiff</TT>)<TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_70</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_3</TT>
+                                        </L-1>
+                                    </P>
+                                    <P SYSCOND="i(LGTMTNCTRL_ENA_SC)==1">
+                                        <L-1 L="de">
+                                            <TT TYPE="SW-VARIABLE">SpdGov_trqResvRel</TT> wird basierend auf maximal von <TT TYPE="SW-VARIABLE">SwSABMW_MdResNctl</TT> und <TT TYPE="SW-VARIABLE">SpdGov_tqResvLgtCtrl</TT>
+                                        </L-1>
+                                        <L-1 L="en">
+                                            <TT TYPE="SW-VARIABLE">SpdGov_trqResvRel</TT> is updated with the product of the maximum of <TT TYPE="SW-VARIABLE">SwSABMW_MdResNctl</TT> and <TT TYPE="SW-VARIABLE">SpdGov_tqResvLgtCtrl</TT> , and the factor <TT TYPE="SW-VARIABLE">SSwM_stEngTrqResvReq</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-eb1a0_69</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_3</TT>
+                                        </L-1>
+                                    </P>
+                                    <P SYSCOND="i(LGTMTNCTRL_ENA_SC)!=1">
+                                        <L-1 L="de">
+                                            <TT TYPE="SW-VARIABLE">SpdGov_trqResvRel</TT> wird gegründet auf  <TT TYPE="SW-VARIABLE">SwSABMW_MdResNctl</TT>
+                                        </L-1>
+                                        <L-1 L="en">
+                                            <TT TYPE="SW-VARIABLE">SpdGov_trqResvRel</TT> is updated with the product of <TT TYPE="SW-VARIABLE">SwSABMW_MdResNctl</TT> and the factor <TT TYPE="SW-VARIABLE">SSwM_stEngTrqResvReq</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-eb1a0_78</TT>
+                                        </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de">Bedingung Fahrzeug rollt mit eingelegtem Gang <TT TYPE="SW-VARIABLE">B_vllr_msg</TT> wird eingestellt wenn Bedingung Leerlaufregelung nicht aktiv <TT TYPE="SW-VARIABLE">LIGov_bInactv</TT> und Kraftschluss ist sicher ausgeschlossen <TT TYPE="SW-VARIABLE">PT_bNoGrip</TT> ist noch nicht vorhanden.Wenn Bedingung Leerlaufregelung nicht aktiv <TT TYPE="SW-VARIABLE">LIGov_bInactv</TT> und Kraftschluss ist sicher ausgeschlossen <TT TYPE="SW-VARIABLE">PT_bNoGrip</TT> ist gesetzt, dann Bedingung Fahrzeug rollt mit eingelegtem Gang <TT TYPE="SW-VARIABLE">B_vllr_msg</TT> zurückgesetzt</L-1>
+                                        <L-1 L="en">Condition vehicle is moving with engaged gear <TT TYPE="SW-VARIABLE">B_vllr_msg</TT> is set when Condition idle speed controller inactive <TT TYPE="SW-VARIABLE">LIGov_bInactv</TT> and Grip is definitely ruled out <TT TYPE="SW-VARIABLE">PT_bNoGrip</TT> is not already present. If Condition idle speed controller inactive <TT TYPE="SW-VARIABLE">LIGov_bInactv</TT>or Grip is definitely ruled out <TT TYPE="SW-VARIABLE">PT_bNoGrip</TT> is set,then Condition vehicle is moving with engaged gear <TT TYPE="SW-VARIABLE">B_vllr_msg</TT> is reset<TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_66</TT>.<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_3</TT>
+                                        </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de">Bedingung LLR Betriebsbereit nach Start <TT TYPE="SW-VARIABLE">B_llrein_msg</TT> wird gesetzt ist auf der Grundlage Bedingung Startende für Aktivierung MD Struktur erreicht <TT TYPE="SW-VARIABLE">B_stendmd_msg</TT>
+                                        </L-1>
+                                        <L-1 L="en">Idle speed ready to be put into operation after start <TT TYPE="SW-VARIABLE">B_llrein_msg</TT> is set based on the Condition end of start for activation of md structure <TT TYPE="SW-VARIABLE">B_stendmd_msg</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_67</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_3</TT>
+                                        </L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="de">SpdCtl_Adpr/Main/SpdCtl_Adpr/<TT TYPE="SW-VARIABLE">SpdGov_st</TT>
+                                                </L-4>
+                                                <L-4 L="en">SpdCtl_Adpr/Main/SpdCtl_Adpr/<TT TYPE="SW-VARIABLE">SpdGov_st</TT>
+                                                </L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SpdCtl_Adpr.Main.SpdCtl_Adpr.SpdGov_st</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="FOR-ALL">
+                                            <GRAPHIC SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de">In dieser Hierarchie wird die globale Statusinformation <TT TYPE="SW-VARIABLE">SpdGov_st</TT> berechnet. Bei Hybrid-Elektrofahrzeugen  (<TT TYPE="SW-SYSTEMCONST">HEVTYP_SY</TT>&gt; 0) wird der Status von der durch den Drehzahlregler oder die elektrische Maschine (ElMGov) bereitgestellten Information abgeleitet,  wenn dieser Regler aktiv ist (<TT TYPE="SW-VARIABLE">ElMGov_bElecDrv</TT>==TRUE)<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_2</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_55</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_53</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_29</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_30</TT>
+                                        </L-1>
+                                        <L-1 L="en">In this hierarchy, the global status information (<TT TYPE="SW-VARIABLE">SpdGov_st</TT>) is calculated. For hybrid electrical vehicles (<TT TYPE="SW-SYSTEMCONST">HEVTYP_SY</TT> &gt; 0), the status is derived from information provided by the speed governor or the electrical machine (ElMGov) while this governor is active ( <TT TYPE="SW-VARIABLE">ElMGov_bElecDrv</TT> ==TRUE)<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_2</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_55</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_53</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_29</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_30</TT>
+                                        </L-1>
+                                    </P>
+                                    <P SYSCOND="i(HEVTYP_SY)&lt;=0">
+                                        <L-1 L="de">das bit vier and null von <TT TYPE="SW-VARIABLE">SpdGov_st</TT> ist gesetzt wann immer <TT TYPE="SW-VARIABLE">SwSABMW_tqEngIscDynSp</TT> ist größer als die Summe von <TT TYPE="SW-VARIABLE">SwSABMW_tqUnFiredDrgTq</TT> und <TT TYPE="SW-CALPRM">SpdCtl_tqUnFiredDrgTqCal_C</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_54</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_6</TT>
+                                        </L-1>
+                                        <L-1 L="en">The bit four and zero of <TT TYPE="SW-VARIABLE">SpdGov_st</TT> is set whenever <TT TYPE="SW-VARIABLE">SwSABMW_tqEngIscDynSp</TT> is greater than the sum of <TT TYPE="SW-VARIABLE">SwSABMW_tqUnFiredDrgTq</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_54</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_6</TT>
+                                        </L-1>
+                                    </P>
+                                    <P SYSCOND="i(HEVTYP_SY)&lt;=0">
+                                        <L-1 L="de">das bit vier and null von <TT TYPE="SW-VARIABLE">SpdGov_st</TT> ist gesetzt wann immer <TT TYPE="SW-VARIABLE">SwSABMW_tqEngIscDynSp</TT> ist größer als die Summe von <TT TYPE="SW-VARIABLE">SwSABMW_tqUnFiredDrgTq</TT> und <TT TYPE="SW-CALPRM">SpdCtl_tqUnFiredDrgTqCal_C</TT> und wenn <TT TYPE="SW-VARIABLE">LIGov_bExtTrqDem</TT> ist inaktiv<TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_56</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_6</TT>
+                                        </L-1>
+                                        <L-1 L="en">The bit four and zero of <TT TYPE="SW-VARIABLE">SpdGov_st</TT> is set whenever <TT TYPE="SW-VARIABLE">SwSABMW_tqEngIscDynSp</TT> is greater than the sum of <TT TYPE="SW-VARIABLE">SwSABMW_tqUnFiredDrgTq</TT> and <TT TYPE="SW-CALPRM">SpdCtl_tqUnFiredDrgTqCal_C</TT> and if <TT TYPE="SW-VARIABLE">LIGov_bExtTrqDem</TT> is inactive<TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_56</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_6</TT>
+                                        </L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="de">SpdCtl_Adpr/Main/SpdCtl_Adpr/<TT TYPE="SW-VARIABLE">SpdGov_st</TT>/Bit_Defines</L-4>
+                                                <L-4 L="en">SpdCtl_Adpr/Main/SpdCtl_Adpr/<TT TYPE="SW-VARIABLE">SpdGov_st</TT>/Bit_Defines</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SpdCtl_Adpr.Main.SpdCtl_Adpr.SpdGov_st.Bit_Defines</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="FOR-ALL">
+                                            <GRAPHIC SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="de">SpdCtl_Adpr/Main/SpdCtl_Adpr/distribution_List</L-4>
+                                                <L-4 L="en">SpdCtl_Adpr/Main/SpdCtl_Adpr/distribution_List</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SpdCtl_Adpr.Main.SpdCtl_Adpr.distribution_List</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="FOR-ALL">
+                                            <GRAPHIC SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de">
+                                            <TT TYPE="SW-CALPRM">SMI04LLUB</TT> und <TT TYPE="SW-CALPRM">SMI08LLUB</TT> wird gegründet auf <TT TYPE="SW-VARIABLE">mifa_w_msg</TT> aktualisiert</L-1>
+                                        <L-1 L="en">
+                                            <TT TYPE="SW-CALPRM">SMI04LLUB</TT> and <TT TYPE="SW-CALPRM">SMI08LLUB</TT> is updated based on the <TT TYPE="SW-VARIABLE">mifa_w_msg</TT>
+                                        </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de">
+                                            <TT TYPE="SW-CALPRM">SNM06LLUW</TT> wird gegründet auf <TT TYPE="SW-VARIABLE">Epm_nEng</TT> aktualisiert</L-1>
+                                        <L-1 L="en">
+                                            <TT TYPE="SW-CALPRM">SNM06LLUW</TT> is updated based on the <TT TYPE="SW-VARIABLE">Epm_nEng</TT>
+                                        </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de">
+                                            <TT TYPE="SW-CALPRM">SNS06LLSB</TT> wird gegründet auf <TT TYPE="SW-VARIABLE">LIGov_nDiff</TT> aktualisiert</L-1>
+                                        <L-1 L="en">
+                                            <TT TYPE="SW-CALPRM">SNS06LLSB</TT> is updated based on <TT TYPE="SW-VARIABLE">LIGov_nDiff</TT>
+                                        </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de">
+                                            <TT TYPE="SW-CALPRM">STA04LLUB</TT> wird gegründet auf <TT TYPE="SW-VARIABLE">tans_msg</TT> aktualisiert</L-1>
+                                        <L-1 L="en">
+                                            <TT TYPE="SW-CALPRM">STA04LLUB</TT> is updated based on <TT TYPE="SW-VARIABLE">tans_msg</TT>
+                                        </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de">
+                                            <TT TYPE="SW-CALPRM">STM04SAUB</TT> wird gegründet auf <TT TYPE="SW-VARIABLE">CEngDsT_t</TT> aktualisiert</L-1>
+                                        <L-1 L="en">
+                                            <TT TYPE="SW-CALPRM">STM04SAUB</TT> is updated based on <TT TYPE="SW-VARIABLE">CEngDsT_t</TT>
+                                        </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de"/>
+                                        <L-1 L="en">
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_4</TT>
+                                        </L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="de">SpdCtl_Adpr/Ini</L-4>
+                                                <L-4 L="en">SpdCtl_Adpr/Ini</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SpdCtl_Adpr.Ini</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="FOR-ALL">
+                                            <GRAPHIC SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de">Gewichtungsfaktor für das Vorsteuermoment des Leerlaufreglers ohne Stabilisierungsfaktor wird mit dem Wert 1 aktualisiert</L-1>
+                                        <L-1 L="en">factor of idle speed governor precontrol torque without stabilization factor is updated with value 1</L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de"/>
+                                        <L-1 L="en">
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">SW_SpdCtl_Adpr_74</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_5</TT>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                            </CHAPTER>
+                        </SW-FEATURE-DESC>
+                        <SW-APPLICATION-NOTES>
+                            <CHAPTER SI="SW-APPLICATION-NOTES-FORMAL">
+                                <LONG-NAME>
+                                    <L-4 L="de">Standard-Applikationshinweise</L-4>
+                                    <L-4 L="en">Standard calibration hints</L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>apph_form</SHORT-NAME>
+                                <TOPIC-1>
+                                    <LONG-NAME>
+                                        <L-4 L="de">Applikation der FunktionsparameterSpdCtl_Adpr</L-4>
+                                        <L-4 L="en">Calibration of function labelsSpdCtl_Adpr</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>apph_label</SHORT-NAME>
+                                    <NOTE NOTE-TYPE="CAUTION" SI="APPH_LABTAB" VIEW="INTERNAL">
+                                        <P>
+                                            <L-1 L="for-all">The tables below with SI="APPH_LABTAB" must be edited by calibration parameter editor. Do not edit these tables manually!</L-1>
+                                        </P>
+                                    </NOTE>
+                                    <TABLE SI="APPH_LABTAB">
+                                        <TABLE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="de">Applikationsparameter für SpdCtl_Adpr</L-4>
+                                                <L-4 L="en">Calibration parameters for SpdCtl_Adpr</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>apph_labtab</SHORT-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP COLS="2">
+                                            <COLSPEC ALIGN="LEFT" COLNAME="col1" COLNUM="1" COLWIDTH="1.00*"/>
+                                            <COLSPEC ALIGN="LEFT" COLNAME="col2" COLNUM="2" COLWIDTH="2.00*"/>
+                                            <THEAD>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Labelname</L-1>
+                                                            <L-1 L="en">Label name</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Beschreibung</L-1>
+                                                            <L-1 L="en">Description</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </THEAD>
+                                            <TBODY>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="AXIS_VALUES" TYPE="SW-CALPRM">SMI04LLUB</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P SI="COMMENT">
+                                                            <L-1 L="de">Stützstellenverteilung: ind. Moment für Momentenreserve</L-1>
+                                                            <L-1 L="en">distribution: ind. torque for torque-reserve</L-1>
+                                                        </P>
+                                                        <P>
+                                                            <L-1 L="for-all"/>
+                                                        </P>
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E>: siehe nachstehende Tabelle <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/SMI04LLUB</XREF>
+                                                                <BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">mifa_w_msg</TT>[<E SI="X_UNIT" TYPE="PLAIN">%</E>] [<E SI="X_DIM" TYPE="PLAIN">4</E>]</L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E>: see table <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/SMI04LLUB</XREF> below<BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">mifa_w_msg</TT>[<E SI="X_UNIT" TYPE="PLAIN">%</E>] [<E SI="X_DIM" TYPE="PLAIN">4</E>]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="AXIS_VALUES" TYPE="SW-CALPRM">SMI08LLUB</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P SI="COMMENT">
+                                                            <L-1 L="de">Stützstellenverteilung Momentenreserve 8 mifa_w Stützstellen</L-1>
+                                                            <L-1 L="en">Datapoint distribution mixture control</L-1>
+                                                        </P>
+                                                        <P>
+                                                            <L-1 L="for-all"/>
+                                                        </P>
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E>: siehe nachstehende Tabelle <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/SMI08LLUB</XREF>
+                                                                <BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">mifa_w_msg</TT>[<E SI="X_UNIT" TYPE="PLAIN">%</E>] [<E SI="X_DIM" TYPE="PLAIN">8</E>]</L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E>: see table <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/SMI08LLUB</XREF> below<BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">mifa_w_msg</TT>[<E SI="X_UNIT" TYPE="PLAIN">%</E>] [<E SI="X_DIM" TYPE="PLAIN">8</E>]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="AXIS_VALUES" TYPE="SW-CALPRM">SNM06LLUW</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P SI="COMMENT">
+                                                            <L-1 L="de">Sützstellenverteilung für Motordrehzahl</L-1>
+                                                            <L-1 L="en">distribution of engine speed</L-1>
+                                                        </P>
+                                                        <P>
+                                                            <L-1 L="for-all"/>
+                                                        </P>
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E>: siehe nachstehende Tabelle <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/SNM06LLUW</XREF>
+                                                                <BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">Epm_nEng</TT>[<E SI="X_UNIT" TYPE="PLAIN">rpm</E>] [<E SI="X_DIM" TYPE="PLAIN">6</E>]</L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E>: see table <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/SNM06LLUW</XREF> below<BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">Epm_nEng</TT>[<E SI="X_UNIT" TYPE="PLAIN">rpm</E>] [<E SI="X_DIM" TYPE="PLAIN">6</E>]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="AXIS_VALUES" TYPE="SW-CALPRM">SNS06LLSB</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P SI="COMMENT">
+                                                            <L-1 L="de">Stützstellenvert., Solldrehzahlabw., 06 Sst., LL-Regel.</L-1>
+                                                            <L-1 L="en">Datapoint distribution, set-speed deviation, 06 datapoints., idle-speed control.</L-1>
+                                                        </P>
+                                                        <P>
+                                                            <L-1 L="for-all"/>
+                                                        </P>
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E>: siehe nachstehende Tabelle <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/SNS06LLSB</XREF>
+                                                                <BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">SpdCtl_nDiffCnvnVal</TT>[<E SI="X_UNIT" TYPE="PLAIN">1/min</E>] [<E SI="X_DIM" TYPE="PLAIN">6</E>]</L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E>: see table <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/SNS06LLSB</XREF> below<BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">SpdCtl_nDiffCnvnVal</TT>[<E SI="X_UNIT" TYPE="PLAIN">1/min</E>] [<E SI="X_DIM" TYPE="PLAIN">6</E>]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="AXIS_VALUES" TYPE="SW-CALPRM">STA04LLUB</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P SI="COMMENT">
+                                                            <L-1 L="de">Stützstellenverteilung: tans für Momentenreserve</L-1>
+                                                            <L-1 L="en">distribution: tans for torque resreve</L-1>
+                                                        </P>
+                                                        <P>
+                                                            <L-1 L="for-all"/>
+                                                        </P>
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E>: siehe nachstehende Tabelle <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/STA04LLUB</XREF>
+                                                                <BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">tans_msg</TT>[<E SI="X_UNIT" TYPE="PLAIN">Grad C</E>] [<E SI="X_DIM" TYPE="PLAIN">4</E>]</L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E>: see table <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/STA04LLUB</XREF> below<BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">tans_msg</TT>[<E SI="X_UNIT" TYPE="PLAIN">Grad C</E>] [<E SI="X_DIM" TYPE="PLAIN">4</E>]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="AXIS_VALUES" TYPE="SW-CALPRM">STM04SAUB</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P SI="COMMENT">
+                                                            <L-1 L="de">Stützstellenverteilung Motortemperatur, 4 Sst.</L-1>
+                                                            <L-1 L="en">Datapoint distribution, engine temperature, 4 datapoints</L-1>
+                                                        </P>
+                                                        <P>
+                                                            <L-1 L="for-all"/>
+                                                        </P>
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E>: siehe nachstehende Tabelle <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/STM04SAUB</XREF>
+                                                                <BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">SpdCtl_tEngTCnvnVal</TT>[<E SI="X_UNIT" TYPE="PLAIN">Grad C</E>] [<E SI="X_DIM" TYPE="PLAIN">4</E>]</L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E>: see table <XREF ID-CLASS="TABLE" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="NO-SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE">SpdCtl_Adpr/STM04SAUB</XREF> below<BR/>X:<TT SI="X_LABEL" TYPE="SW-VARIABLE">SpdCtl_tEngTCnvnVal</TT>[<E SI="X_UNIT" TYPE="PLAIN">Grad C</E>] [<E SI="X_DIM" TYPE="PLAIN">4</E>]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="VALUE" TYPE="SW-CALPRM">SpdCtl_tqUnFiredDrgTqCal_C</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P SI="COMMENT">
+                                                            <L-1 L="de">Kalibrierung für Unbefeuertes Schleppmoment</L-1>
+                                                            <L-1 L="en">Calibration for unfired drag torque</L-1>
+                                                        </P>
+                                                        <P>
+                                                            <L-1 L="for-all"/>
+                                                        </P>
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E>: <E SI="VALUE" TYPE="PLAIN">0</E> [<E SI="UNIT" TYPE="PLAIN">Nm</E>]</L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E>: <E SI="VALUE" TYPE="PLAIN">0</E> [<E SI="UNIT" TYPE="PLAIN">Nm</E>]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                    <TABLE SI="APPH_LABTAB">
+                                        <TABLE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">SMI04LLUB</TT>
+                                                </L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SMI04LLUB</SHORT-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP COLS="4">
+                                            <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="4.00*"/>
+                                            <THEAD>
+                                                <ROW>
+                                                    <ENTRY MOREROWS="0" NAMEEND="col4" NAMEST="col1">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">SMI04LLUB</TT> - Klassifikation: START, Typ: AXIS_VALUES  <BR/> X: mifa_w_msg [%] [4]</L-1>
+                                                            <L-1 L="en">
+                                                                <TT TYPE="SW-CALPRM">SMI04LLUB</TT> - Classification: START, Type: AXIS_VALUES  <BR/> X: mifa_w_msg [%] [4]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">1</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">3</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">4</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </THEAD>
+                                            <TBODY>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2.2995</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:2" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2.99988</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:3" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">5.00031</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:4" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">13.99994</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                    <TABLE SI="APPH_LABTAB">
+                                        <TABLE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">SMI08LLUB</TT>
+                                                </L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SMI08LLUB</SHORT-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP COLS="8">
+                                            <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col5" COLNUM="5" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col6" COLNUM="6" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col7" COLNUM="7" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col8" COLNUM="8" COLWIDTH="4.00*"/>
+                                            <THEAD>
+                                                <ROW>
+                                                    <ENTRY MOREROWS="0" NAMEEND="col8" NAMEST="col1">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">SMI08LLUB</TT> - Klassifikation: START, Typ: AXIS_VALUES  <BR/> X: mifa_w_msg [%] [8]</L-1>
+                                                            <L-1 L="en">
+                                                                <TT TYPE="SW-CALPRM">SMI08LLUB</TT> - Classification: START, Type: AXIS_VALUES  <BR/> X: mifa_w_msg [%] [8]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">1</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">3</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">4</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col5" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">5</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col6" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">6</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col7" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">7</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col8" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">8</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </THEAD>
+                                            <TBODY>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2.2995</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:2" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2.64969</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:3" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2.99988</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:4" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">4.000095</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col5" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:5" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">5.00031</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col6" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:6" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">8.000186</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col7" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:7" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">11.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col8" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:8" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">13.99994</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                    <TABLE SI="APPH_LABTAB">
+                                        <TABLE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">SNM06LLUW</TT>
+                                                </L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SNM06LLUW</SHORT-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP COLS="6">
+                                            <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col5" COLNUM="5" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col6" COLNUM="6" COLWIDTH="4.00*"/>
+                                            <THEAD>
+                                                <ROW>
+                                                    <ENTRY MOREROWS="0" NAMEEND="col6" NAMEST="col1">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">SNM06LLUW</TT> - Klassifikation: START, Typ: AXIS_VALUES  <BR/> X: Epm_nEng [rpm] [6]</L-1>
+                                                            <L-1 L="en">
+                                                                <TT TYPE="SW-CALPRM">SNM06LLUW</TT> - Classification: START, Type: AXIS_VALUES  <BR/> X: Epm_nEng [rpm] [6]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">1</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">3</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">4</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col5" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">5</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col6" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">6</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </THEAD>
+                                            <TBODY>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">700.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:2" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">765.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:3" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">910.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:4" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">1231.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col5" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:5" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">1535.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col6" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:6" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">1875.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                    <TABLE SI="APPH_LABTAB">
+                                        <TABLE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">SNS06LLSB</TT>
+                                                </L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>SNS06LLSB</SHORT-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP COLS="6">
+                                            <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col5" COLNUM="5" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col6" COLNUM="6" COLWIDTH="4.00*"/>
+                                            <THEAD>
+                                                <ROW>
+                                                    <ENTRY MOREROWS="0" NAMEEND="col6" NAMEST="col1">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">SNS06LLSB</TT> - Klassifikation: START, Typ: AXIS_VALUES  <BR/> X: SpdCtl_nDiffCnvnVal [1/min] [6]</L-1>
+                                                            <L-1 L="en">
+                                                                <TT TYPE="SW-CALPRM">SNS06LLSB</TT> - Classification: START, Type: AXIS_VALUES  <BR/> X: SpdCtl_nDiffCnvnVal [1/min] [6]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">1</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">3</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">4</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col5" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">5</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col6" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">6</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </THEAD>
+                                            <TBODY>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">-100.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:2" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">-30.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:3" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">30.25</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:4" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">50.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col5" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:5" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">100.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col6" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:6" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">200.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                    <TABLE SI="APPH_LABTAB">
+                                        <TABLE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">STA04LLUB</TT>
+                                                </L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>STA04LLUB</SHORT-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP COLS="4">
+                                            <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="4.00*"/>
+                                            <THEAD>
+                                                <ROW>
+                                                    <ENTRY MOREROWS="0" NAMEEND="col4" NAMEST="col1">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">STA04LLUB</TT> - Klassifikation: START, Typ: AXIS_VALUES  <BR/> X: tans_msg [Grad C] [4]</L-1>
+                                                            <L-1 L="en">
+                                                                <TT TYPE="SW-CALPRM">STA04LLUB</TT> - Classification: START, Type: AXIS_VALUES  <BR/> X: tans_msg [Grad C] [4]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">1</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">3</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">4</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </THEAD>
+                                            <TBODY>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">-30.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:2" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">-9.8</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:3" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">69.8</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:4" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">80.3</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                    <TABLE SI="APPH_LABTAB">
+                                        <TABLE-CAPTION>
+                                            <LONG-NAME>
+                                                <L-4 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">STM04SAUB</TT>
+                                                </L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>STM04SAUB</SHORT-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP COLS="4">
+                                            <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="4.00*"/>
+                                            <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="4.00*"/>
+                                            <THEAD>
+                                                <ROW>
+                                                    <ENTRY MOREROWS="0" NAMEEND="col4" NAMEST="col1">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">STM04SAUB</TT> - Klassifikation: START, Typ: AXIS_VALUES  <BR/> X: SpdCtl_tEngTCnvnVal [Grad C] [4]</L-1>
+                                                            <L-1 L="en">
+                                                                <TT TYPE="SW-CALPRM">STM04SAUB</TT> - Classification: START, Type: AXIS_VALUES  <BR/> X: SpdCtl_tEngTCnvnVal [Grad C] [4]</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">1</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">2</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">3</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">4</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </THEAD>
+                                            <TBODY>
+                                                <ROW>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col1" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:1" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">-30.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col2" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:2" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">-20.3</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col3" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:3" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">-9.8</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY ALIGN="LEFT" COLNAME="col4" COLSEP="1" MOREROWS="0" ROWSEP="1" SI="X_VAL:4" VALIGN="BOTTOM">
+                                                        <P>
+                                                            <L-1 L="for-all">0.0</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                    <NOTE NOTE-TYPE="CAUTION" SI="APPH_LABTAB" VIEW="INTERNAL">
+                                        <P>
+                                            <L-1 L="for-all">The tables above with SI="APPH_LABTAB" must be edited by calibration parameter editor. Do not edit these tables manually!</L-1>
+                                        </P>
+                                    </NOTE>
+                                </TOPIC-1>
+                            </CHAPTER>
+                        </SW-APPLICATION-NOTES>
+                        <ADD-INFO/>
+                    </SW-FEATURE>
+                </SW-COMPONENTS>
+            </SW-COMPONENT-SPEC>
+        </SW-SYSTEM>
+    </SW-SYSTEMS>
+</MSRSW>

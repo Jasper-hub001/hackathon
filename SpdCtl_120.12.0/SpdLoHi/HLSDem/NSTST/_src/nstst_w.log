@@ -1,0 +1,16 @@
+<!-- File Generated: 26.12.2016 at 11:42:15 -->
+<!-- Tool: ASCET V6.2.1 RB-DGS 2.3 -->
+<!-- Project: NSTSTp_5_1_0 -->
+<!-- Target: Generic:MDG1 -->
+
+C O D E   G E N E R A T I O N
+Code Generation General
+ASCET-SE
+WARNING(CGEN0000): cbe::Componentname: Naming convention for component 'NSTST' is not correct. Component name (CC) and description of functionality (Func) have to be separated by a '_' to get <CC>_<Func>. Component Header and Message Header will not be included and Code Pragmas will not be generated.
+NSTST>>Impl (Component)
+Proc_20ms
+INFO(IIa11): Interval (physical) mismatch in assignment to <nsoltst_msg> [0.0,2550.0] := [0.0,16383.75] (will be limited)
+NSTST>>Impl (Component)
+Proc_20ms
+INFO(IIa13): Interval (implementation) mismatch to <nsoltst_msg> [0,255] := [0,1638] (will be limited)
+NSTST>>Impl (Interface)

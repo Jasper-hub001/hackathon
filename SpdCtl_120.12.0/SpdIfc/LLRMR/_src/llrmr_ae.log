@@ -1,0 +1,271 @@
+<!-- File Generated: 21.03.2025 at 15:27:19 (IST) -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.5 -->
+<!-- Project: LLRMR_13_3_0_1_3_0 -->
+<!-- Target: Generic:MDG1 [V6.4.5-0214] -->
+
+
+Note: The file has been modified with additional information by Bosch Internal tool [ASCETaf v1.1.0]
+
+LLRMR_IMPL (MediumNoReIni)
+==========================
+
+  variables
+  =========
+
+    name                     memloc         read       write      message   allow   direct  scope     memory    formula               datatype  min(int)  max(int)  min(phys)  max(phys)           array    display    formula unit    message group
+                                                                  type      direct  access                                                                                                         size     format 
+                                                                            access                                                                                                                                 
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    Accu_dmrdasm_w           MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_q0p00153          uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    Accu_dmresll_w           MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_q0p00153          uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    Accu_dmresnw_w           MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_q0p00153          uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    Accu_dmrestm_w           MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_q0p00153          uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    Accu_dmresto_w           MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_q0p00153          uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    Accu_dmresub_w           MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_q0p00153          uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    B_ausgkrit_msg           ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_creepact_msg           ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_fs_msg                 ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_invlvgti_msg           ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_kh_msg                 ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_koe_msg                ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_kuplaus                MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_ll_msg                 ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_llde_msg               MediumNoReIni             Proc_20ms  message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_lowra_msg              ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_mrnwa_msg              ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_mrnwe_msg              ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_psptres_msg            ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_sl_msg                 ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    B_toclp_msg              MediumNoReIni  Proc_20ms  Proc_20ms  message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    B_zwafh_msg              MediumNoReIni  Proc_20ms  Proc_20ms  message   true    false   exported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    BattU_u                  ---            Proc_20ms             message   ---     false   imported  Volatile  Volt_Batt             sint16    -32768    32767     -655360.0  655340.0            ---      ---        mV    
+    CEngDsT_t                ---            Proc_20ms             message   ---     false   imported  Volatile  Temp_Cels             sint16    -32768    32767     -3549.94   3003.56             ---      ---        deg C    
+    CEngDsT_tStrt            ---            Proc_20ms             message   ---     false   imported  Volatile  Temp_Cels             sint16    -32768    32767     -3549.94   3003.56             ---      ---        deg C    
+    CILCN_bIdl               ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    Clth_st                  ---            Proc_20ms             message   ---     false   imported  Volatile  OneToOne              uint8     0         255       0.0        255.0               ---      ---        -    
+    CoPT_flgModTranHyb       ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    ddmrllr_w                MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    dmrac_msg                ---            Proc_20ms             message   ---     false   imported  Volatile  rel_ub_b100           uint8     0         255       0.0        99.609375           ---      ---        %    
+    dmralt                   MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_ub_b25            uint8     0         255       0.0        24.90234375         ---      ---        %    
+    dmrdiaiv_w               MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    dmresb_w                 MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    dmresto_w_msg            MediumNoReIni  Proc_20ms  Proc_20ms  message   true    false   exported  Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    dmrkrie_w_msg            ---            Proc_20ms             message   ---     false   imported  Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    dmrllr_w_msg             MediumNoReIni  Proc_20ms  Proc_20ms  message   true    false   exported  Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    dmrnw_w                  MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    dmrpsp_msg               ---            Proc_20ms             message   ---     false   imported  Volatile  rel_ub_b100           uint8     0         255       0.0        99.609375           ---      ---        %    
+    dmrverb_w_msg            ---            Proc_20ms             message   ---     false   imported  Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    dmrwan_msg               ---            Proc_20ms             message   ---     false   imported  Volatile  rel_ub_b100           uint8     0         255       0.0        99.609375           ---      ---        %    
+    dn_w_msg                 ---            Proc_20ms             message   ---     false   imported  Volatile  nmot_sw_q0p25         sint16    -32768    32767     -8192.0    8191.75             ---      ---        1/min    
+    DOGov_trqResv            ---            Proc_20ms             message   ---     false   imported  Volatile  md_sw_q0p1            sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    ducpa                    MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_sb_b100           sint8     -128      127       -100.0     99.21875            ---      ---        %    
+    EngStrt_bStrt            ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    Epm_dnEngFlt             ---            Proc_20ms             message   ---     false   imported  Volatile  EngNGrd               sint16    -32768    32767     -16384.0   16383.5             ---      ---        rpm/s    
+    Epm_nEngLRes             ---            Proc_20ms             message   ---     false   imported  Volatile  EngN_LRes             uint8     0         255       0.0        10200.0             ---      ---        rpm    
+    fmi2trq_w_msg            ---            Proc_20ms             message   ---     false   imported  Volatile  fak_q0p001_Nm_DIV_pc  uint16    0         65535     0.0        65.535              ---      ---        Nm/%    
+    fmralt_w                 MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  fak_ub_b2             uint8     0         255       0.0        1.9921875           ---      ---        -    
+    gangi_msg                ---            Proc_20ms             message   ---     false   imported  Volatile  dez                   uint8     0         255       0.0        255.0               ---      ---        ---    
+    GSHDem_bActv             ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bit       0         1         0          1                   ---      ---        ---    
+    HLSDem_nSetPLo           ---            Proc_20ms             message   ---     false   imported  Volatile  nmot_sw_q0p5          sint16    -32768    32767     -16384.0   16383.5             ---      ---        1/min    
+    HLSDem_nSetPLoDiff       ---            Proc_20ms             message   ---     false   imported  Volatile  nmot_sw_q0p5          sint16    -32768    32767     -16384.0   16383.5             ---      ---        1/min    
+    LgtMtnCtrl_stMtnTypActv  ---            Proc_20ms             message   ---     false   imported  Volatile  OneToOne              uint8     0         255       0          255                 ---      ---        -    
+    LLRMR_facCorrAlti        MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  fak_ub_b4             uint8     0         255       0.0        3.984375            ---      ---        -    
+    LLRMR_flgSpdUsht         MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    LLRMR_nSetPLoDiff        MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  nmotd_sb_q10          sint8     -128      127       -1280.0    1270.0              ---      ---        1/min    
+    LLRMR_tEngCooltDs        MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  temp_ub_q0p75_o48     uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+    LLRMR_tmst               MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  temp_ub_q0p75_o48     uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+    LLRMR_tOilSwmp           MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  temp_ub_q0p75_o48     uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+    LLRMR_TqResvFsLoc        MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    LLRMR_TqResvLoc          MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_uw_b100           uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    LLRMR_uBatt              MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  spg_q0p00039          uint16    0         65535     0.0        25.599609375        ---      ---        V    
+    LLRMR_vVeh               MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  vfzg_ub_q1p25         uint8     0         255       0.0        318.75              ---      ---        km/h    
+    OilSwmpT_t               ---            Proc_20ms             message   ---     false   imported  Volatile  Temp_Cels             sint16    -32768    32767     -3549.94   3003.56             ---      ---        deg C    
+    PEnv_facCorrAlti         ---            Proc_20ms             message   ---     false   imported  Volatile  fak_uw_b4             uint16    0         65535     0.0        3.99993896484375    ---      ---        -    
+    PthSet_flgDisblFastAir   ---            Proc_20ms             message   ---     false   imported  Volatile  Identity              bool      0         1         0          1                   ---      ---        ---    
+    rl_msg                   ---            Proc_20ms             message   ---     false   imported  Volatile  rel_q0p75             uint8     0         255       0.0        191.25              ---      ---        %    
+    SpdGov_tqResvLgtCtrl     MediumNoReIni             Proc_20ms  message   true    false   exported  Volatile  md_sw_q0p1            sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    tnse_w_msg               ---            Proc_20ms             message   ---     false   imported  Volatile  t100msxs_uw_b6553p5   uint16    0         65535     0.0        6553.5              ---      ---        s    
+    tnst_w_msg               ---            Proc_20ms             message   ---     false   imported  Volatile  t10msxs_uw_b655p35    uint16    0         65535     0.0        655.35              ---      ---        s    
+    ubsqfil_w                MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  spg_q0p00039          uint16    0         65535     0.0        25.599609375        ---      ---        V    
+    ucpa_msg                 ---            Proc_20ms             message   ---     false   imported  Volatile  rel_ub_b100           uint8     0         255       0.0        99.609375           ---      ---        %    
+    ucpa_old                 MediumNoReIni  Proc_20ms  Proc_20ms  variable  ---     ---     local     Volatile  rel_ub_b100           uint8     0         255       0.0        99.609375           ---      ---        %    
+    VehV_v                   ---            Proc_20ms             message   ---     false   imported  Volatile  Vel                   sint16    -32768    32767     -327.68    327.67              ---      ---        km/h    
+    vstmdr_msg               ---            Proc_20ms             message   ---     false   imported  Volatile  rel_ub_b25            uint8     0         255       0.0        24.90234375         ---      ---        %    
+
+
+  parameter
+  =========
+
+    name                         memloc    read       scope     formula             datatype    min(int)    max(int)    min(phys)    max(phys)            number of                              axis                                   interpolation    display        formula unit
+                                                                                                                                                          axis points                            source                                                  format     
+    ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    CWLLRMR                      DataSlow  Proc_20ms  local     dez                 uint8       0           255         0            255                  ---                                    ---                                    ---              ---            ---    
+    DMRDASM                      DataSlow  Proc_20ms  local     rel_q0p00153        uint8       0           255         0.0          0.38909912109375     ---                                    ---                                    ---              ---            %    
+    DMRDIAGOFS                   DataSlow  Proc_20ms  local     rel_uw_b100         uint16      0           65535       0.0          99.9984741210938     ---                                    ---                                    ---              ---            %    
+    DMRESLL                      DataSlow  Proc_20ms  local     rel_q0p00153        uint8       0           255         0.0          0.38909912109375     ---                                    ---                                    ---              ---            %    
+    DMRESNW                      DataSlow  Proc_20ms  local     rel_q0p00153        uint8       0           255         0.0          0.38909912109375     ---                                    ---                                    ---              ---            %    
+    DMRESTM                      DataSlow  Proc_20ms  local     rel_q0p00153        uint8       0           255         0.0          0.38909912109375     ---                                    ---                                    ---              ---            %    
+    DMRESTO                      DataSlow  Proc_20ms  local     rel_q0p00153        uint8       0           255         0.0          0.38909912109375     ---                                    ---                                    ---              ---            %    
+    DMRESUB                      DataSlow  Proc_20ms  local     rel_q0p00153        uint8       0           255         0.0          0.38909912109375     ---                                    ---                                    ---              ---            %    
+    DMRIASM                      DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          ---                                    ---                                    ---              ---            %    
+    DNLLRESW                     DataSlow  Proc_20ms  local     nmot_sw_q0p25       sint16      -32768      32767       -8192.0      8191.75              ---                                    ---                                    ---              ---            1/min    
+    DUBATG                       DataSlow  Proc_20ms  local     spg_q0p00039        uint16      0           65535       0.0          25.599609375         ---                                    ---                                    ---              ---            V    
+    KFFKTMRFS                    DataSlow  Proc_20ms  local     fak_ub_b4           uint8       0           255         0.0          3.984375             3,3                                    LLRMR_vVeh,LLRMR_tEngCooltDs           linear           ---,---,---    -    
+    KFFTMTNRES                   DataSlow  Proc_20ms  local     fak_uw_b2           uint16      0           65535       0.0          1.99996948242188     10,10                                  LLRMR_tmst,tnse_w_msg                  linear           ---,---,---    -    
+    KFMRES                       DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI08LLUB (8)            ---,---                                linear           ---,---,---    ---    
+    KFMRESAC                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI04LLUB (4)            ---,mifa_w_msg                         linear           ---,---,---    ---    
+    KFMRESFS                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI08LLUB (8)            ---,---                                linear           ---,---,---    ---    
+    KFMRESI                      DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI04LLUB (4)            ---,mifa_w_msg                         linear           ---,---,---    ---    
+    KFMRESK                      DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI04LLUB (4)            ---,mifa_w_msg                         linear           ---,---,---    ---    
+    KFMRESKH                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNS06LLSB (6),STM04SAUB (4)            ---,---                                linear           ---,---,---    ---    
+    KFMRESKLW                    DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI04LLUB (4)            ---,mifa_w_msg                         linear           ---,---,---    ---    
+    KFMRESNL                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI04LLUB (4)            ---,mifa_w_msg                         linear           ---,---,---    ---    
+    KFMRESPS                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI04LLUB (4)            ---,mifa_w_msg                         linear           ---,---,---    ---    
+    KFMRESTA                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          STA04LLUB (4),SMI04LLUB (4)            tans_msg,mifa_w_msg                    linear           ---,---,---    ---    
+    KFMRHO                       DataSlow  Proc_20ms  local     fak_ub_b2           uint8       0           255         0.0          1.9921875            10,10                                  LLRMR_facCorrAlti,LLRMR_tEngCooltDs    linear           ---,---,---    -    
+    KFMRHOFS                     DataSlow  Proc_20ms  local     fak_ub_b2           uint8       0           255         0.0          1.9921875            10,10                                  LLRMR_facCorrAlti,LLRMR_tEngCooltDs    linear           ---,---,---    -    
+    KLAUSGKRT                    DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          4                                      LLRMR_tEngCooltDs                      linear           ---,---        %    
+    KLDNLLDE                     DataSlow  Proc_20ms  local     nmotg_sb_q100       sint8       -128        127         -12800.0     12700.0              6                                      LLRMR_nSetPLoDiff                      linear           ---,---        1/min/s    
+    KLMRESLT                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          4                                      LLRMR_tEngCooltDs                      linear           ---,---        %    
+    KLMRESTM                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          3                                      LLRMR_tEngCooltDs                      linear           ---,---        %    
+    KLMRESTO                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          3                                      ducpa                                  linear           ---,---        %    
+    KLMRHO                       DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          10                                     LLRMR_facCorrAlti                      linear           ---,---        %    
+    KLMRHOFS                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          10                                     LLRMR_facCorrAlti                      linear           ---,---        %    
+    KLVANF                       DataSlow  Proc_20ms  local     vfzg_ub_q1p25       uint8       0           127         0.0          158.75               4                                      LLRMR_tOilSwmp                         linear           ---,---        km/h    
+    LIVFZDE                      DataSlow  Proc_20ms  local     vfzg_ub_q1p25       uint8       0           255         0.0          318.75               ---                                    ---                                    ---              ---            km/h    
+    LLRMR_facSpdChrgfsOnidle_GM  DataSlow  Proc_20ms  local     fak_ub_b1           uint8       0           255         0.0          0.99609375           LLRMR_rl_X_Ax (6),SNM06LLUW (6)        rl_msg,---                             linear           ---,---,---    ---    
+    LLRMR_facSpdChrgOffidle_GM   DataSlow  Proc_20ms  local     fak_ub_b1           uint8       0           255         0.0          0.99609375           LLRMR_rl_X_Ax (6),SNM06LLUW (6)        rl_msg,---                             linear           ---,---,---    ---    
+    LLRMR_facSpdChrgOnidle_GM    DataSlow  Proc_20ms  local     fak_ub_b1           uint8       0           255         0.0          0.99609375           LLRMR_rl_X_Ax (6),SNM06LLUW (6)        rl_msg,---                             linear           ---,---,---    ---    
+    LLRMR_facSpdLMCfsOnidle_GM   DataSlow  Proc_20ms  local     fak_ub_b1           uint8       0           255         0.0          0.99609375           SNM06LLUW (6),LLRMR_LgtMtn_Y_Ax (8)    ---,LgtMtnCtrl_stMtnTypActv            linear           ---,---,---    ---    
+    LLRMR_facSpdLMCOffidle_GM    DataSlow  Proc_20ms  local     fak_ub_b1           uint8       0           255         0.0          0.99609375           SNM06LLUW (6),LLRMR_LgtMtn_Y_Ax (8)    ---,LgtMtnCtrl_stMtnTypActv            linear           ---,---,---    ---    
+    LLRMR_facSpdLMCOnidle_GM     DataSlow  Proc_20ms  local     fak_ub_b1           uint8       0           255         0.0          0.99609375           SNM06LLUW (6),LLRMR_LgtMtn_Y_Ax (8)    ---,LgtMtnCtrl_stMtnTypActv            linear           ---,---,---    ---    
+    LLRMR_tqAcsyNeut_M           DataSlow  Proc_20ms  local     rel_ub_b25          sint16      -32768      32767       -3200.0      3199.90234375        8,8                                    LLRMR_tEngCooltDs,HLSDem_nSetPLo       linear           ---,---,---    %    
+    LLRMR_tqResCVVLNtAvl_GM      DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI08LLUB (8)            ---,---                                linear           ---,---,---    ---    
+    LLRMR_tqResCVVLNtAvlFs_GM    DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          SNM06LLUW (6),SMI08LLUB (8)            ---,---                                linear           ---,---,---    ---    
+    LLRMR_tqStabyImprvTOffs_M    DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          8,8                                    LLRMR_tmst,LLRMR_tEngCooltDs           linear           ---,---,---    %    
+    LLRMR_tqStabyImprvTOffsFs_M  DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          8,8                                    LLRMR_tmst,LLRMR_tEngCooltDs           linear           ---,---,---    %    
+    MRCILCN                      DataSlow  Proc_20ms  local     rel_q0p00152        sint16      -32768      32767       -50.0        49.9984741210937     ---                                    ---                                    ---              ---            %/s    
+    MRESKO                       DataSlow  Proc_20ms  local     rel_ub_b100         uint8       0           255         0.0          99.609375            ---                                    ---                                    ---              ---            %    
+    MRESKOTO                     DataSlow  Proc_20ms  local     rel_ub_b100         uint8       0           255         0.0          99.609375            ---                                    ---                                    ---              ---            %    
+    MRESKU                       DataSlow  Proc_20ms  local     rel_ub_b100         uint8       0           255         0.0          99.609375            ---                                    ---                                    ---              ---            %    
+    MRESKUTO                     DataSlow  Proc_20ms  local     rel_ub_b100         uint8       0           255         0.0          99.609375            ---                                    ---                                    ---              ---            %    
+    MRESLL                       DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          ---                                    ---                                    ---              ---            %    
+    MRESNW                       DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          ---                                    ---                                    ---              ---            %    
+    MRESSL                       DataSlow  Proc_20ms  local     rel_uw_b100         uint16      0           65535       0.0          99.9984741210938     ---                                    ---                                    ---              ---            %    
+    MRESUB                       DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          ---                                    ---                                    ---              ---            %    
+    MRGSHDEM                     DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          ---                                    ---                                    ---              ---            %    
+    MRMODTRANS                   DataSlow  Proc_20ms  local     rel_ub_b25          uint8       0           255         0.0          24.90234375          ---                                    ---                                    ---              ---            %    
+    SDLLRMR                      DataSlow  Proc_20ms  local     nmot_ub_q40         uint8       0           255         0.0          10200.0              ---                                    ---                                    ---              ---            1/min    
+    TDDMRLLR                     DataSlow  Proc_20ms  local     t_q0p02             uint8       1           255         0.02         5.1                  3                                      ddmrllr_w                              linear           ---,---        s    
+    TDMRESLW                     DataSlow  Proc_20ms  local     t10msxs_uw_b655p35  uint16      0           65535       0.0          655.35               ---                                    ---                                    ---              ---            s    
+    TDMRESUB                     DataSlow  Proc_20ms  local     t20msxs_ub_b5p1     uint8       0           255         0.0          5.1                  ---                                    ---                                    ---              ---            s    
+    TDUBSTND                     DataSlow  Proc_20ms  local     t10msxs_uw_b655p35  uint16      0           65535       0.0          655.35               ---                                    ---                                    ---              ---            s    
+    TOFFAUSGKR                   DataSlow  Proc_20ms  local     t_q0p02             uint8       0           255         0.0          5.1                  ---                                    ---                                    ---              ---            s    
+    TVAUSGKR                     DataSlow  Proc_20ms  local     t_q0p02             uint16      1           65535       0.02         1310.7               ---                                    ---                                    ---              ---            s    
+    TVGRMR                       DataSlow  Proc_20ms  local     t20msxs_ub_b5p1     uint8       0           255         0.0          5.1                  ---                                    ---                                    ---              ---            s    
+    TVRESLL                      DataSlow  Proc_20ms  local     t20msxs_uw_q0p02    uint16      0           65535       0.0          1310.7               ---                                    ---                                    ---              ---            s    
+    TVRESTM                      DataSlow  Proc_20ms  local     t20msxs_ub_b5p1     uint8       0           255         0.0          5.1                  ---                                    ---                                    ---              ---            s    
+    TVRESTO                      DataSlow  Proc_20ms  local     t20msxs_ub_b5p1     uint8       0           255         0.0          5.1                  ---                                    ---                                    ---              ---            s    
+    VANF                         DataSlow  Proc_20ms  local     vfzg_ub_q1p25       uint8       0           255         0.0          318.75               ---                                    ---                                    ---              ---            km/h    
+    ZKDMRUB                      DataSlow  Proc_20ms  local     t_q0p02             uint16      1           65535       0.02         1310.7               ---                                    ---                                    ---              ---            s    
+    SMI04LLUB                    ---                  imported  rel_uw_b100         uint16      0           65535       0.0          99.99847412109375    4                                      mifa_w_msg                             ---              ---,---        %    
+    SMI08LLUB                    ---                  imported  rel_uw_b100         uint16      0           65535       0.0          99.99847412109375    8                                      ---                                    ---              ---,---        %    
+    SNM06LLUW                    ---                  imported  EngN                uint16      0           65535       0.0          32767.5              6                                      ---                                    ---              ---,---        rpm    
+    SNS06LLSB                    ---                  imported  nmotd_sb_q10        sint8       -128        127         -1280.0      1270.0               6                                      ---                                    ---              ---,---        1/min    
+    STA04LLUB                    ---                  imported  temp_ub_q0p75_o48   uint8       0           255         -48.0        143.25               4                                      tans_msg                               ---              ---,---        Grad C    
+    STM04SAUB                    ---                  imported  temp_ub_q0p75_o48   uint8       0           255         -48.0        143.25               4                                      ---                                    ---              ---,---        Grad C    
+    LLRMR_LgtMtn_Y_Ax            DataSlow             local     OneToOne            uint8       0           255         0.0          255.0                8                                      LgtMtnCtrl_stMtnTypActv                ---              ---,---        -    
+    LLRMR_rl_X_Ax                DataSlow             local     rel_q0p75           uint8       0           255         0.0          191.25               6                                      rl_msg                                 ---              ---,---        %    
+
+  system constants
+  ================
+
+    name                    category    read       scope     formula    datatype    min(int)    max(int)    min(phys)    max(phys)      formula unit
+    -------------------------------------------------------------------------------------------------------------------------------------------------
+    ACTYP_SY                adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    DOGOV_SY                adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    GSHDEM_AVL_SC           adjustable  Proc_20ms  imported  dez        uint8       0           127         0            127            ---    
+    HEVTYP_SY               adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    INJVLVPS_DIASMALLTI_SY  adjustable  Proc_20ms  imported  dez        uint8       0           1           0            1              ---    
+    LGTMTNCTRL_ENA_SC       adjustable  Proc_20ms  imported  Identity   bool        0           1           0            1              ---    
+    SY_AFIMVAR              adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_ARC                  adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_ASG                  adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_ASM                  adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_FFV                  adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_KUPOT                adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_LENKH                adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_LOWRA                adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_NWS                  adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_NWSA                 adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_PTL                  adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_TMDR                 adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+    SY_TOSP                 adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255            ---    
+
+
+  methods
+  =======
+
+    class                 implementation                       method    componenttype    memloc-code    called by    memloc-data
+    -------------------------------------------------------------------------------------------------------------------------------
+    EDGERISING            U8_MEDIUMNOREINI                     compute   Service Routine  ---            Proc_20ms    MediumNoReIni
+    LOWPASST              U16_20MS_REL_UW_B100_MEDIUMNOREINI   compute   Service Routine  ---            Proc_20ms    MediumNoReIni
+    LOWPASST              U16_20MS_SPG_Q0P00039_MEDIUMNOREINI  compute   Service Routine  ---            Proc_20ms    MediumNoReIni
+    TURNOFFDELAYVARIABLE  U8_MEDIUMNOREINI                     compute   Service Routine  ---            Proc_20ms    MediumNoReIni
+    TURNOFFDELAY          U16_LLRMR_MEDIUMNOREINI              compute   Service Routine  ---            Proc_20ms    MediumNoReIni
+    TURNOFFDELAY          U8_LLRMR_MEDIUMNOREINI               compute   Service Routine  ---            Proc_20ms    MediumNoReIni
+    TURNONDELAYVARIABLE   U8_MEDIUMNOREINI                     compute   Service Routine  ---            Proc_20ms    MediumNoReIni
+    GETBIT_UNSIGNED       U8                                   getBit    Service Routine  ---            Proc_20ms    ---
+    CLOSEDINTERVAL        U8_REL_UB_B100                       out       Service Routine  ---            Proc_20ms    ---
+    EDGERISING            U8_MEDIUMNOREINI                     out       Service Routine  ---            Proc_20ms    MediumNoReIni
+    LOWPASST              U16_20MS_REL_UW_B100_MEDIUMNOREINI   out       Service Routine  ---            Proc_20ms    MediumNoReIni
+    LOWPASST              U16_20MS_SPG_Q0P00039_MEDIUMNOREINI  out       Service Routine  ---            Proc_20ms    MediumNoReIni
+    TURNOFFDELAYVARIABLE  U8_MEDIUMNOREINI                     out       Service Routine  ---            Proc_20ms    MediumNoReIni
+    TURNOFFDELAY          U16_LLRMR_MEDIUMNOREINI              out       Service Routine  ---            Proc_20ms    MediumNoReIni
+    TURNOFFDELAY          U8_LLRMR_MEDIUMNOREINI               out       Service Routine  ---            Proc_20ms    MediumNoReIni
+    TURNONDELAYVARIABLE   U8_MEDIUMNOREINI                     out       Service Routine  ---            Proc_20ms    MediumNoReIni
+    LOWPASST              U16_20MS_REL_UW_B100_MEDIUMNOREINI   reset     Service Routine  ---            Proc_20ms    MediumNoReIni
+
+
+  class instances
+  ===============
+
+    instance                  class                 implementation                       calibration
+    ---------------------------------------------------------------------------------------------------
+    SMI04LLUB_result          SrvX_SearchResultU16  T                                    NOT-ACCESSIBLE
+    SMI08LLUB_result          SrvX_SearchResultU16  T                                    NOT-ACCESSIBLE
+    SNM06LLUW_result          SrvX_SearchResultU16  T                                    NOT-ACCESSIBLE
+    SNS06LLSB_result          SrvX_SearchResultU16  T                                    NOT-ACCESSIBLE
+    STA04LLUB_result          SrvX_SearchResultU16  T                                    NOT-ACCESSIBLE
+    STM04SAUB_result          SrvX_SearchResultU16  T                                    NOT-ACCESSIBLE
+    LLRMR_LgtMtn_Y_Ax_result  SrvX_SearchResultU16  T                                    NOT-ACCESSIBLE
+    LLRMR_rl_X_Ax_result      SrvX_SearchResultU16  T                                    NOT-ACCESSIBLE
+    LLRMR_AusgkritTOFFV_I     TurnOffDelayVariable  U8_MEDIUMNOREINI                     NOT-ACCESSIBLE
+    LLRMR_TDMRESUBTOFFV_I     TurnOffDelayVariable  U8_MEDIUMNOREINI                     NOT-ACCESSIBLE
+    LLRMR_TVGRMRTONV_I        TurnOnDelayVariable   U8_MEDIUMNOREINI                     NOT-ACCESSIBLE
+    LLRMR_TVRESLLTOFF_I       TurnOffDelay          U16_LLRMR_MEDIUMNOREINI              NOT-ACCESSIBLE
+    LLRMR_TVRESTOTOFF_I       TurnOffDelay          U8_LLRMR_MEDIUMNOREINI               NOT-ACCESSIBLE
+    LLRMR_creepactER_I        EdgeRising            U8_MEDIUMNOREINI                     NOT-ACCESSIBLE
+    LLRMR_dmrLT_I             LowpassT              U16_20MS_REL_UW_B100_MEDIUMNOREINI   NOT-ACCESSIBLE
+    LLRMR_dmr_ausgLT_I        LowpassT              U16_20MS_REL_UW_B100_MEDIUMNOREINI   NOT-ACCESSIBLE
+    LLRMR_stTOFF_I            TurnOffDelay          U8_LLRMR_MEDIUMNOREINI               NOT-ACCESSIBLE
+    LLRMR_ubsqLT_I            LowpassT              U16_20MS_SPG_Q0P00039_MEDIUMNOREINI  NOT-ACCESSIBLE
+
+
+STST_IMPL (MediumNoReIni)
+=========================
+
+  variables
+  =========
+
+    name                memloc  read     write  message   allow   direct  scope     memory    formula            datatype  min(int)  max(int)  min(phys)  max(phys)           array    display    formula unit    message group
+                                                type      direct  access                                                                                                      size     format 
+                                                          access                                                                                                                              
+    ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    CEngDsT_t           ---     process         message   ---     false   imported  Volatile  Temp_Cels          sint16    -32768    32767     -3549.94   3003.56             ---      ---        deg C    
+    Epm_nEng            ---     process         message   ---     false   imported  Volatile  EngN               sint16    -32768    32767     -16384.0   16383.5             ---      ---        rpm    
+    HLSDem_nSetPLoDiff  ---     process         message   ---     false   imported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0   16383.5             ---      ---        1/min    
+    mifa_w_msg          ---     process         message   ---     false   imported  Volatile  rel_uw_b100        uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    tans_msg            ---     process         message   ---     false   imported  Volatile  temp_ub_q0p75_o48  uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+
+

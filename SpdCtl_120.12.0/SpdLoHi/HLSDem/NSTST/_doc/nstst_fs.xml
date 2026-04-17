@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:ML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.ml.dtd">
+<!-- File is updated by LwsUpdater version 2.4.1 by tpa4cob at 16:52:22, 21 July 2011 -->
+<MSRSW> 
+  <CATEGORY SI="DGS01">Fs</CATEGORY> 
+  <ADMIN-DATA> 
+	 <LANGUAGE>de</LANGUAGE> 
+	 <USED-LANGUAGES> 
+		<L-10 L="de">de</L-10> 
+		<L-10 L="en">en</L-10> 
+		<L-10 L="fr">fr</L-10> 
+		<L-10 L="it">it</L-10> 
+	 </USED-LANGUAGES> 
+	 <COMPANY-DOC-INFOS> 
+		<COMPANY-DOC-INFO> 
+		  <COMPANY-REF>RB</COMPANY-REF> 
+		  <SDGS> 
+			 <SDG GID="RBHead-eASEE-Keywords"> 
+				<SD GID="Filename">nstst_fs.xml</SD> 
+				<SD GID="Author"></SD> 
+				<SD GID="Function">This version is created by migration tool</SD> 
+				<SD GID="Domain">SDOM</SD> 
+				<SD GID="User">SAX1COB</SD> 
+				<SD GID="Date">12.08.2015</SD> 
+				<SD GID="Class">TDOC</SD> 
+				<SD GID="Name">nstst</SD> 
+				<SD GID="Variant">5.0.0</SD> 
+				<SD GID="Revision">4</SD> 
+				<SD GID="Type">XML</SD> 
+				<SD GID="State">AVAILABLE</SD> 
+				<SD GID="UniqueName"></SD> 
+				<SD GID="Component"></SD> 
+				<SD GID="Generated"></SD> 
+				<SD GID="History">
+
+5.0.0; 4     12.08.2015 SAX1COB
+  #AutoGenerateVersionComment(RQ1Only)#
+
+5.0.0; 3     13.04.2015 JUT2ABT
+  Small docu change - visibility of Break hierarchy
+
+5.0.0; 2     31.03.2015 JUT2ABT
+  Added syc.h #include and pragma
+  Changed NoReIni IMPL to ReIni
+
+5.0.0; 1     30.03.2015 JUT2ABT
+  MDG1 migration TM1
+
+5.0.0; 0     30.03.2015 JUT2ABT
+  Merge with NSEVT 1.1.0;0
+
+4.0.0; 0     29.07.2011 TPA4COB
+  Initial import from Nestor 
+       Object in Nestor : 
+       Domain :ARCUS
+       Class :FKTB
+       Object name :NSTST
+       Variant :5.30
+       Revision :1
+
+</SD> 
+			 </SDG> 
+		  </SDGS> 
+		</COMPANY-DOC-INFO> 
+	 </COMPANY-DOC-INFOS> 
+  </ADMIN-DATA> 
+  <SW-SYSTEMS> 
+	 <SW-SYSTEM> 
+		<LONG-NAME> 
+		  <L-4 L="de">EDC/ME(D)</L-4> 
+		  <L-4 L="en">EDC/ME(D)</L-4> 
+		  <L-4 L="fr">EDC/ME(D)</L-4> 
+		  <L-4 L="it">EDC/ME(D)</L-4> 
+		</LONG-NAME> 
+		<SHORT-NAME>MEDC17</SHORT-NAME> 
+		<SW-COMPONENT-SPEC> 
+		  <SW-COMPONENTS> 
+			 <SW-FEATURE> 
+				<LONG-NAME> 
+				  <L-4 L="de">NSTST</L-4> 
+				  <L-4 L="en">NSTST</L-4> 
+				  <L-4 L="fr">NSTST</L-4> 
+				  <L-4 L="it">NSTST</L-4> 
+				</LONG-NAME> 
+				<SHORT-NAME>NSTST</SHORT-NAME> 
+				<CATEGORY>FCT</CATEGORY> 
+				<ADMIN-DATA> 
+				  <LANGUAGE>de</LANGUAGE> 
+				  <USED-LANGUAGES> 
+					 <L-10 L="de">de</L-10> 
+					 <L-10 L="en">en</L-10> 
+					 <L-10 L="fr">fr</L-10> 
+					 <L-10 L="it">it</L-10> 
+				  </USED-LANGUAGES> 
+				</ADMIN-DATA> 
+				<SW-FEATURE-DEF> 
+				  <FIGURE> 
+					 <FIGURE-CAPTION ID="ID25183816125696"> 
+						<LONG-NAME> 
+						  <L-4 L="FOR-ALL">NSTST/Main</L-4> 
+						</LONG-NAME> 
+						<SHORT-NAME>NSTST.Main</SHORT-NAME> 
+					 </FIGURE-CAPTION> 
+					 <L-GRAPHIC L="for-all"> 
+						<GRAPHIC NOTATION="EPS" SI="ASCET-GG"></GRAPHIC> 
+					 </L-GRAPHIC> 
+				  </FIGURE> 
+				  <FIGURE><FIGURE-CAPTION><LONG-NAME>
+						  <L-4 L="for-all">NSTST/Main/Break</L-4></LONG-NAME><SHORT-NAME>NSTST.Main.Break</SHORT-NAME></FIGURE-CAPTION><L-GRAPHIC L="for-all">
+						<GRAPHIC SI="ASCET-GG"></GRAPHIC></L-GRAPHIC>
+				  </FIGURE> 
+				</SW-FEATURE-DEF> 
+				<SW-FEATURE-DESC> 
+				  <CHAPTER ID="ID30317322092968"> 
+					 <LONG-NAME> 
+						<L-4 L="for-all">Task of the function</L-4> 
+					 </LONG-NAME> 
+					 <P> 
+						<L-1 L="for-all">The module allows the setting of the desired engine speed depending on the gear lever position via the tester. The requested, tester based idle speed is provided via <TT TYPE="SW-VARIABLE">nsoltst_msg</TT>. This idle speed setpoint can be further increase by the speed offset <TT TYPE="SW-VARIABLE">nsoloffs_msg</TT> based on the modeled inlet valve temperature <TT TYPE="SW-VARIABLE">evtmod_msg</TT> (for details refer to FC: %LLRNSTAT). Note: the functionality of this module is used only in workshops.</L-1> 
+					 </P> 
+					 <P SYSCOND="SY_AFIMVAR==5"> 
+						<L-1 L="for-all">If <E TYPE="BOLD">SY_AFIMVAR == 5</E>, an additional engine speed setpoint can be used during lambda imbalance diagnosis. This functionality is enabled via the tester by setting bit <TT TYPE="SW-VARIABLE">CILCN_bIdl</TT>. </L-1> 
+					 </P> 
+				  </CHAPTER> 
+				  <CHAPTER ID="ID72423290429193"> 
+					 <LONG-NAME> 
+						<L-4 L="for-all">Structure of the function</L-4> 
+					 </LONG-NAME> 
+					 <P> 
+						<L-1 L="for-all">This module is identical in structure to other modules that request an increase in desired engine idle speed. The requirement for the increase of the desired engine speed is sent to the function %LLRNSTAT that co-ordinates all requirements and then filters the required desired engine speed.</L-1> 
+					 </P> 
+					 <P SYSCOND="SY_NSTST&gt;1"> 
+						<L-1 L="for-all">If <E TYPE="BOLD">SY_NSTST &gt; 1</E>, the interface <TT TYPE="SW-VARIABLE">nsmodtst_msg</TT> allows to modify the prioritisation of <TT TYPE="SW-VARIABLE">nsoltst_msg</TT> in %LLRNSTAT and/or to deactivate filtering. For details, please refer to the documentation of %LLRNSTAT. The functionality of <TT TYPE="SW-VARIABLE">nsmodtst_msg</TT> can be calibrated via <TT TYPE="SW-CALPRM">MODNSTST</TT>. </L-1> 
+					 </P> 
+				  </CHAPTER> 
+				  <CHAPTER ID="ID57547705479029"> 
+					 <LONG-NAME> 
+						<L-4 L="for-all"> Content of the function</L-4> 
+					 </LONG-NAME> 
+					 <P> 
+						<L-1 L="for-all">The engine speed offset <TT TYPE="SW-VARIABLE">nsoltst_msg</TT> is set to the value <TT TYPE="SW-VARIABLE">I14229Appl_nIdlSpdSet</TT> which is given through the tester. <TT TYPE="SW-VARIABLE">nsoltst_msg</TT> is calculated depending on the gear leaver position. The value of <TT TYPE="SW-VARIABLE">I14229Appl_nIdlSpdSet</TT> is updated to <TT TYPE="SW-VARIABLE">nsoltst_msg</TT> whenever the vehicle gear lever is in neutral position for vehicles with manual transmission or in park position for vehicles with automatic transmission. </L-1> 
+					 </P> 
+					 <P SYSCOND="SY_AFIMVAR==5"> 
+						<L-1 L="for-all">If lambda imbalance diagnosis is active, <TT TYPE="SW-VARIABLE">nsoltst_msg</TT> is set to the calibratable idle speed setpoint <TT TYPE="SW-CALPRM">CILCNNSTST</TT>. </L-1> 
+					 </P> 
+					 <P SYSCOND="SY_NSTST&gt;1"> 
+						<L-1 L="for-all">The value <TT TYPE="SW-VARIABLE">nsmodtst_msg</TT> will be set to 0 if no tester service is active. </L-1> 
+					 </P> 
+				  </CHAPTER> 
+				</SW-FEATURE-DESC> 
+				<SW-APPLICATION-NOTES> 
+				</SW-APPLICATION-NOTES> 
+				<ADD-INFO VIEW="INTERNAL"> 
+				</ADD-INFO> 
+			 </SW-FEATURE> 
+		  </SW-COMPONENTS> 
+		</SW-COMPONENT-SPEC> 
+	 </SW-SYSTEM> 
+  </SW-SYSTEMS> 
+</MSRSW> 

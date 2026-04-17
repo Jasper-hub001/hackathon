@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.dtd">
+
+<MSRSW>
+  <CATEGORY>ConfData</CATEGORY>
+  <ADMIN-DATA>
+    <LANGUAGE>en</LANGUAGE>
+    <COMPANY-DOC-INFOS>
+      <COMPANY-DOC-INFO>
+        <COMPANY-REF>RB</COMPANY-REF>
+        <SDGS>
+          <SDG GID="RBHead-eASEE-Keywords">
+            <SD GID="Filename">nspts_ascet_confdata.xml</SD>
+            <SD GID="Author"></SD>
+            <SD GID="Function">Revision created to take care review points</SD>
+            <SD GID="Domain">SDOM</SD>
+            <SD GID="User">KIRD1KOR</SD>
+            <SD GID="Date">16.07.2024</SD>
+            <SD GID="Class">CONFDATA</SD>
+            <SD GID="Name">nspts_ascet</SD>
+            <SD GID="Variant">7.2.0</SD>
+            <SD GID="Revision">1</SD>
+            <SD GID="Type">XML</SD>
+            <SD GID="State">AVAILABLE</SD>
+            <SD GID="UniqueName"></SD>
+            <SD GID="Component"></SD>
+            <SD GID="Generated"></SD>
+            <SD GID="FDEF"></SD>
+            <SD GID="History">
+
+7.2.0; 1     16.07.2024 KIRD1KOR
+  -
+
+7.2.0; 0     10.07.2024 KIRD1KOR
+  -
+
+7.1.0; 3     27.01.2017 MRO4COB
+  .
+
+7.1.0; 2     24.12.2016 MRO4COB
+  -
+
+7.1.0; 1     05.12.2016 MRO4COB
+  .
+
+7.1.0; 0     21.09.2016 GOU1HC
+  -
+
+7.0.0; 3     29.05.2015 ZUS5WI
+  -TM rework after review
+
+7.0.0; 2     26.02.2015 ZUS5WI
+  -
+  
+  TM Step 2
+
+7.0.0; 1     23.02.2015 ZUS5WI
+  - TM Step 1
+
+7.0.0; 0     20.02.2015 ZUS5WI
+  -
+  
+  TM ASCET version change
+
+</SD>
+            <SD GID="ASCET-User">KIRD1KOR</SD>
+            <SD GID="ASCET-Date">16.07.2024 09:52</SD>
+            <SD GID="ASCET-Component-Name">NSPTS</SD>
+            <SD GID="ASCET-Component-Implementation">IMPL</SD>
+            <SD GID="ASCET-Version/Installation">ASCET V6.4.5 RB-PSEC 1.4</SD>
+            <SD GID="ASCET-MSRSW-Writer-Version">V13.11</SD>
+            <SD GID="ASCET-Target">mdg1</SD>
+          </SDG>
+        </SDGS>
+      </COMPANY-DOC-INFO>
+    </COMPANY-DOC-INFOS>
+  </ADMIN-DATA>
+  <SW-SYSTEMS>
+    <SW-SYSTEM>
+      <LONG-NAME>EDC/ME(D)17</LONG-NAME>
+      <SHORT-NAME>MEDC17</SHORT-NAME>
+      <CONF-SPEC>
+        <CONF-ITEMS>
+          <CONF-SOURCE>
+            <SW-FEATURE-REF>NSPTS</SW-FEATURE-REF>
+          </CONF-SOURCE>
+          <CONF-ITEM>
+            <SHORT-NAME>OS</SHORT-NAME>
+            <CONF-RULES-EDITION>1</CONF-RULES-EDITION>
+            <CONF-ITEMS>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>NSPTS_Proc_200ms</VT>
+              </CONF-ITEM>
+            </CONF-ITEMS>
+          </CONF-ITEM>
+        </CONF-ITEMS>
+      </CONF-SPEC>
+    </SW-SYSTEM>
+  </SW-SYSTEMS>
+  <MATCHING-DCIS>
+    <MATCHING-DCI>
+      <SHORT-LABEL>ConfData</SHORT-LABEL>
+    </MATCHING-DCI>
+  </MATCHING-DCIS>
+</MSRSW>

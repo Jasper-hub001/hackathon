@@ -1,0 +1,48 @@
+<!-- File Generated: 26.12.2016 at 11:42:14 -->
+<!-- Tool: ASCET V6.2.1 RB-DGS 2.3 -->
+<!-- Project: NSTSTp_5_1_0 -->
+<!-- Target: Generic:MDG1 [V6.2.1.34.56] -->
+
+NSTST_IMPL (SlowNoReIni)
+========================
+
+  variables
+  =========
+
+    name                   memloc         read       write      message   allow   direct  scope     memory    formula            datatype  min(int)  max(int)  min(phys)  max(phys)
+                                                                type      direct  access                                                                                           
+                                                                          access                                                                                                   
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    B_nswo1_msg            ---            Proc_20ms             message   ---     false   imported  Volatile  Identity           bit       0         1         0          1        
+    CILCN_bIdl             ---            Proc_20ms             message   ---     false   imported  Volatile  Identity           bit       0         1         0          1        
+    dnststmin_msg          MediumNoReIni             Proc_20ms  message   true    false   exported  Volatile  nmot_q10           sint8     -128      127       -1280.0    1270.0   
+    evtmod_msg             ---            Proc_20ms             message   ---     false   imported  Volatile  temp_ub_q0p75_o48  uint8     0         255       -48.0      143.25   
+    Gbx_stGearLvrVal       ---            Proc_20ms             message   ---     false   imported  Volatile  OneToOne           uint8     0         255       0.0        255.0    
+    I14229Appl_nIdlSpdSet  ---            Proc_20ms             message   ---     false   imported  Volatile  nmot_uw_q0p25      uint16    0         65535     0.0        16383.75 
+    nsmodtst_msg           MediumNoReIni             Proc_20ms  message   true    false   exported  Volatile  OneToOne           uint8     0         255       0.0        255.0    
+    nsoloffs_msg           MediumNoReIni             Proc_20ms  message   true    false   exported  Volatile  nmot_ub_q10        uint8     0         255       0.0        2550.0   
+    nsoltst_msg            MediumNoReIni             Proc_20ms  message   true    false   exported  Volatile  nmot_q10           uint8     0         255       0.0        2550.0   
+    PT_stTraType           ---            Proc_20ms             message   ---     false   imported  Volatile  OneToOne           uint8     0         255       0.0        255.0    
+    Tra_numGear            ---            Proc_20ms             message   ---     false   imported  Volatile  OneToOne           sint8     -128      127       -128.0     127.0    
+
+
+  parameter
+  =========
+
+    name        memloc    read       scope  formula      datatype  min(int)  max(int)  min(phys)  max(phys)
+    -------------------------------------------------------------------------------------------------------
+    CILCNNSTST  DataSlow  Proc_20ms  local  nmot_q10     uint8     0         255       0.0        2550.0   
+    DNEVTMOD    DataSlow  Proc_20ms  local  nmot_ub_q10  uint8     0         255       0.0        2550.0   
+    MODNSTST    DataSlow  Proc_20ms  local  OneToOne     uint8     0         255       0          255      
+
+
+  system constants
+  ================
+
+    name        category    read       scope     formula   datatype  min(int)  max(int)  min(phys)  max(phys)
+    ---------------------------------------------------------------------------------------------------------
+    SY_AFIMVAR  adjustable  Proc_20ms  imported  OneToOne  uint8     0         255       0          255      
+    SY_NSTST    adjustable  Proc_20ms  imported  OneToOne  uint8     0         255       0          255      
+    TRA_MT      adjustable  Proc_20ms  imported  OneToOne  uint8     0         255       0          255      
+
+

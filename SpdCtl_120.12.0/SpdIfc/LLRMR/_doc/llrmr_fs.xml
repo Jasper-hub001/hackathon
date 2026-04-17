@@ -1,0 +1,2459 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:ML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.ml.dtd">
+<MSRSW>
+    <!--File is edited by LEA [15-09-2022, 10:35:02]-->
+    <CATEGORY SI="DGS01">Fs</CATEGORY>
+    <ADMIN-DATA>
+        <LANGUAGE>en</LANGUAGE>
+        <USED-LANGUAGES>
+            <L-10 L="de">de</L-10>
+            <L-10 L="en">en</L-10>
+            <L-10 L="fr">fr</L-10>
+            <L-10 L="it">it</L-10>
+        </USED-LANGUAGES>
+        <COMPANY-DOC-INFOS>
+            <COMPANY-DOC-INFO>
+                <COMPANY-REF>RB</COMPANY-REF>
+                <SDGS>
+                    <SDG GID="RBHead-eASEE-Keywords">
+                        <SD GID="DQI" SI="GREEN">100%</SD>
+                        <SD GID="Filename">llrmr_fs.xml</SD>
+                        <SD GID="Author"/>
+                        <SD GID="Function">This version is created by migration tool</SD>
+                        <SD GID="Domain">SDOM</SD>
+                        <SD GID="User">DCO2KOR</SD>
+                        <SD GID="Date">15.09.2022</SD>
+                        <SD GID="Class">TDOC</SD>
+                        <SD GID="Name">llrmr</SD>
+                        <SD GID="Variant">13.2.1_1.2.0</SD>
+                        <SD GID="Revision">0</SD>
+                        <SD GID="Type">XML</SD>
+                        <SD GID="State">AVAILABLE</SD>
+                        <SD GID="UniqueName"/>
+                        <SD GID="Component"/>
+                        <SD GID="Generated"/>
+                        <SD GID="History">
+
+13.2.1_1.2.0; 0     15.09.2022 DCO2KOR
+  -
+
+13.2.1_1.1.0; 1     05.11.2020 JUM1COB
+  -
+
+13.2.1_1.1.0; 0     22.10.2020 JUM1COB
+  .
+
+13.2.1_1.0.0; 0     02.12.2019 RSN1COB
+  RQONE01594687
+
+13.0.0; 2     23.09.2015 RVA2ABT
+  Workitem RQONE00695624
+
+13.0.0; 1     19.03.2015 GRE2FR
+  Technology Migration Step 0
+
+13.0.0; 0     16.03.2015 GRE2FR
+  Technology Migration Step 0
+
+7.1.0; 1     30.07.2013 MSS5WI
+  Revision after review
+
+7.1.0; 0     19.07.2013 MSS5WI
+  Check-In of FC_LLRMR
+  Changes for GSH implementation.
+
+7.0.0; 0     20.02.2012 HSU1COB
+  Initial import from Nestor 
+       Object in Nestor : 
+       Domain :ARCUS
+       Class :FKTB
+       Object name :LLRMR
+       Variant :46.10
+       Revision :4
+
+</SD>
+                    </SDG>
+                </SDGS>
+            </COMPANY-DOC-INFO>
+        </COMPANY-DOC-INFOS>
+    </ADMIN-DATA>
+    <SW-SYSTEMS>
+        <SW-SYSTEM>
+            <LONG-NAME>
+                <L-4 L="for-all">EDC/ME(D)</L-4>
+            </LONG-NAME>
+            <SHORT-NAME>MEDC17</SHORT-NAME>
+            <SW-COMPONENT-SPEC>
+                <SW-COMPONENTS>
+                    <SW-FEATURE>
+                        <LONG-NAME>
+                            <L-4 L="de">LLRMR</L-4>
+                            <L-4 L="en">LLRMR</L-4>
+                            <L-4 L="fr">
+                                <?xm-replace_text {L-4 fr}?>
+                            </L-4>
+                            <L-4 L="it">
+                                <?xm-replace_text {L-4 it}?>
+                            </L-4>
+                        </LONG-NAME>
+                        <SHORT-NAME>LLRMR</SHORT-NAME>
+                        <CATEGORY>FCT</CATEGORY>
+                        <ADMIN-DATA>
+                            <LANGUAGE/>
+                            <USED-LANGUAGES>
+                                <L-10 L="de">de</L-10>
+                                <L-10 L="en">en</L-10>
+                                <L-10 L="fr"/>
+                                <L-10 L="it"/>
+                            </USED-LANGUAGES>
+                        </ADMIN-DATA>
+                        <SW-FEATURE-DEF>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <P SYSCOND="(i(SY_PTL)==1)&amp;&amp;(i(DOGOV_SY)==0)&amp;&amp;(i(SY_TOSP)==2)&amp;&amp;(i(LGTMTNCTRL_ENA_SC)==1)">
+                                <L-1 L="de">basierend auf der <TT TYPE="SW-VARIABLE">B_ll_msg</TT> Bedingung, <TT TYPE="SW-VARIABLE">SpdGov_tqResvLgtCtrl</TT> wird mit dem Produkt berechnet von <TT TYPE="SW-VARIABLE">dmrllr_w_msg</TT> und <TT TYPE="SW-VARIABLE">fmi2trq_w_msg</TT>
+                                </L-1>
+                                <L-1 L="en">Based on <TT TYPE="SW-VARIABLE">B_ll_msg</TT> condition,<TT TYPE="SW-VARIABLE">SpdGov_tqResvLgtCtrl</TT> is calculated with the product of <TT TYPE="SW-VARIABLE">dmrllr_w_msg</TT> and <TT TYPE="SW-VARIABLE">fmi2trq_w_msg</TT>
+                                    <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_2</TT>
+                                </L-1>
+                                <L-1 L="fr"/>
+                                <L-1 L="it"/>
+                            </P>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/DISTRIBUTION</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.DISTRIBUTION</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/BREAK</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.BREAK</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                                <L-1 L="de">Berechnung der relativen Drehmomentreserve für Längsrichtung Steuerung<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1</TT>
+                                </L-1>
+                                <L-1 L="en">calculation of relative torque reserve for Longitudinal control <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1</TT>
+                                </L-1>
+                                <L-1 L="fr"/>
+                                <L-1 L="it"/>
+                            </P>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_BASE</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_BASE</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_OFFS</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_OFFS</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_ALTITUDE_AND_TEMP</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_ALTITUDE_AND_TEMP</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_OFFS/TORQUE_RESERVE_AFTER_START</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_OFFS.TORQUE_RESERVE_AFTER_START</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_OFFS/TORQUE_RESERVE_ALTITUDE</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_OFFS.TORQUE_RESERVE_ALTITUDE</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_OFFS/TORQUE_RESERVE_UNDERSPEED</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_OFFS.TORQUE_RESERVE_UNDERSPEED</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_OFFS/TORQUE_RESERVE_AC</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_OFFS.TORQUE_RESERVE_AC</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_OFFS/TORQUE_RESERVE_DIAGINJVLV</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_OFFS.TORQUE_RESERVE_DIAGINJVLV</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_MAX</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_MAX</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_ACC_OFFS</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_ACC_OFFS</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_ACC_OFFS/TORQUE_RESERVE_CREEP</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_ACC_OFFS.TORQUE_RESERVE_CREEP</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_ACC_OFFS/TORQUE_RESERVE_LOW_VOLT</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_ACC_OFFS.TORQUE_RESERVE_LOW_VOLT</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_ACC_MAX</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_ACC_MAX</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_ACC_MAX/B_KUPLAUS</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_ACC_MAX.B_KUPLAUS</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_AFIM</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_AFIM</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/TORQUE_RESERVE_NON_IDLE</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_NON_IDLE</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/LIMITATION_AND_OFFSET</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.LIMITATION_AND_OFFSET</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION>
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRMR/TORQUE_RESERVE_MAIN/FILTER</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRMR.TORQUE_RESERVE_MAIN.FILTER</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                        </SW-FEATURE-DEF>
+                        <SW-FEATURE-DESC>
+                            <P>
+                                <L-1 L="de">Die Momentenreserve dient dazu den Betriebspunkt des Motors derart zu bestimmen, dass der Zündwinkel nicht am optimalen Zündzeitpunkt liegt. Dadurch ist gewährleistet, dass durch einen Zündwinkelsprung in Richtung des Optimums noch ein Drehmomentzuwachs möglich ist. In dieser Funktion wird definiert wie groß die mögliche Drehmomentreserve sein soll:</L-1>
+                                <L-1 L="en">The torque margin serves to determine the operating point of the engine such that the ignition angle does not lie at the optimum ignition point. Thereby it is ensured that by an ignition-angle jump into the direction optimum a torque increase is still possible. This function defines how large the possible torque margin shall be:</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Im Normalfall wird die Drehmomentreserve aus dem Kennfeld  <TT TYPE="SW-CALPRM">KFMRES</TT> (abhängig von  <TT TYPE="SW-VARIABLE">Epm_nEng</TT> und von  <TT TYPE="SW-VARIABLE">mifa_w_msg</TT>) entnommen. In der Regel ist man bestrebt sie so gering wie möglich zu halten, um den Wirkungsgrad des Motors nicht unnötig zu verschlechtern. Bei eingelegtem Gang wird für die Momentenreserve ein separates Kennfeld  <TT TYPE="SW-CALPRM">KFMRESFS</TT> verwendet hierbei kann die Momentenreserve abhängig von Geschwindigkeit und Temperatur über den Faktor  <TT TYPE="SW-CALPRM">KFFKTMRFS</TT> zurückgenommen werden.</L-1>
+                                <L-1 L="en">Usually the torque margin is obtained from the map  <TT TYPE="SW-CALPRM">KFMRES</TT> (dependent on  <TT TYPE="SW-VARIABLE">HLSDem_nSetPLoDiff</TT> and on  <TT TYPE="SW-VARIABLE">CEngDsT_t</TT>). The aim usually is to keep it as low as possible, though not unnecessarily worsen the efficiency of the engine. For engaged gear a separate map  <TT TYPE="SW-CALPRM">KFMRESFS</TT> is used. The torque reserve can be reduced by using the map  <TT TYPE="SW-CALPRM">KFFKTMRFS</TT> depending on vehicle speed and temperature.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Begrenzt wird die Momentenreserve durch die temperaturabhängige Kennlinie KLMRESLI.</L-1>
+                                <L-1 L="en">The characteristic curve KLMRESLI ( <TT TYPE="SW-VARIABLE">CEngDsT_t</TT>) create the limit of the torque margin serves.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Um beim Anfahren, falls der Fahrer droht den Motor abzuwürgen, noch etwas mehr Drehmoment bereitstellen zu können, wird bei getretener Kupplung  ( <TT TYPE="SW-VARIABLE">Clth_st</TT>.0=1) und niederer Fahrgeschwindigkeit  ( <TT TYPE="SW-VARIABLE">VehV_v</TT> &lt; <TT TYPE="SW-CALPRM">VANF</TT>) auf eine Momentenreserve aus dem Kennfeld  <TT TYPE="SW-CALPRM">KFMRESK</TT> umgeschaltet. Ist die Kupplung ganz durchgedrückt (bis Interlock - Schalter) wird die Momentenreserve durch das Kennfeld  <TT TYPE="SW-CALPRM">KFMRESI</TT> vorgegeben. Die Umschaltung beim Treten der Kupplung erfolgt ungefiltert, beim Loslassen der Kupplung erfolgt die Umschaltung gefiltert. Über den Gradienten des Pedalwinkels der Kupplung kann eine zusätzliche Momentenreserve aufgebaut werden, welche anschließend wieder über eine Rampe zurückgenommen wird.</L-1>
+                                <L-1 L="en">To be able to make available a little more torque when starting to drive, should the driver be about to stall the engine, a switch to a torque margin from the map  <TT TYPE="SW-CALPRM">KFMRESK</TT> is performed at operated clutch  ( <TT TYPE="SW-VARIABLE">Clth_st</TT>.0=1) and low driving speed  ( <TT TYPE="SW-VARIABLE">VehV_v</TT> &lt; <TT TYPE="SW-CALPRM">VANF</TT>). If the cltuch pedal is pressed to the limit (interlock - switch is active) the torque reserve is defined by  <TT TYPE="SW-CALPRM">KFMRESI</TT>. The switch-over, when stepping onto the clutch is performed unfiltered, when the clutch is released the switch-over is filtered. An additional torque margin is calculated depending on the gradient of clutch-pedal angle.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Tritt dann doch ein Drehzahleinbruch auf, weil die LLR es nicht über die Zündung geschafft hat, eine zugeschaltete Last zu kompensieren, wird die Drehmomentenreserve auf einen höheren Wert  <TT TYPE="SW-CALPRM">MRESLL</TT> vergrößert. Für die Zeit  <TT TYPE="SW-CALPRM">TVRESLL</TT> wird die erhöhte Momentenreserve beibehalten, bevor sie über die Rampe  <TT TYPE="SW-CALPRM">DMRESLL</TT> wieder auf ihren normalen Wert heruntergeregelt wird . <TT TYPE="SW-CALPRM">DMRESLL</TT> ist ein negativer Wert !. Die soeben beschriebene Funktionalität ist hilfreich bei Beanspruchung der Lenkhilfe. Die erste Beanspruchung mit einem Drehzahleinbruch vergrößert die Momentenreserve, so dass bei folgenden Beanspruchungen (z.B. beim Einparken) nur noch ein geringer Drehzahleinbruch auftritt.</L-1>
+                                <L-1 L="en">If nevertheless a speed drop occurs, since the LLR was not able to compensate a thrown on load by means of the ignition, then the torque margin is increased to a higher value  <TT TYPE="SW-CALPRM">MRESLL</TT>. The increased torque margin is maintained for the time  <TT TYPE="SW-CALPRM">TVRESLL</TT>, before it is controlled down to its normal value again via the ramp  <TT TYPE="SW-CALPRM">DMRESLL</TT> . <TT TYPE="SW-CALPRM">DMRESLL</TT> is a negative value!. The just described functionality is useful when the steering boost is used. The first use with an engine speed drop increases the torque margin so that only a minor speed drop occurs when the steering boost is used again (e.g. when parking).</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Für Fahrzeuge mit Klimaanlage  ( <TT TYPE="SW-SYSTEMCONST">ACTYP_SY</TT> &gt; 0) kann ein spezieller Momentenreserve-Offset  <TT TYPE="SW-CALPRM">KFMRESAC</TT> berücksichtigt werden. Dieser wird nur in der Summenbildung berücksichtigt falls  <TT TYPE="SW-VARIABLE">B_koe_msg</TT> = Wahr ist. </L-1>
+                                <L-1 L="en">For vehicles with air conditioner  ( <TT TYPE="SW-SYSTEMCONST">ACTYP_SY</TT> &gt; 0) it is possible to get an specific torque reserve offset  <TT TYPE="SW-CALPRM">KFMRESAC</TT>. This offset is only cosidered if  <TT TYPE="SW-VARIABLE">B_koe_msg</TT> = true.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Für Projekte, die das "Air Fuel Imbalance Monitoring (AFIM)" Verfahren CILCN (Cylinder individual lambda control by engine speed) kann die Momentenresereve reduziert werden.</L-1>
+                                <L-1 L="en">For projects with Air Fuel Imbalance Monitoring (AFIM) which uses the Cylinder individual lambda control by engine speed method (CILCN) an additional negative torque reserve offset is used to reduce the torque reserve if  <TT TYPE="SW-VARIABLE">CILCN_bIdl</TT> is true. </L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Vor dem Einschalten des Klimakompressors wird eine Drehmomentenreserve  <TT TYPE="SW-VARIABLE">dmrac_msg</TT> aufgebaut um das Einschalten des Kompressors fast drehzahlneutral gestalten zu können. Der Motor wird in einen Betriebspunkt mit höherer Momentenreserve gebracht, bevor die Last zugeschaltet wird.</L-1>
+                                <L-1 L="en">A torque margin  <TT TYPE="SW-VARIABLE">dmrac_msg</TT> is built up prior to the air-conditioner compressor being activated, so as to be able to perform the activation of the compressor at just about neutral speed. The engine is taken to an operating point with higher torque margin before the load is thrown on.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Ist ein automatisiertes Schaltgetriebe verbaut, kann dieses über dmrkriech eine (kurzzeitige) Momentenreserve anfordern, um die Drehzahl beim Ankriechvorgang stabil zu halten.</L-1>
+                                <L-1 L="en">If there is one, the automated gear-box can demand a (shorttime) torque margin via dmrkriech in order to keep the engine speed stable during creeping.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Falls von der Servolenkung die Information  <TT TYPE="SW-VARIABLE">B_sl_msg</TT> kommt, wird die Momentenreserve nach unten auf  <TT TYPE="SW-CALPRM">MRESSL</TT> begrenzt. </L-1>
+                                <L-1 L="en">If the information  <TT TYPE="SW-VARIABLE">B_sl_msg</TT> comes from the power steering, the torque margin is low-limited to  <TT TYPE="SW-CALPRM">MRESSL</TT>.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Mittels  <TT TYPE="SW-VARIABLE">vstmdr_msg</TT> kann die Momentenreserve in der Werkstatt verändert werden (siehe %TKMWL).</L-1>
+                                <L-1 L="en">The torque margin can be changed in the workshop by means of  <TT TYPE="SW-VARIABLE">vstmdr_msg</TT> (cf. %TKMWL).</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Es wird stets das größte der geforderten Reservemomente ausgewählt.</L-1>
+                                <L-1 L="en">Of the requested torque margins always the higher one is chosen.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Falls das Bit B_nswo1 gesetzt wird, erfolgt eine Teilabschaltung der Funktion, nur noch die Momentenreserve für das Einschalten des Klimakompressors wird weiter betrachtet.</L-1>
+                                <L-1 L="en">If the bit B_nswo1 is set, a partial deactivation of the function takes place. Only the torque margin for the activation of the air-conditioner compressor is still taken into consideration. </L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Befindet sich das Fahrzeug nicht im Leerlauf, so kann bei getretener Kupplung auch eine Momentenreserve aus dem Kennfeld  <TT TYPE="SW-CALPRM">KFMRESNL</TT> gefordert werden. Dies kann z.B. hilfreich sein, wenn der Fahrer leicht Gas gibt beim Anfahren oder wenn der Motor bei leichtem Gasgeben droht auszugehen.</L-1>
+                                <L-1 L="en">If the vehicle is not in the idle mode, a torque margin can also be requested from the map  <TT TYPE="SW-CALPRM">KFMRESNL</TT> prior to the clutch being released. This can be of assistance e.g. if the driver accelerates slightly when starting to drive or if the engine is about to stall while accelerating slightly. </L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Das Kennfeld  <TT TYPE="SW-CALPRM">KFMRESKH</TT> kann bei Katheizkonzepten mit Thermoreaktor verwendet werden. Es stellt eine obere Begrenzung der Momentenreserve im Leerlauf da. Dies kann sinnvoll sein, um die Zündwinkelspätverstellung zu begrenzen.</L-1>
+                                <L-1 L="en">The map  <TT TYPE="SW-CALPRM">KFMRESKH</TT> can be used for catalyst heating concepts with thermal reactor. It constitutes an upper limitation of the torque margin at idle. This can be useful to limit the ignition-angle timing retard.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Das Kennfeld  <TT TYPE="SW-CALPRM">KFMRESTA</TT> kann verwendet werden, um abhängig von der Umgebungstemperatur eine zusätzliche Zündwinkel- spätverstellung zu erreichen. Dies kann bei Motoren mit starker Klopfneigung z.B. Turbomotoren von Vorteil sein.</L-1>
+                                <L-1 L="en">The map  <TT TYPE="SW-CALPRM">KFMRESTA</TT> can be used to obtain an additional ignition-angle timing retard dependent on the ambient temperature. This can be of advantage for engines with a strong knock tendency e.g. turbo engines.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Falls
+                  <E TYPE="BOLD">INJVLVPSDIASMALLTI_SY</E> &gt; 0 gesetzt wird, dann wird ein zusätzlicher applizierbarer Offset
+                  <TT TYPE="SW-CALPRM">DMRDIAGOFS</TT> zur Momentenreserve hinzuaddiert, wenn das Bit
+                  <TT TYPE="SW-VARIABLE">B_invlvgti_msg</TT> = TRUE gesetzt ist. Dadurch ist es möglich, auch bei sehr kurzen Einspritzzeiten eine Diagnose der Einspritzendstufen durchzuführen. Die Diagnose der Einspritzendstufen ist OBD-relevant.
+                </L-1>
+                                <L-1 L="en">If
+                  <E TYPE="BOLD">INJVLVPSDIASMALLTI_SY</E> &gt; 0, an additional calibratable offset
+                  <TT TYPE="SW-CALPRM">DMRDIAGOFS</TT> is added to the torque reserve if bit
+                  <TT TYPE="SW-VARIABLE">B_invlvgti_msg</TT> is set to TRUE. This additional torque reserve offset allows diagnosis of the injection powerstages even in case of very small injection times. The diagnosis of injection powerstages is OBD relevant.
+                </L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Im Block MRESTM wird eine Motortemperaturabhängige Momentenreserve im Start berechnet. Nach Startende wird diese dann zeitlich bis auf Null abgeregelt.</L-1>
+                                <L-1 L="en">An engine-temperature-dependent torque margin at start is calculated in the block MRESTM. It is then controlled down to zero time-wise after end of start.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Im Block MRASM wird bei Projekten mit Automatisierten Schaltgetriebe ASM vor dem Schließen der Kupplung  <TT TYPE="SW-VARIABLE">B_creepact_msg</TT> ein Reservemoment aktiviert. </L-1>
+                                <L-1 L="en">For projects with automated manual transmission ASM a torque margin is activated in the block MRASM prior to the clutch being closed  <TT TYPE="SW-VARIABLE">B_creepact_msg</TT>.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Im Block  <TT TYPE="SW-CALPRM">MRESUB</TT> wird eine Momentenreserve bei Unterspannung und Spannungseinbruch berechnet. Diese wird anschließend wieder zurückgenommen.</L-1>
+                                <L-1 L="en">A torque margin is calculated for undervoltage in the block  <TT TYPE="SW-CALPRM">MRESUB</TT>. It is then controlled down to zero.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Bei der Kompensation der Last von Klimakompressoren besteht auch im Teillastbereich die Möglichkeit mit (BIT1[CWKUPPL]=TRUE), eine Momentenreserve zu aktivieren. Wegen der Einbuße an Fahrkomfort bei Zündwinkelfreigabe im Teillastbereich, ist dies jedoch für hart einschaltende Klimakompressoren mit großer Last empfohlen.</L-1>
+                                <L-1 L="en">When the load of the air-conditioner compressors is compensated it is also in the partial load range possible to activate a torque margin with (BIT1[CWKUPPL]=TRUE). Due to the loss in driving comfort when enabling the ignition angle in the partial load range, this is recommended for roughly setting in air-conditioner compressors with high load. </L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Um bei starken Verzögerungen, im unteren Geschwindigkeitsbereich, ein zu starkes Einbrechen der Drehzahl zu verhindern, wird eine erweiterte Funktionalität,geschaltet über das Codeword CWLLDE [Bit0]=TRUE, gesetzt. Hier fließt lediglich eine Abhängigkeit vom Drehzahlgradient und der Geschwindigkeit ein. Das Bit  <TT TYPE="SW-VARIABLE">B_llde_msg</TT> (CWLLDE[1]) wird dazu verwendet um die Integratorgrenze limin_w [LLRRM] auf NULL zu setzen.</L-1>
+                                <L-1 L="en">In order to prevent too strong a drop of the speed at strong decelerations in the lower speed range an expanded functionality is set, which is activated via the code word CWLLDE [Bit0]=TRUE. Only a dependency of the engine speed gradient and of the speed is of concern here. The bit  <TT TYPE="SW-VARIABLE">B_llde_msg</TT> is used to set the integrator limit limin_w [LLRRM] to ZERO.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Falls die Systemkonstante  <TT TYPE="SW-SYSTEMCONST">SY_LOWRA</TT> gesetzt ist, wird die Momentenreserve nach unten auf dmrlws_w begrenzt.</L-1>
+                                <L-1 L="en">If  <TT TYPE="SW-SYSTEMCONST">SY_LOWRA</TT> is set, the torque margin is low-limited to dmrlws_w.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Bei  <TT TYPE="SW-SYSTEMCONST">SY_ARC</TT> &gt;=1 wird, gekoppelt an  <TT TYPE="SW-VARIABLE">B_psptres_msg</TT>, eine Momentenreserve für die Servolenkungspumpe benutzt. Diese wird bei  <TT TYPE="SW-VARIABLE">B_ll_msg</TT> = true durch KDMRESPS und bei  <TT TYPE="SW-VARIABLE">B_ll_msg</TT> = false durch  <TT TYPE="SW-VARIABLE">dmrpsp_msg</TT> bestimmt.</L-1>
+                                <L-1 L="en">For  <TT TYPE="SW-SYSTEMCONST">SY_ARC</TT> &gt;= 1 and  <TT TYPE="SW-VARIABLE">B_psptres_msg</TT> = true, a torque margin serve is used for power-steering. At idle it's represented by the characteristic map  <TT TYPE="SW-CALPRM">KFMRESPS</TT> and at non-idle  <TT TYPE="SW-VARIABLE">dmrpsp_msg</TT> is used.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">
+                                    <?xm-replace_text {L-1}?>
+                                </L-1>
+                                <L-1 L="en">The %LLRMR was restructured for the seperation of engine and vehicle specific features, configurableness (resources saving) and extension (constant /relative reserves). Additional reserves are offset to the basis reserve. Maximum selection of the offset reserves before addition is done. The torque reserve during switch of inlet camshaft, torque at idle after speed undershoot, torque reserve after start and torque reserve during non-idle state (switch of camshaft) comes under engine features. The offset reserves such as torque reserve due to creeping, and processing of clutch information comes under vehicle features. The torque reserve during power steering, ac compressor also comes under vehicle specific features. </L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">
+                                    <?xm-replace_text {L-1}?>
+                                </L-1>
+                                <L-1 L="en">With flex-fuel-projects, large fuel amounts can evaporate from engine oil during warm-up-phase. When they reach the combustion chamber during idling, the reduction of the injection time to the minimum possible value is often insufficient for adjusting the required low momentum and for avoiding misfire due to very low lambda-values. Therefore, a reduction of the engine efficiency by enhancing the torque reserve to the maximum possible value is required in this situation.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Ist die Bedingung  <TT TYPE="SW-VARIABLE">B_ausgkrit_msg</TT> = TRUE, wird eine Drehmomentreserve aus der Kennlinie  <TT TYPE="SW-CALPRM">KLAUSGKRT</TT> addiert. Diese Drehmomentreserve wird mittels Tiefpassfilter dmr_ausg_T gefiltert, um ein sanftes Umschalten zu ermöglichen. dmr_ausg_T ist über den Parameter  <TT TYPE="SW-CALPRM">TVAUSGKR</TT> applizierbar. Beim Wechsel von  <TT TYPE="SW-VARIABLE">B_ausgkrit_msg</TT> auf false kann der Filter noch für die applizierbare Zeit  <TT TYPE="SW-CALPRM">TOFFAUSGKR</TT> weiter berechnet werden.</L-1>
+                                <L-1 L="en">Is the condition  <TT TYPE="SW-VARIABLE">B_ausgkrit_msg</TT> = TRUE a torque reserve offset is provided by the curve  <TT TYPE="SW-CALPRM">KLAUSGKRT</TT>. This torque reserve is filtered by the Lowpass filter dmr_ausg_T to allow a smooth shift. dmr_ausg_T is applicable by the parameter  <TT TYPE="SW-CALPRM">TVAUSGKR</TT>. To calculate the filter for a time after setting  <TT TYPE="SW-VARIABLE">B_ausgkrit_msg</TT> to false, a adjustable time  <TT TYPE="SW-CALPRM">TOFFAUSGKR</TT> is added.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">
+                                    <?xm-replace_text {L-1}?>
+                                </L-1>
+                                <L-1 L="en">If the basic torque reserve is zero, the part of the delta torque reserve which depends on altitude has to be zero as well.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">
+                                    <?xm-replace_text {L-1}?>
+                                </L-1>
+                                <L-1 L="en">The part of the delta torque reserve which depends on altitude has to be considered in the torque reserve for pressed clutch-pedal, as well.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                            <P SYSCOND="GSHDEM_AVL_SC==1">
+                                <L-1 L="de">Die GSH Drehmomentenreserve wird mittels  <TT TYPE="SW-VARIABLE">GSHDem_bActv</TT> = true eingeschaltet. Die Kalibrierungskonstante  <TT TYPE="SW-CALPRM">MRGSHDEM</TT> wird zur Drehmomentenreserve addiert.</L-1>
+                                <L-1 L="en">The GSH torque reserve is switched on, if  <TT TYPE="SW-VARIABLE">GSHDem_bActv</TT> is set true. The calibration constant  <TT TYPE="SW-CALPRM">MRGSHDEM</TT> is added to the torque reserve.</L-1>
+                                <L-1 L="fr">
+                                    <?xm-replace_text {L-1 fr}?>
+                                </L-1>
+                                <L-1 L="it">
+                                    <?xm-replace_text {L-1 it}?>
+                                </L-1>
+                            </P>
+                        </SW-FEATURE-DESC>
+                        <SW-EFFECT-FLOWS/>
+                        <SW-APPLICATION-NOTES>
+                            <CHAPTER ID="RB48427983691021">
+                                <LONG-NAME>
+                                    <L-4 L="de">Anpassung von  <TT TYPE="SW-CALPRM">KFMRES</TT>
+                                    </L-4>
+                                    <L-4 L="en">Adjustment of  <TT TYPE="SW-CALPRM">KFMRES</TT>
+                                    </L-4>
+                                    <L-4 L="fr">
+                                        <?xm-replace_text {L-4 fr}?>
+                                    </L-4>
+                                    <L-4 L="it">
+                                        <?xm-replace_text {L-4 it}?>
+                                    </L-4>
+                                </LONG-NAME>
+                                <P>
+                                    <L-1 L="de">
+                                        <TT TYPE="SW-CALPRM">KFMRES</TT> stellt die gewünschte Momentenreserve im leerlaufnahen Bereich dar. Da Momentenreserve auch Verschlechterung des Motorwirkungsgrades bedeutet, wird man bestrebt sein diese so klein wie möglich zu halten. Auf der anderen Seite hilft die Momentenreserve bei plötzlich auftreten Lastmomenten (Generator beim Einschalten der Elektrolüfter, Servolenkung,...) den Drehzahleinbruch schnell zu bremsen. Dafür muß aber ein Mindestmoment über den schnellen Pfad der Zündung gestellt werden können. Wie groß dieses Moment sein muss wird beim schnellen Zuschalten der größten Last experimentell am Fahrzeug ermittelt. Dabei darf der Motor nicht ausgehen bzw. die Motordrehzahl darf nicht unter ein vorgegebenes Limit fallen. Bis Drehzahlen von ca 300 U/min oberhalb der Solldrehzahl wird die Momentenreserve konstant gehalten. Bis 500 U/min wird dann die Momentenreserve zwingend auf Null reduziert. In der Teillast darf keine Momenten- reserve von der LLR gefordert werden. Die Momentenreserve kann typisch bei ca 3% bis 4% liegen.</L-1>
+                                    <L-1 L="en">
+                                        <TT TYPE="SW-CALPRM">KFMRES</TT> represents the torque margin in the range close to idle. Since torque margin also means worsening of the engine efficiency, the aim will always be to keep it as small as possible. On the other hand the torque margin helps to quickly stop the engine speed drop in case of suddenly occurring load torque (generator when activating the electric fan, power steering, ...). For this, however, it must be possible to make available a minimum torque via the fast path of the ignition. How large this torque must be is determined by experiment on the vehicle when quickly throwing on the greatest load. In the process, the engine may not stall resp. the speed may not drop below a predefined limit. The torque margin is kept constant up to speeds of about 300 rpm above the setpoint speed. Up to 500 rpm it is then absolutely necessary to reduce the torque margin to zero. At partial load no torque margin may be requested by the LLR. The torque margin can typically lie at about 3% to 4%.</L-1>
+                                    <L-1 L="fr">
+                                        <?xm-replace_text {L-1 fr}?>
+                                    </L-1>
+                                    <L-1 L="it">
+                                        <?xm-replace_text {L-1 it}?>
+                                    </L-1>
+                                </P>
+                            </CHAPTER>
+                            <CHAPTER ID="RB88367200802271">
+                                <LONG-NAME>
+                                    <L-4 L="de">Anpassung von  <TT TYPE="SW-CALPRM">DNLLRESW</TT> , <TT TYPE="SW-CALPRM">TVRESLL</TT> , <TT TYPE="SW-CALPRM">MRESLL</TT> und  <TT TYPE="SW-CALPRM">DMRESLL</TT>
+                                    </L-4>
+                                    <L-4 L="en">Adjustment of  <TT TYPE="SW-CALPRM">DNLLRESW</TT> , <TT TYPE="SW-CALPRM">TVRESLL</TT> , <TT TYPE="SW-CALPRM">MRESLL</TT> and  <TT TYPE="SW-CALPRM">DMRESLL</TT>
+                                    </L-4>
+                                    <L-4 L="fr">
+                                        <?xm-replace_text {L-4 fr}?>
+                                    </L-4>
+                                    <L-4 L="it">
+                                        <?xm-replace_text {L-4 it}?>
+                                    </L-4>
+                                </LONG-NAME>
+                                <CHAPTER ID="RB00377600911310">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">DNRESLL</L-4>
+                                    </LONG-NAME>
+                                    <P>
+                                        <L-1 L="de">Abweichung nach unten von der Solldrehzahl, die gerade noch toleriert wird. Fällt die Motor- drehzahl unterhalb dieser Schwelle, wird die Momentenreserve erhöht. Typischer Wert ca 120 U/min</L-1>
+                                        <L-1 L="en">Downward deviation from the setpoint speed, which is just still tolerated. If the engine speed drops below this threshold, the torque margin is increased. Typical value approx. 120 rpm.</L-1>
+                                        <L-1 L="fr">
+                                            <?xm-replace_text {L-1 fr}?>
+                                        </L-1>
+                                        <L-1 L="it">
+                                            <?xm-replace_text {L-1 it}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                                <CHAPTER ID="RB32416779240231">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">
+                                            <TT TYPE="SW-CALPRM">TVRESLL</TT>
+                                        </L-4>
+                                    </LONG-NAME>
+                                    <P>
+                                        <L-1 L="de">Zeit während der die erhöhte Momentenreserve stehen bleibt. Typischer Weise soll diese Zeit so lange sein, dass ein normaler Fahrer das Fahrzeug einparken kann (mehrmaliges Benötigen der vollen Unterstützung der Servolenkung). Diese Zeit dürfte bei ca 30 Sekunden liegen.</L-1>
+                                        <L-1 L="en">Time, during which the increased torque margin stops. This time should typically be that long that a normal driver can park the vehicle (full support of the power steering is needed several times). This time probably lies at approx. 30 seconds.</L-1>
+                                        <L-1 L="fr">
+                                            <?xm-replace_text {L-1 fr}?>
+                                        </L-1>
+                                        <L-1 L="it">
+                                            <?xm-replace_text {L-1 it}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                                <CHAPTER ID="RB13548916991654">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">
+                                            <TT TYPE="SW-CALPRM">MRESLL</TT>
+                                        </L-4>
+                                    </LONG-NAME>
+                                    <P>
+                                        <L-1 L="de">Betrag der Erhöhung der Momentenreserve. Oft reichen bereits weitere 4% Momentenreserve aus.</L-1>
+                                        <L-1 L="en">Absolute value of the increase of the torque margin. Often 4% more torque margin are enough.</L-1>
+                                        <L-1 L="fr">
+                                            <?xm-replace_text {L-1 fr}?>
+                                        </L-1>
+                                        <L-1 L="it">
+                                            <?xm-replace_text {L-1 it}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                                <CHAPTER ID="ID42879887230449">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">
+                                            <TT TYPE="SW-CALPRM">TDDMRLLR</TT>
+                                        </L-4>
+                                    </LONG-NAME>
+                                    <P>
+                                        <L-1 L="de">Filterzeitkonstante zur Filterung der Gesamt - Momentenreserve. Bei großen Änderungen kleine Filterzeitkonstante wählen.</L-1>
+                                        <L-1 L="en">Time constant for filtering of torque reserve. For big difference use a small value for the time constant.</L-1>
+                                        <L-1 L="fr">
+                                            <?xm-replace_text {L-1 fr}?>
+                                        </L-1>
+                                        <L-1 L="it">
+                                            <?xm-replace_text {L-1 it}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                                <CHAPTER ID="RB46692258368232">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">
+                                            <TT TYPE="SW-CALPRM">DMRESLL</TT>
+                                        </L-4>
+                                    </LONG-NAME>
+                                    <P>
+                                        <L-1 L="de">Nach der Haltezeit, wird die Erhöhung der Momentenreserve wieder weggenommen. Diese Abregelung der Momentenreserve sollte sich in einber Zeit von 10 Sekunden vollzogen haben . <TT TYPE="SW-CALPRM">DMRESLL</TT> ist eine negative Größe.</L-1>
+                                        <L-1 L="en">The increase of the torque margin is withdrawn again after the hold time. This decreasing control of the torque margin should have taken place within a time of 10 seconds . <TT TYPE="SW-CALPRM">DMRESLL</TT> is a negative variable.</L-1>
+                                        <L-1 L="fr">
+                                            <?xm-replace_text {L-1 fr}?>
+                                        </L-1>
+                                        <L-1 L="it">
+                                            <?xm-replace_text {L-1 it}?>
+                                        </L-1>
+                                    </P>
+                                    <TABLE>
+                                        <TABLE-CAPTION ID="ID80775958235895">
+                                            <LONG-NAME>
+                                                <L-4 L="de"/>
+                                                <L-4 L="en">
+                                                    <?xm-replace_text {L-4}?>
+                                                </L-4>
+                                                <L-4 L="fr">
+                                                    <?xm-replace_text {L-4 fr}?>
+                                                </L-4>
+                                                <L-4 L="it">
+                                                    <?xm-replace_text {L-4 it}?>
+                                                </L-4>
+                                            </LONG-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP CHAR=" " COLS="4">
+                                            <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="1.13*"/>
+                                            <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="7.13*"/>
+                                            <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="1.00*"/>
+                                            <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="1.21*"/>
+                                            <TBODY>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">CWLLRMR</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <TT TYPE="SW-CALPRM">CWLLRMR</TT>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Funktion</L-1>
+                                                            <L-1 L="en">Function</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col3" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">True</L-1>
+                                                            <L-1 L="en">true</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col4" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">False</L-1>
+                                                            <L-1 L="en">false</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Bit 0</L-1>
+                                                            <L-1 L="en">Bit 0</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Verwendung der Momentenreserve für "nicht Leerlauf" unabhängig von Kupplungsinformation</L-1>
+                                                            <L-1 L="en">Use of the torque reserve in "non idle state" independent on clutch state</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col3" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">aktiv</L-1>
+                                                            <L-1 L="en">active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col4" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">nicht aktiv</L-1>
+                                                            <L-1 L="en">not active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Bit 1</L-1>
+                                                            <L-1 L="en">Bit 1</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Verwendung der Momentenreserve für Klimaanlage auch im "nicht Leerlauf" </L-1>
+                                                            <L-1 L="en">Use of the ac specific torque reserve in "non idle state"</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col3" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">aktiv </L-1>
+                                                            <L-1 L="en">active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col4" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">nicht aktiv</L-1>
+                                                            <L-1 L="en">not active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Bit 2</L-1>
+                                                            <L-1 L="en">Bit 2</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Resetierung des Akkumulators für Momentenreserve bei Unterdrehzahl abhängig von Drehzahlgradient</L-1>
+                                                            <L-1 L="en">reset the accumulator of the torque reserve at speed undershoot depending on the gradient</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col3" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">aktiv</L-1>
+                                                            <L-1 L="en">active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col4" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">nicht aktiv</L-1>
+                                                            <L-1 L="en">not active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Bit 3</L-1>
+                                                            <L-1 L="en">Bit 3</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Berechnung von  <TT TYPE="SW-VARIABLE">B_llde_msg</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">calculation of  <TT TYPE="SW-VARIABLE">B_llde_msg</TT>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col3" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">aktiv</L-1>
+                                                            <L-1 L="en">active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col4" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">nicht aktiv</L-1>
+                                                            <L-1 L="en">not active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Bit 4</L-1>
+                                                            <L-1 L="en">Bit 4</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Filterung der Momentenreserve  <TT TYPE="SW-VARIABLE">dmrllr_w_msg</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">Filtering of torque reserve  <TT TYPE="SW-VARIABLE">dmrllr_w_msg</TT>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col3" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">aktiv</L-1>
+                                                            <L-1 L="en">active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col4" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">nicht aktiv</L-1>
+                                                            <L-1 L="en">not active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Bit 5</L-1>
+                                                            <L-1 L="en">Bit 5</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">Aktivierung Rampung der Basismomentenreserve für  <TT TYPE="SW-VARIABLE">B_fs_msg</TT> = 1</L-1>
+                                                            <L-1 L="en">Activation ramping of base torque reserve for  <TT TYPE="SW-VARIABLE">B_fs_msg</TT> = 1</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col3" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">aktiv</L-1>
+                                                            <L-1 L="en">active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col4" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">nicht aktiv</L-1>
+                                                            <L-1 L="en">not active</L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                </CHAPTER>
+                                <CHAPTER>
+                                    <LONG-NAME>
+                                        <L-4 L="de">
+                                            <TT TYPE="SW-CALPRM">MRGSHDEM</TT>
+                                        </L-4>
+                                        <L-4 L="en">
+                                            <TT TYPE="SW-CALPRM">MRGSHDEM</TT>
+                                        </L-4>
+                                        <L-4 L="fr">
+                                            <?xm-replace_text {L-4 fr}?>
+                                        </L-4>
+                                        <L-4 L="it">
+                                            <?xm-replace_text {L-4 it}?>
+                                        </L-4>
+                                    </LONG-NAME>
+                                    <P>
+                                        <L-1 L="de">Betrag für die Erhöhung der Drehmomentenreserve für die Gear Shift Harmonisierung.</L-1>
+                                        <L-1 L="en">Value for the increase of the torque reserve for gear shift harmonization.</L-1>
+                                        <L-1 L="fr">
+                                            <?xm-replace_text {L-1 fr}?>
+                                        </L-1>
+                                        <L-1 L="it">
+                                            <?xm-replace_text {L-1 it}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                            </CHAPTER>
+                        </SW-APPLICATION-NOTES>
+                        <SW-MAINTENANCE-NOTES/>
+                        <SW-CARB-DOC/>
+                        <ADD-INFO>
+                            <CHAPTER ID="RB72391696753371">
+                                <LONG-NAME>
+                                    <L-4 L="de">SW-ERSTBEDATUNG</L-4>
+                                    <L-4 L="en">ROUGH DATA ENTRY FOR SW</L-4>
+                                    <L-4 L="fr">
+                                        <?xm-replace_text {L-4 fr}?>
+                                    </L-4>
+                                    <L-4 L="it">
+                                        <?xm-replace_text {L-4 it}?>
+                                    </L-4>
+                                </LONG-NAME>
+                                <CHAPTER ID="RB88726904832544">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Festwerte</L-4>
+                                        <L-4 L="en">Standart value</L-4>
+                                        <L-4 L="fr">
+                                            <?xm-replace_text {L-4 fr}?>
+                                        </L-4>
+                                        <L-4 L="it">
+                                            <?xm-replace_text {L-4 it}?>
+                                        </L-4>
+                                    </LONG-NAME>
+                                    <TABLE>
+                                        <TABLE-CAPTION ID="ID65560542926250">
+                                            <LONG-NAME>
+                                                <L-4 L="de"/>
+                                                <L-4 L="en">
+                                                    <?xm-replace_text {L-4}?>
+                                                </L-4>
+                                                <L-4 L="fr">
+                                                    <?xm-replace_text {L-4 fr}?>
+                                                </L-4>
+                                                <L-4 L="it">
+                                                    <?xm-replace_text {L-4 it}?>
+                                                </L-4>
+                                            </LONG-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP CHAR=" " COLS="2">
+                                            <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="1.00*"/>
+                                            <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="3.71*"/>
+                                            <TBODY>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">CWLLRRM</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">DMRDASM</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0.05</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">DMRESLL</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0.001</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">DMRESTO</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0.001</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">DMRESUB</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0.001</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">DNLLRESW</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">80</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">DUBATG</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">25.5</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">KFMRES</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">3</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">KFMRESI</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">1</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">KFMRESK</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">5</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">KFMRESKH</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">15</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">KFMREKLW</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">3</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">KFMRESNL</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">5</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">KFMRESTA</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">KLMRESTM</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">3</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">KLMRHO</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">KLMRHOFS</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">LIVFZDE</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">30</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">MRESKO</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">10</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">MRESKOTO</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">10</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">MRESKH</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">5</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">MRESKU</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">MRESKUTO</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">MRESLL</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">3</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">MRESSL</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">5</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">MRESUB</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">TDMRESLW</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0.5</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">TDMRESUB</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">5</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">TVGRMR</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">0</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">TVRESLL</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">20</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">TVRESTM</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">5.1</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">TVRESTO</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">5.1</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">VANF</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">5</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW>
+                                                    <ENTRY COLNAME="col1" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">
+                                                                <TT TYPE="SW-CALPRM">ZKDMRUB</TT>
+                                                            </L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0">
+                                                        <P>
+                                                            <L-1 L="de">5</L-1>
+                                                            <L-1 L="en">
+                                                                <?xm-replace_text {L-1}?>
+                                                            </L-1>
+                                                            <L-1 L="fr">
+                                                                <?xm-replace_text {L-1 fr}?>
+                                                            </L-1>
+                                                            <L-1 L="it">
+                                                                <?xm-replace_text {L-1 it}?>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                    <P>
+                                        <L-1 L="de">Die Kennlinie  <TT TYPE="SW-CALPRM">KLMRHOFS</TT> soll normalerweise gleich wie  <TT TYPE="SW-CALPRM">KLMRHO</TT> bedatet werden, damit die höhenabhägige Drehmomentreserve bei eingelegter Fahrstufe sich von der bei nicht eingelegter Fahrstufe nicht unterscheidet.</L-1>
+                                        <L-1 L="en">
+                                            <TT TYPE="SW-CALPRM">KLMRHOFS</TT> should normally have the same values as  <TT TYPE="SW-CALPRM">KLMRHO</TT> so that the altitude depending torque reserve is independent of driving position.</L-1>
+                                        <L-1 L="fr">
+                                            <?xm-replace_text {L-1 fr}?>
+                                        </L-1>
+                                        <L-1 L="it">
+                                            <?xm-replace_text {L-1 it}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                                <CHAPTER ID="RB92349359469686">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Kennlinien / Kennfelder</L-4>
+                                        <L-4 L="en">Characteristic curve / characteristic map</L-4>
+                                        <L-4 L="fr">
+                                            <?xm-replace_text {L-4 fr}?>
+                                        </L-4>
+                                        <L-4 L="it">
+                                            <?xm-replace_text {L-4 it}?>
+                                        </L-4>
+                                    </LONG-NAME>
+                                    <VERBATIM xml:space="preserve">
+                                        <L-5 L="for-all">
+                                            <TT TYPE="SW-CALPRM">KFFKTMRFS</TT>  StNr.    	    0     1	   2
+         	  <TT TYPE="SW-VARIABLE">VehV_v</TT>          0    20   60
+            <TT TYPE="SW-VARIABLE">CEngDsT_t</TT> 	--------------------
+           A:    0.00 1.00  1.00	1.00
+           B:   60.00 1.00  1.00	1.00
+           C:   90.00 1.00  1.00	1.00 
+ <TT TYPE="SW-CALPRM">KFMRESFS</TT>	StNr.          0	   1	   2    3	   4	   5
+          <TT TYPE="SW-VARIABLE">Epm_nEng</TT>       400	 600	 680  920	1160	1360
+         	 <TT TYPE="SW-VARIABLE">mifa_w_msg</TT>	----------------------------------
+         A:	    7.00	0.00	0.00	0.00	0.00	0.00	0.00
+         B:	   14.99	0.00	0.00	0.00	0.00	0.00	0.00
+         C:	   19.00	0.00	0.00	0.00	0.00	0.00	0.00
+         D:	   19.99	0.00	0.00	0.00	0.00	0.00	0.00 
+ <TT TYPE="SW-CALPRM">KFMRESPS</TT>	StNr.    	    0     1	   2    3	   4	   5
+         	 <TT TYPE="SW-VARIABLE">Epm_nEng</TT>      400   600	 680  920	1160	1360
+          <TT TYPE="SW-VARIABLE">mifa_w_msg</TT>	----------------------------------
+         A:    7.00 3.00  3.00	3.00	3.00	3.00	3.00
+         B:   14.99 3.00  3.00	3.00	3.00	3.00	3.00
+         C:   19.00 3.00  3.00	3.00	3.00	3.00	3.00
+         D:   19.99 3.00  3.00	3.00	3.00	3.00	3.00
+KLDNLLE		StNr.       0       1      2      3      4      5
+          <TT TYPE="SW-VARIABLE">HLSDem_nSetPLoDiff</TT>     -1280   -1040   -780   -520   -260      0
+         -----------------------------------------------------
+         KLDNLLE	-2000   -2000  -2000  -2000  -2000  -2000 
+ <TT TYPE="SW-CALPRM">KLMRESLT</TT>	StNr.       0	    1      2       3
+          <TT TYPE="SW-VARIABLE">CEngDsT_t</TT>    -48.0	  4.5   49.5      90
+         ----------------------------------
+          <TT TYPE="SW-CALPRM">KLMRESLT</TT> 11.9	 13.9   15.9    24.9 
+ <TT TYPE="SW-CALPRM">KLMRESTO</TT>	StNr.       0	    1      2
+          <TT TYPE="SW-VARIABLE">ducpa</TT>   -80.0	-40.0    0.0
+         --------------------------
+          <TT TYPE="SW-CALPRM">KLMRESTO</TT>  0.0	  0.0    0.0 
+ <TT TYPE="SW-CALPRM">KLVANF</TT> 		StNr.       0       1      2      3
+         toel      -20       0     80    100
+         ------------------------------------
+          <TT TYPE="SW-CALPRM">KLVANF</TT> 	    0       0      0      0
+</L-5>
+                                    </VERBATIM>
+                                </CHAPTER>
+                                <CHAPTER ID="RB25149756456959">
+                                    <LONG-NAME>
+                                        <L-4 L="de"> Software-Adapter (Default values for non-existing inputs)</L-4>
+                                        <L-4 L="en">Software-Adapter</L-4>
+                                        <L-4 L="fr">
+                                            <?xm-replace_text {L-4 fr}?>
+                                        </L-4>
+                                        <L-4 L="it">
+                                            <?xm-replace_text {L-4 it}?>
+                                        </L-4>
+                                    </LONG-NAME>
+                                    <LABELED-LIST>
+                                        <LABELED-ITEM>
+                                            <ITEM-LABEL>
+                                                <L-2 L="for-all">dmrkrie_w</L-2>
+                                            </ITEM-LABEL>
+                                            <P>
+                                                <L-1 L="for-all">= 0</L-1>
+                                            </P>
+                                        </LABELED-ITEM>
+                                    </LABELED-LIST>
+                                </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER SI="PVG" VIEW="INTERNAL">
+                                <LONG-NAME>
+                                    <L-4 L="de">Prüfvorgaben (informal)</L-4>
+                                    <L-4 L="en">Test procedure (non-formal)</L-4>
+                                    <L-4 L="fr">
+                                        <?xm-replace_text {L-4 fr}?>
+                                    </L-4>
+                                    <L-4 L="it">
+                                        <?xm-replace_text {L-4 it}?>
+                                    </L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>PVG</SHORT-NAME>
+                                <INTRODUCTION>
+                                    <P>
+                                        <L-1 L="de">Diese Prüfvorgaben sind informal spezifiziert. Es ist vorgesehen, eine formale, maschinell weiterverarbeitbare Prüfvorgabe zu erarbeiten.</L-1>
+                                        <L-1 L="en">This test procedure is specified non-formal. It is planned to prepare a formal, computer-readable test procedure.</L-1>
+                                        <L-1 L="fr">
+                                            <?xm-replace_text {L-1 fr}?>
+                                        </L-1>
+                                        <L-1 L="it">
+                                            <?xm-replace_text {L-1 it}?>
+                                        </L-1>
+                                    </P>
+                                </INTRODUCTION>
+                            </CHAPTER>
+                        </ADD-INFO>
+                    </SW-FEATURE>
+                </SW-COMPONENTS>
+            </SW-COMPONENT-SPEC>
+        </SW-SYSTEM>
+    </SW-SYSTEMS>
+</MSRSW>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.dtd">
+
+<MSRSW>
+  <CATEGORY>ConfData</CATEGORY>
+  <ADMIN-DATA>
+    <LANGUAGE>en</LANGUAGE>
+    <COMPANY-DOC-INFOS>
+      <COMPANY-DOC-INFO>
+        <COMPANY-REF>RB</COMPANY-REF>
+        <SDGS>
+          <SDG GID="RBHead-eASEE-Keywords">
+            <SD GID="Filename">nmaxmd_ascet_confdata.xml</SD>
+            <SD GID="Author"></SD>
+            <SD GID="Function">Pre-Integration for BMW B58</SD>
+            <SD GID="Domain">SDOM</SD>
+            <SD GID="User">JBT2KOR</SD>
+            <SD GID="Date">31.07.2024</SD>
+            <SD GID="Class">CONFDATA</SD>
+            <SD GID="Name">nmaxmd_ascet</SD>
+            <SD GID="Variant">3.13.1</SD>
+            <SD GID="Revision">3</SD>
+            <SD GID="Type">XML</SD>
+            <SD GID="State">AVAILABLE</SD>
+            <SD GID="UniqueName"></SD>
+            <SD GID="Component"></SD>
+            <SD GID="Generated"></SD>
+            <SD GID="FDEF"></SD>
+            <SD GID="History">
+
+3.13.1; 3     31.07.2024 JBT2KOR
+  -
+
+3.13.1; 2     22.07.2024 JBT2KOR
+  -
+
+3.13.1; 1     14.07.2024 JBT2KOR
+  -
+
+3.13.1; 0     21.06.2024 JBT2KOR
+  -
+
+3.13.0; 7     22.03.2023 AUS9BAN
+  Review fixing point
+
+3.13.0; 6     22.03.2023 AUS9BAN
+  .
+
+3.13.0; 5     22.03.2023 AUS9BAN
+  review point fixing
+
+3.13.0; 4     21.03.2023 AUS9BAN
+  review fixing
+
+3.13.0; 3     20.03.2023 AUS9BAN
+  review fixing
+
+3.13.0; 2     18.03.2023 AUS9BAN
+  review fixing
+
+</SD>
+            <SD GID="ASCET-User">JBT2KOR</SD>
+            <SD GID="ASCET-Date">31.07.2024 10:37</SD>
+            <SD GID="ASCET-Component-Name">NMAXMD</SD>
+            <SD GID="ASCET-Component-Implementation">IMPL</SD>
+            <SD GID="ASCET-Version/Installation">ASCET V6.4.5 RB-PSEC 1.4</SD>
+            <SD GID="ASCET-MSRSW-Writer-Version">V13.11</SD>
+            <SD GID="ASCET-Target">mdg1</SD>
+          </SDG>
+        </SDGS>
+      </COMPANY-DOC-INFO>
+    </COMPANY-DOC-INFOS>
+  </ADMIN-DATA>
+  <SW-SYSTEMS>
+    <SW-SYSTEM>
+      <LONG-NAME>EDC/ME(D)17</LONG-NAME>
+      <SHORT-NAME>MEDC17</SHORT-NAME>
+      <CONF-SPEC>
+        <CONF-ITEMS>
+          <CONF-SOURCE>
+            <SW-FEATURE-REF>NMAXMD</SW-FEATURE-REF>
+          </CONF-SOURCE>
+          <CONF-ITEM>
+            <SHORT-NAME>OS</SHORT-NAME>
+            <CONF-RULES-EDITION>1</CONF-RULES-EDITION>
+            <CONF-ITEMS>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SPDCTL_VAR_SY</SW-SYSTEMCONST-CODED-REF> == 243)</SW-SYSCOND>
+                <VT>NMAXMD_Proc_100ms</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>NMAXMD_Proc_10ms</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>NMAXMD_Proc_50ms</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <SW-SYSCOND>(<SW-SYSTEMCONST-CODED-REF>SPDCTL_VAR_SY</SW-SYSTEMCONST-CODED-REF> == 243)</SW-SYSCOND>
+                <VT>NMAXMD_Proc_DSM_Clear</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>NMAXMD_Proc_Ini</VT>
+              </CONF-ITEM>
+            </CONF-ITEMS>
+          </CONF-ITEM>
+        </CONF-ITEMS>
+      </CONF-SPEC>
+    </SW-SYSTEM>
+  </SW-SYSTEMS>
+  <MATCHING-DCIS>
+    <MATCHING-DCI>
+      <SHORT-LABEL>ConfData</SHORT-LABEL>
+    </MATCHING-DCI>
+  </MATCHING-DCIS>
+</MSRSW>

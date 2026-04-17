@@ -1,0 +1,118 @@
+<!-- File Generated: 20.03.2025 at 18:38:40 (IST) -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.5 -->
+<!-- Project: DLLRIRp_8_11_0 -->
+<!-- Target: Generic:MDG1 -->
+
+
+Note: The file has been modified with additional information by Bosch Internal tool [ASCETaf v1.1.0]
+
+C O D E   G E N E R A T I O N
+clrBitU8>>U8 (Interface)
+clrImpDenInhPy>>Impl (Component)
+clrImpDenInhPy>>Impl (Interface)
+clrImpNDInhE>>Impl (Component)
+clrImpNDInhE>>Impl (Interface)
+Counter>>U8_Xram_SlowNoReIni (Interface)
+DIUMPR_LckDenPhy>>Impl (Component)
+DIUMPR_LckDenPhy>>Impl (Interface)
+DIUMPR_RlsDenPhy>>Impl (Component)
+DIUMPR_RlsDenPhy>>Impl (Interface)
+DIUMPR_RlsNum>>Impl (Component)
+DIUMPR_RlsNum>>Impl (Interface)
+DIUMPR_SetInh>>Impl (Component)
+DIUMPR_SetInh>>Impl (Interface)
+DLLRIR>>Impl (Component)
+Proc_200ms
+INFO(IIa11): Interval (physical) mismatch in assignment to <ic_VehV_v_vfzg_w> [0.0,511.9921875] := [-327.68,327.67] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <ic_VehV_v_vfzg_w> [0,65535] := [-41944,41942] (will be limited)
+WARNING(WIle20): optional arithmetic service </<l s16 u8 u8 u16> not found, will use alternative code
+Proc_Ini
+DLLRIR>>Impl (Interface)
+DLLRIRp_8_11_0>>Impl (Interface)
+DSM_DFCType>>Impl (Interface)
+DSM_FIdType>>Impl (Interface)
+DSM_GetCheckStatus>>Impl (Component)
+DSM_GetCheckStatus
+INFO(IIa16): Increment/decrement operation on <inc> without limitation
+INFO(IIa16): Increment/decrement operation on <index> without limitation
+DSM_GetCheckStatus>>Impl (Interface)
+DSM_GetDscPermission>>Impl (Component)
+DSM_GetDscPermission
+INFO(IIa16): Increment/decrement operation on <inc> without limitation
+INFO(IIa16): Increment/decrement operation on <index> without limitation
+DSM_GetDscPermission>>Impl (Interface)
+DSM_GetSFCTst>>Impl (Component)
+DSM_SFCType>>Impl (Interface)
+Code Generation General
+ASCET-SE
+WARNING(CGEN0000): cbe::Componentname: Naming convention for component 'DLLRIR' is not correct. Component name (CC) and description of functionality (Func) have to be separated by a '_' to get <CC>_<Func>. Component Header and Message Header will not be included and Code Pragmas will not be generated.
+WARNING(MODELCHK0000): ModelChecker: Component getDscPermission: The value of method attribute 'Side Effect Free' of method 'getDscPermission' is different to the value in the ASL reference.
+WARNING(MSRMSG0163): MSR-Writer: Global element 'sfgArray' has different values for attribute 'directaccess' in multiple components. Following the components and it's respective value: 'getDscPermission:false,DSM_GetDscPermission:true'
+WARNING(MSRMSG0163): MSR-Writer: Global element 'sfgArray' has different values for attribute 'msgtype' in multiple components. Following the components and it's respective value: 'DSM_GetDscPermission:message,getDscPermission:variable'
+INFO(MSRMSG0212): MSR-Writer: The message 'B_cdllr' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_dllrcs' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_dllrcsrl' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_dllrh' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_dllrkh' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_dllrkha' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_dllrm' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_dllrmon' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_dnllcs' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_hom' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_ll' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'B_nmot' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'DSM_TripChgFinshd' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0212): MSR-Writer: The message 'vfzg_w' in component 'DLLRIR' is set to "DIRECT" access for some/all processes.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_cdllr' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_dllrcs' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_dllrcsrl' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_dllrh' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_dllrkh' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_dllrkha' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_dllrm' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_dnllcs' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_hom' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_ll' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'B_nmot' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0213): MSR-Writer: The message 'vfzg_w' in component 'DLLRIR' is reconfigured as a variable in MSRSW data editor.
+INFO(MSRMSG0214): MSR-Writer: The variable 'B_dllrmon' in component 'DLLRIR' is reconfigured as a message in MSRSW data editor.
+INFO(MSRMSG0214): MSR-Writer: The variable 'sfgArray' in component 'DSM_GetDscPermission' is reconfigured as a message in MSRSW data editor.
+getBitU16>>U16 (Interface)
+getBitU8>>U8 (Interface)
+getDscPermission>>Impl (Component)
+getDscPermission>>Impl (Interface)
+getErf>>Impl (Component)
+getErf>>Impl (Interface)
+getZyf>>Impl (Component)
+getZyf>>Impl (Interface)
+Global Analysis
+clrBitU8>>U8
+INFO(IMdl93): method <clrBit> not used in this project
+clrImpDenInhPy>>Impl
+INFO(IMdl93): method <clrImpDenInhPy> not used in this project
+clrImpNDInhE>>Impl
+INFO(IMdl93): method <clrImpNDInhE> not used in this project
+DIUMPR_SetInh>>Impl
+INFO(IMdl93): method <DIUMPR_SetInh> not used in this project
+getDscPermission>>Impl
+INFO(IMdl93): method <getDscPermission> not used in this project
+getErf>>Impl
+INFO(IMdl93): method <getErf> not used in this project
+getZyf>>Impl
+INFO(IMdl93): method <getZyf> not used in this project
+setBitU8>>U8
+INFO(IMdl93): method <setBit> not used in this project
+setImpDenInhPy>>Impl
+INFO(IMdl93): method <setImpDenInhPy> not used in this project
+setImpNDInhE>>Impl
+INFO(IMdl93): method <setImpNDInhE> not used in this project
+setImpNumCompl>>Impl
+INFO(IMdl93): method <setImpNumCompl> not used in this project
+setBitU8>>U8 (Interface)
+setImpDenInhPy>>Impl (Component)
+setImpDenInhPy>>Impl (Interface)
+setImpNDInhE>>Impl (Component)
+setImpNDInhE>>Impl (Interface)
+setImpNumCompl>>Impl (Component)
+setImpNumCompl>>Impl (Interface)
+

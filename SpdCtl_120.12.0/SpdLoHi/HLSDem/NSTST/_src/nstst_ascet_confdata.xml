@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.dtd">
+
+<MSRSW>
+  <CATEGORY>ConfData</CATEGORY>
+  <ADMIN-DATA>
+    <LANGUAGE>en</LANGUAGE>
+    <COMPANY-DOC-INFOS>
+      <COMPANY-DOC-INFO>
+        <COMPANY-REF>RB</COMPANY-REF>
+        <SDGS>
+          <SDG GID="RBHead-eASEE-Keywords">
+            <SD GID="Filename">nstst_ascet_confdata.xml</SD>
+            <SD GID="Author"></SD>
+            <SD GID="Function">Requirement update reg. Proc_ini2</SD>
+            <SD GID="Domain">SDOM</SD>
+            <SD GID="User">MRO4COB</SD>
+            <SD GID="Date">26.12.2016</SD>
+            <SD GID="Class">CONFDATA</SD>
+            <SD GID="Name">nstst_ascet</SD>
+            <SD GID="Variant">5.1.0</SD>
+            <SD GID="Revision">3</SD>
+            <SD GID="Type">XML</SD>
+            <SD GID="State">AVAILABLE</SD>
+            <SD GID="UniqueName"></SD>
+            <SD GID="Component"></SD>
+            <SD GID="Generated"></SD>
+            <SD GID="FDEF"></SD>
+            <SD GID="History">
+
+5.1.0; 3     26.12.2016 MRO4COB
+  .
+
+5.1.0; 2     05.12.2016 MRO4COB
+  .
+
+5.1.0; 1     06.09.2016 DMH1HC
+  Function Migration
+
+5.1.0; 0     26.08.2016 DMH1HC
+  -
+
+5.0.0; 5     12.08.2015 SAX1COB
+  #AutoGenerateVersionComment(RQ1Only)#
+
+5.0.0; 4     06.07.2015 GEB2FR
+  Dependency on SY_NSTST removed
+
+5.0.0; 3     13.04.2015 JUT2ABT
+  Small docu change - visibility of Break hierarchy
+
+5.0.0; 2     31.03.2015 JUT2ABT
+  Added syc.h #include and pragma
+  Changed NoReIni IMPL to ReIni
+
+5.0.0; 1     30.03.2015 JUT2ABT
+  MDG1 migration TM1
+
+5.0.0; 0     30.03.2015 JUT2ABT
+  Merge with NSEVT 1.1.0;0
+
+</SD>
+            <SD GID="ASCET-User">mro4cob</SD>
+            <SD GID="ASCET-Date">26.12.2016 11:42</SD>
+            <SD GID="ASCET-Component-Name">NSTST</SD>
+            <SD GID="ASCET-Component-Implementation">IMPL</SD>
+            <SD GID="ASCET-Version/Installation">ASCET V6.2.1 RB-DGS 2.3</SD>
+            <SD GID="ASCET-MSRSW-Writer-Version">V10.9</SD>
+            <SD GID="ASCET-Target">mdg1</SD>
+          </SDG>
+        </SDGS>
+      </COMPANY-DOC-INFO>
+    </COMPANY-DOC-INFOS>
+  </ADMIN-DATA>
+  <SW-SYSTEMS>
+    <SW-SYSTEM>
+      <LONG-NAME>EDC/ME(D)17</LONG-NAME>
+      <SHORT-NAME>MEDC17</SHORT-NAME>
+      <CONF-SPEC>
+        <CONF-ITEMS>
+          <CONF-SOURCE>
+            <SW-FEATURE-REF>NSTST</SW-FEATURE-REF>
+          </CONF-SOURCE>
+          <CONF-ITEM>
+            <SHORT-NAME>OS</SHORT-NAME>
+            <CONF-RULES-EDITION>1</CONF-RULES-EDITION>
+            <CONF-ITEMS>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>NSTST_Proc_20ms</VT>
+              </CONF-ITEM>
+            </CONF-ITEMS>
+          </CONF-ITEM>
+        </CONF-ITEMS>
+      </CONF-SPEC>
+    </SW-SYSTEM>
+  </SW-SYSTEMS>
+  <MATCHING-DCIS>
+    <MATCHING-DCI>
+      <SHORT-LABEL>ConfData</SHORT-LABEL>
+    </MATCHING-DCI>
+  </MATCHING-DCIS>
+</MSRSW>

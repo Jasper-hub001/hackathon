@@ -1,0 +1,154 @@
+<!-- Tool: ModelChecker+: 2.3.0 -->
+<!-- ASCET Version: V6.4.5 RB-PSEC 1.5 -->
+<!-- Project: LLRMR_13_3_0_1_3_0 -->
+<!-- Predecessor: LLRMR_13_3_0_1_1_0 -->
+<!-- File Generated: 21.03.2025 at 15:24:25 (IST) -->
+<!-- File Generated: 21.03.2025 at 09:54:25 (UTC) -->
+
+
+------------------------------------------------------------
+ModelChecker+ Options:
+------------------------------------------------------------
+ASLInstanceNamingConvention-(NG106)= TRUE
+AslComponentChecker-(MG322)= TRUE
+BasicBlocksChecker-(MG300)= TRUE
+Bit-(IG108)= TRUE
+ContinuousSequence-(MG306)= TRUE
+DSM-(MG316)= TRUE
+DataInterval-(IG113)= TRUE
+DataTypeChecker-(IG117)= TRUE
+Delay-(IG112)= TRUE
+ETASElementCheck-(MG309)= TRUE
+Edge-(IG110)= TRUE
+ElementUsage-(MG302)= TRUE
+ExtendedInterface-(MG313)= TRUE
+FloatElementNamingConvention-(NG108)= TRUE
+ForbiddenElement-(MG305)= TRUE
+FormulaChecker-(IG104)= TRUE
+FunctionArgumentNamingConvention-(NG104)= TRUE
+Hierarchy-(MG311)= TRUE
+Hysteresis-(IG107)= TRUE
+ImplementationCastNamingConvention-(NG105)= TRUE
+ImplementationType-(IG109)= TRUE
+ImportedScopeChecker-(MG321)= TRUE
+LowPass-Filter-(IG106)= TRUE
+MSRSWDataCheck-(IG114)= TRUE
+Matrix-(MG319)= TRUE
+MeasurementPoint-(MG317)= TRUE
+MemoryLocation-(IG105)= TRUE
+ModuleCheck-(MG310)= TRUE
+ModuleNamingConvention-(NG102)= TRUE
+Multiplexer-(MG301)= TRUE
+NamingConvention-(MG308)= TRUE
+ObsoleteASLClasses-(MG312)= TRUE
+OneDimensionalTable-(IG115)= TRUE
+PageSizeChecker-(MG323)= TRUE
+ProcessLocalVariableNamingConvention-(NG103)= TRUE
+ProcessName-(MG307)= TRUE
+ProjectNamingConvention-(NG101)= TRUE
+ProlongationChecker-(MG324)= TRUE
+ReadWriteCheck-(MG303)= TRUE
+SelfDefinedClassNamingConvention-(NG107)= TRUE
+SystemConstantCheck-(IG116)= TRUE
+TwoDimensionalTable-(IG102)= TRUE
+UnitChecker-(IG101)= TRUE
+UvmChecker-(MG320)= TRUE
+
+
+------------------------------------------------------------
+STATISTICS:
+------------------------------------------------------------
+All                  :72
+Error                :0
+Warning              :45
+Info                 :27
+General Information:0
+Rules Disabled:0
+
+
+------------------------------------------------------------
+R E S U L T
+------------------------------------------------------------
+Info(NG105): Implementation cast name "_ic_t1" must start with "ic_"
+Info(NG105): Implementation cast name "_ic_t2" must start with "ic_"
+Info(NG105): Implementation cast name "_ic_t3" must start with "ic_"
+Info(NG103): Process local variable name "dns_loc" must start with "_".
+Info(NG103): Process local variable name "nmot_w_loc" must start with "_".
+Info(NG103): Process local variable name "tmot_loc" must start with "_".
+Warning(NG101): Folder "LLRMR_13_3_0_1_3_0" containing Project must follow the naming convention <<Id>_<Func>>_<Alternative>_<Release>_<Bugfix> or <<Id>_<Func>>_<Alternative>_<Release>_<Bugfix>_<Alternative>_<Release>_<Bugfix>
+Warning(NG101): Project name "LLRMR_13_3_0_1_3_0" must follow the naming convention <<Id>_<Func>>p_<Alternative>_<Release>_<Bugfix> or <<Id>_<Func>>p_<Alternative>_<Release>_<Bugfix>_<Alternative>_<Release>_<Bugfix>
+Warning(IG112.3):LLRMR_TVRESLLTOFF_I is not initialized in any process
+Warning(IG112.3):LLRMR_TVRESTOTOFF_I is not initialized in any process
+Warning(IG112.3):LLRMR_stTOFF_I is not initialized in any process
+Warning(IG104.4):The variable "LLRMR_tEngCooltDs" uses a compu-method with offset and is not initialized in "Proc_ini". Please check if "LLRMR_tEngCooltDs" is initialized in any other init proc. Otherwise it gets initialized with the offset value!
+Warning(IG104.4):The variable "LLRMR_tOilSwmp" uses a compu-method with offset and is not initialized in "Proc_ini". Please check if "LLRMR_tOilSwmp" is initialized in any other init proc. Otherwise it gets initialized with the offset value!
+Warning(IG104.4):The variable "LLRMR_tmst" uses a compu-method with offset and is not initialized in "Proc_ini". Please check if "LLRMR_tmst" is initialized in any other init proc. Otherwise it gets initialized with the offset value!
+Warning(MG308.1):Name of the 1D-table "TDDMRLLR" should end with one of ["_T", "_FT", "_GT", "_Cur", "_CUR"] or be upper case and start with one of "["KL"]"
+Warning(MG308.1):Name of the parameter "DMRDASM" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DMRDIAGOFS" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DMRESLL" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DMRESNW" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DMRESTM" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DMRESTO" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DMRESUB" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DMRIASM" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DNLLRESW" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "DUBATG" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "LIVFZDE" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRCILCN" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRESKO" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRESKOTO" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRESKU" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRESKUTO" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRESLL" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRESNW" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRESSL" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRESUB" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRGSHDEM" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "MRMODTRANS" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "SDLLRMR" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TDMRESLW" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TDMRESUB" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TDUBSTND" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TOFFAUSGKR" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TVAUSGKR" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TVGRMR" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TVRESLL" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TVRESTM" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "TVRESTO" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "VANF" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(MG308.1):Name of the parameter "ZKDMRUB" should end with one of ["_C", "_CW"] or be upper case and start with one of "["KW", "CW"]"
+Warning(IG106.2):Input T of LLRMR_dmr_ausgLT_I is connected to a numeric parameter and uses non K-implementation U16_20ms_rel_uw_b100_MediumNoReIni. SubDiagram: TORQUE_RESERVE_MAIN/LIMITATION_AND_OFFSET
+Warning(IG106.2):Input T of LLRMR_ubsqLT_I is connected to a numeric parameter and uses non K-implementation U16_20ms_spg_q0p00039_MediumNoReIni. SubDiagram: TORQUE_RESERVE_MAIN/TORQUE_RESERVE_ACC_OFFS/TORQUE_RESERVE_LOW_VOLT
+Info(MG308.2):Name of hierarchy connector "inner::_dmrllr_w_filt" is different to the name of the connected element "_dmr_t0/Proc_20ms" SubDiagram: TORQUE_RESERVE_MAIN
+Info(MG308.2):Name of hierarchy connector "inner::dmr_temp" is different to the name of the connected element "_dmr_t0/Proc_20ms" SubDiagram: TORQUE_RESERVE_MAIN
+Info(MG308.2):Name of hierarchy connector "inner::dmr_temp" is different to the name of the connected element "_dmr_t1/Proc_20ms" SubDiagram: TORQUE_RESERVE_MAIN
+Info(MG308.2):Name of hierarchy connector "inner::dmr_temp" is different to the name of the connected element "_dmr_t2/Proc_20ms" SubDiagram: TORQUE_RESERVE_MAIN
+Info(MG308.2):Name of hierarchy connector "inner::dmrllr_w" is different to the name of the connected element "_dmr_t0/Proc_20ms" SubDiagram: TORQUE_RESERVE_MAIN
+Info(MG308.2):Name of hierarchy connector "outer::_dmrllr_w_filt" is different to the name of the connected element "dmrllr_w_msg" SubDiagram: TORQUE_RESERVE_MAIN
+Info(MG308.2):Name of hierarchy connector "outer::_dmrllr_w_unfilt" is different to the name of the connected element "outer::dmrllr_w" SubDiagram: TORQUE_RESERVE_MAIN
+Info(MG308.2):Name of hierarchy connector "outer::dmrllr_w" is different to the name of the connected element "outer::_dmrllr_w_unfilt" SubDiagram: TORQUE_RESERVE_MAIN
+Info(MG323): The design within the subsystem TORQUE_RESERVE_MAIN is too large for the page. Please rearrange the design or add a subsystem for a better overview.
+Info(MG323): The design within the subsystem TORQUE_RESERVE_MAIN/LIMITATION_AND_OFFSET is too large for the page. Please rearrange the design or add a subsystem for a better overview.
+Info(MG323): The design within the subsystem TORQUE_RESERVE_MAIN/TORQUE_RESERVE_BASE is too large for the page. Please rearrange the design or add a subsystem for a better overview.
+Info(MG323): The design within the subsystem TORQUE_RESERVE_MAIN/TORQUE_RESERVE_NON_IDLE is too large for the page. Please rearrange the design or add a subsystem for a better overview.
+Info(MG320):The implementation of LLRMR_AusgkritTOFFV_I (TurnOffDelayVariable) has to be verified with the help of a dynamic test. Occurrences for LLRMR_AusgkritTOFFV_I:
+> LLRMR.TORQUE_RESERVE_MAIN.LIMITATION_AND_OFFSET
+Info(MG320):The implementation of LLRMR_TDMRESUBTOFFV_I (TurnOffDelayVariable) has to be verified with the help of a dynamic test. Occurrences for LLRMR_TDMRESUBTOFFV_I:
+> LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_ACC_OFFS.TORQUE_RESERVE_LOW_VOLT
+Info(MG320):The implementation of LLRMR_TVGRMRTONV_I (TurnOnDelayVariable) has to be verified with the help of a dynamic test. Occurrences for LLRMR_TVGRMRTONV_I:
+> LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_OFFS.TORQUE_RESERVE_UNDERSPEED
+Info(MG320):The implementation of LLRMR_TVRESLLTOFF_I (TurnOffDelay) has to be verified with the help of a dynamic test. Occurrences for LLRMR_TVRESLLTOFF_I:
+> LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_OFFS.TORQUE_RESERVE_UNDERSPEED
+Info(MG320):The implementation of LLRMR_TVRESTOTOFF_I (TurnOffDelay) has to be verified with the help of a dynamic test. Occurrences for LLRMR_TVRESTOTOFF_I:
+> LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_ACC_MAX.B_KUPLAUS
+Info(MG320):The implementation of LLRMR_dmrLT_I (LowpassT) has to be verified with the help of a dynamic test. Occurrences for LLRMR_dmrLT_I:
+> LLRMR.TORQUE_RESERVE_MAIN.FILTER
+Info(MG320):The implementation of LLRMR_dmr_ausgLT_I (LowpassT) has to be verified with the help of a dynamic test. Occurrences for LLRMR_dmr_ausgLT_I:
+> LLRMR.TORQUE_RESERVE_MAIN.LIMITATION_AND_OFFSET
+Info(MG320):The implementation of LLRMR_stTOFF_I (TurnOffDelay) has to be verified with the help of a dynamic test. Occurrences for LLRMR_stTOFF_I:
+> LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_OFFS.TORQUE_RESERVE_AFTER_START
+Info(MG320):The implementation of LLRMR_ubsqLT_I (LowpassT) has to be verified with the help of a dynamic test. Occurrences for LLRMR_ubsqLT_I:
+> LLRMR.TORQUE_RESERVE_MAIN.TORQUE_RESERVE_ACC_OFFS.TORQUE_RESERVE_LOW_VOLT
+
+###VALIDATION COMPLETED SUCCESSFULLY WITH 0 Errors, 45 Warnings & 27 Infos.

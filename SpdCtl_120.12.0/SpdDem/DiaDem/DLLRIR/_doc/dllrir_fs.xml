@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:ML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.ml.dtd">
+<MSRSW>
+    <!--File is edited by LEA [20-03-2025, 11:23:40]-->
+    <CATEGORY SI="DGS01">Fs</CATEGORY>
+    <ADMIN-DATA>
+        <LANGUAGE>en</LANGUAGE>
+        <USED-LANGUAGES>
+            <L-10 L="de">de</L-10>
+            <L-10 L="en">en</L-10>
+        </USED-LANGUAGES>
+        <COMPANY-DOC-INFOS>
+            <COMPANY-DOC-INFO>
+                <COMPANY-REF>RB</COMPANY-REF>
+                <SDGS>
+                    <SDG GID="RBHead-eASEE-Keywords">
+                        <SD GID="DQI" SI="GREEN">100%</SD>
+                        <SD GID="Filename">dllrir_fs.xml</SD>
+                        <SD GID="Author"/>
+                        <SD GID="Function">This version is created by migration tool</SD>
+                        <SD GID="Domain">SDOM</SD>
+                        <SD GID="User">QVG1KOR</SD>
+                        <SD GID="Date">11.03.2025</SD>
+                        <SD GID="Class">TDOC</SD>
+                        <SD GID="Name">dllrir</SD>
+                        <SD GID="Variant">8.11.0</SD>
+                        <SD GID="Revision">0</SD>
+                        <SD GID="Type">XML</SD>
+                        <SD GID="State">AVAILABLE</SD>
+                        <SD GID="UniqueName"/>
+                        <SD GID="Component"/>
+                        <SD GID="Generated"/>
+                        <SD GID="History">
+
+8.11.0; 0     11.03.2025 QVG1KOR
+  -
+
+8.10.0; 1     18.12.2018 OTD3SI
+  -
+
+8.10.0; 0     08.11.2018 USB83WI
+  Check in because ESG2 will take over.
+
+8.8.0; 0     11.01.2016 ABM8FE
+  -
+
+8.7.0; 0     04.09.2015 MAU4KOR
+  -
+
+8.6.0; 0     25.06.2014 ABM8FE
+  -
+
+8.5.0; 0     14.08.2013 SJH1COB
+  Technology migration step 2
+
+8.2.0; 0     04.02.2013 BRP2KOR
+  RQONE00088170 : TM1 migration BMW B58 MDG1 - BC SpdCtl
+
+8.1.0; 0     25.05.2011 IHJ2SI
+  Introduction of additional CSERS diagnosis
+
+8.0.0; 0     06.12.2010 IHJ2SI
+  Intoduce IUMPR ratio also for oscillating engine speed error
+
+</SD>
+                    </SDG>
+                </SDGS>
+            </COMPANY-DOC-INFO>
+        </COMPANY-DOC-INFOS>
+    </ADMIN-DATA>
+    <SW-SYSTEMS>
+        <SW-SYSTEM>
+            <LONG-NAME>
+                <L-4 L="de">EDC/ME(D)</L-4>
+                <L-4 L="en">EDC/ME(D)</L-4>
+            </LONG-NAME>
+            <SHORT-NAME>MEDC17</SHORT-NAME>
+            <SW-COMPONENT-SPEC>
+                <SW-COMPONENTS>
+                    <SW-FEATURE F-ID-CLASS="SW-FEATURE" F-NAMESPACE="CHAPTER DEF-ITEM FIGURE FORMULA PRM SDG STD SW-ADDR-METHOD SW-AXIS-TYPE SW-BASE-TYPE SW-CALPRM SW-CALPRM-PROTOTYPE SW-CLASS SW-CLASS-ATTR-IMPL SW-CLASS-INSTANCE SW-CLASS-PROTOTYPE SW-CODE-SYNTAX SW-COMPU-METHOD SW-DATA-CONSTR SW-FEATURE-INTERFACE SW-FEATURE-VARIANT SW-GENERIC-AXIS-PARAM-TYPE SW-RECORD-LAYOUT SW-SERVICE SW-SERVICE-ARG SW-SERVICE-PROTOTYPE SW-SERVICE-RETURN SW-SYSTEMCONST SW-TEMPLATE SW-UNIT SW-VARIABLE SW-VARIABLE-PROTOTYPE SYNOPSIS TABLE TOPIC XDOC XFILE XREF-TARGET">
+                        <LONG-NAME>
+                            <L-4 L="de">DLLRIR</L-4>
+                            <L-4 L="en">DLLRIR</L-4>
+                        </LONG-NAME>
+                        <SHORT-NAME>DLLRIR</SHORT-NAME>
+                        <CATEGORY>FCT</CATEGORY>
+                        <ADMIN-DATA>
+                            <LANGUAGE>de</LANGUAGE>
+                            <USED-LANGUAGES>
+                                <L-10 L="de">de</L-10>
+                                <L-10 L="en">en</L-10>
+                            </USED-LANGUAGES>
+                        </ADMIN-DATA>
+                        <SW-FEATURE-DEF>
+                            <CHAPTER F-ID-CLASS="CHAPTER" SI="ARCH-DESC">
+                                <LONG-NAME>
+                                    <L-4 L="de">Architekturbeschreibung (statische Sicht)</L-4>
+                                    <L-4 L="en">Architecture specification (static view)</L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>arch_desc</SHORT-NAME>
+                                <TOPIC-1 F-ID-CLASS="TOPIC" SI="TASK">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Aufgabe</L-4>
+                                        <L-4 L="en">Task</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>task</SHORT-NAME>
+                                    <P>
+                                        <L-1 L="de">IUMPR Anbindung der Diagnose Leerlaufregelung.</L-1>
+                                        <L-1 L="en">IUMPR functionality for idle speed control diagnosis.</L-1>
+                                    </P>
+                                </TOPIC-1>
+                            </CHAPTER>
+                            <CHAPTER F-ID-CLASS="CHAPTER" SI="OVERVIEW">
+                                <LONG-NAME>
+                                    <L-4 L="de">Physikalische Übersicht</L-4>
+                                    <L-4 L="en">Physical overview</L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>overview</SHORT-NAME>
+                                <FIGURE>
+                                    <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                        <LONG-NAME>
+                                            <L-4 L="FOR-ALL">DLLRIR/Main</L-4>
+                                        </LONG-NAME>
+                                        <SHORT-NAME>DLLRIR.Main</SHORT-NAME>
+                                    </FIGURE-CAPTION>
+                                    <L-GRAPHIC L="for-all">
+                                        <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                    </L-GRAPHIC>
+                                </FIGURE>
+                                <P>
+                                    <L-1 L="de"> Die IUMPR-Anbindung der Leerlaufregelungs-Diagnose %DLLR wurde basierend auf der Forderung des Nachweises einer ausreichenden Diagnosehäufigkeit im Alltag für bestimmte Komponentengruppen durch Software im Steuergerät umgesetzt. <E TYPE="BOLD">Ermittelt wird die Anzahl der tatsächlich durchgeführten Diagnosen (Numerator) bezogen auf die mögliche Anzahl der Diagnosen (Denominator)</E> . Die mögliche Anzahl der durchgeführten Diagnosen bezieht sich auf die Vorgabe des Gesetzgebers (entsprechend eines allgemeinen Fahrprofils). </L-1>
+                                    <L-1 L="en">The IUMPR connection of the idle speed control diagnosis %DLLR was realized for certain component groups through software in the ECU based on the requirement to guarantee a sufficient diagnosis frequency. The number of actually carried out diagnosis (Numerator) is determined with respect to the possible number of diagnosis (Denominator). The possible number of diagnosis carried out is based on the demand of the legislator (corresponding to a general driving cycle).</L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Für die Fehlerpfade FID_BLLRH, FID_BLLRM (wenn Magerbetriebsarten aktiviert sind) und FID_BLLRKH sowie FID_BLLRCS existiert jeweils eine getrennte IUMPR Anbindung.</L-1>
+                                    <L-1 L="en">A separate IUMPR connection exists for FID_BLLRH (FID_BLLRM if lean combustion modes are active) and FID_BLLRKH as well as FID_BLLRCS.</L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Die Funktion gliedert sich in die drei Aufgaben: 1.) Freigabe des Nenners [ImpDenInh] und 2.) Inkrementieren des Zählers [ImpNumCompl].</L-1>
+                                    <L-1 L="en">The function performs the following three tasks: 1.) release of denominator and 2.) numerator increment.</L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Sperren der IUMPR Zähler und Nenner bei externen Fehlern und Inkrementierung des FID_BLLRKH/CS Nenners. Der FID_BLLRKH/CS Nenner wird gesetzt, falls der Motor für 10 Sekunden (kumuliert) ohne Fahrerwunsch im Leerlauf war und die physikalischen Bedingungen für die Freigabe der LLR-Diagnose Katheizen (CSM) erfüllt sind. Bei Initialisierung wird der FID_BLLRKH/CS Nenner zunächst gesperrt.</L-1>
+                                    <L-1 L="en">Inhibit of IUMPR counters for external errors and increment of FID_BLLRKH/CS denominator. The FID_BLLRKH/CS denominator is incremented if the engine is idling with fulfilled physical release condition for engine speed diagnosis during catalyst heating (CSM) for at least 10 seconds (cumulative). During initialisation the denominator is inhibited.</L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Zähler (Numerator) und Nenner (Denominator) können wegen eines Fehler angehalten werden, allerdings nur falls der Fehler im Mode $07 des Scan Tools sichtbar ist.</L-1>
+                                    <L-1 L="en">Numerator and denominator can be halted in case of an error, if the error is visible in Mode $07 of the scan tool.</L-1>
+                                </P>
+                            </CHAPTER>
+                        </SW-FEATURE-DEF>
+                        <SW-FEATURE-DESC>
+                            <CHAPTER F-ID-CLASS="CHAPTER" SI="SW-FUNCTIONAL-DESC">
+                                <LONG-NAME>
+                                    <L-4 L="de">Funktionalität</L-4>
+                                    <L-4 L="en">Functionality</L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>func_desc</SHORT-NAME>
+                                <CHAPTER F-ID-CLASS="CHAPTER" SI="SW-FUNCTION-DESC">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Funktion im Normalbetrieb</L-4>
+                                        <L-4 L="en">Function in normal mode</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>normal_mode</SHORT-NAME>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/Scheduling</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.Scheduling</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/Input_Adapter</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.Input_Adapter</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/ImpDenInh</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpDenInh</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/ImpDenInh/NoTorqueDemand</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpDenInh.NoTorqueDemand</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de">Bestimmung der Bedingung kein Fahrerwunsch an Verbrennungsmotor analog zur %DLLR.</L-1>
+                                        <L-1 L="en">Determination of no driver torque demand for combustion engine condition in correspondence with %DLLR.</L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/ImpDenInh/Release_Denom_CSM</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpDenInh.Release_Denom_CSM</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="for-all">DLLRIR/Main/ImpDenInh/Release_Denom_CSMX</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpDenInh.Release_Denom_CSMX</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de"> Der Nenner für FID_BLLRKH/CS wird nur freigegeben, falls für mindestens 10 Sekunden (kumuliert) Leerlauf vorliegt, und die Cold Start Monitoring (CSM) spezifischen Bedingungen erfüllt sind ( <TT TYPE="SW-VARIABLE">B_dllrkha</TT> ). Hierdurch wird ein physikalisch unplausibles Hochzählen des Nenners verhindert. </L-1>
+                                        <L-1 L="en"> The denominator for FID_BLLRKH/CS is released only if the engine is idling for at least 10 seconds (cumulative). Additionally the Cold Start Monitoring (CSM) specific conditions have to be fulfilled ( <TT TYPE="SW-VARIABLE">B_dllrkha</TT> ). This prevents physically implausible increments of the denominator. </L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/ImpDenInh/Release_Denom_HOM</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpDenInh.Release_Denom_HOM</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de"> Der Nenner für FID_BLLRH wird nur freigegeben, falls für mindestens 10 Sekunden (kumuliert) <E TYPE="BOLD">oder</E> 2 mal 2 Sekunden (ununterbrochen) Leerlauf im Homogenbetrieb vorliegt, der Verbrennungsmotor in Betrieb ist und die Diagnose aktiviert ist. Hierdurch wird ein physikalisch unplausibles Hochzählen des Nenners verhindert. </L-1>
+                                        <L-1 L="en"> The denominator for FID_BLLRH is released only if the engine is idling in homogenous mode for at least 10 seconds (cumulative) <E TYPE="BOLD">or</E> 2 times 2 seconds (without interrupts) with activated diagnosis. This prevents physically implausible increments of the denominator. </L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/ImpDenInh/Release_Denom_Lean</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpDenInh.Release_Denom_Lean</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de"> Der Nenner für FID_BLLRM wird nur freigegeben, falls für mindestens 10 Sekunden (kumuliert) <E TYPE="BOLD">oder</E> 2 mal 2 Sekunden (ununterbrochen) Leerlauf im Magerbetrieb vorliegt, der Verbrennungsmotor in Betrieb ist und die Diagnose aktiviert ist. Hierdurch wird ein physikalisch unplausibles Hochzählen des Nenners verhindert. </L-1>
+                                        <L-1 L="en"> The denominator for FID_BLLRH is released only if the engine is idling in lean combustion mode for at least 10 seconds (cumulative) <E TYPE="BOLD">or</E> 2 times 2 seconds (without interrupts) with activated diagnosis. This prevents physically implausible increments of the denominator. </L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/ImpNumCompl</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpNumCompl</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de"> Inkrementierung der Zähler für die FIDs FID_BLLRH, FID_BLLRM, FID_BLLRKH und FID_BLLRCS. Die Bedatung der Verzögerungszeiten <TT TYPE="SW-CALPRM">TDLLRNUM</TT> , <TT TYPE="SW-CALPRM">TDLLRMNUM</TT> und <TT TYPE="SW-CALPRM">TDLKHNUM</TT> muss an die jeweilige Fehlererkennungszeit der %DLLR angepasst werden. Die Laufbereitschaft der Melde-FID's FID_CLLRHV, FID_CLLRMV, FID_CLLKHV und FID_CLLCSV muss jeweils vorliegen. <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_15</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_19</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_20</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_52</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_53</TT>
+                                        </L-1>
+                                        <L-1 L="en"> Increment FID numerators FID_BLLRH, FID_BLLRM, FID_BLLRKH and FID_BLLRCS. The calibration of the time delays <TT TYPE="SW-CALPRM">TDLLRNUM</TT> , <TT TYPE="SW-CALPRM">TDLLRMNUM</TT> and <TT TYPE="SW-CALPRM">TDLKHNUM</TT> has to be fitted to the corresponding error detection times of %DLLR. The permission for the report-FIDs FID_CLLRHV, FID_CLLRMV resp. FID_CLLKHV and FID_CLLCSV has to be available. <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_15</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_19</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_20</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_52</TT>
+                                            <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-26be0_53</TT>
+                                        </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de"> Befindet sich <TT TYPE="SW-VARIABLE">B_dllrcum</TT> auf FALSE, ist das Verhalten mit einem Einschaltverzögerungsglied (T-ON-Glied) gleichzusetzen. Es wird hoch gezählt, wenn der Wert der jeweiligen Eingangsvariable (z.B. <TT TYPE="SW-VARIABLE">B_dllrh_msg</TT> , <TT TYPE="SW-VARIABLE">B_dllrkh_msg</TT> , ?) TRUE ist und bei einem Umschalten der Eingangsvariable auf FALSE wird der verstrichene Zeitwert auf 0 rückgesetzt. </L-1>
+                                        <L-1 L="en"> If <TT TYPE="SW-VARIABLE">B_dllrcum</TT> is FALSE, the behavior is equivalent to a switch-on delay element (T-ON element). It is counted up if the value of the respective input variable (for example, <TT TYPE="SW-VARIABLE">B_dllrh_msg</TT> , <TT TYPE="SW-VARIABLE">B_dllrkh_msg</TT> , ...) is TRUE and if the input variable is switched to FALSE the elapsed time value is reset to 0. </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de"> Befindet sich <TT TYPE="SW-VARIABLE">B_dllrcum</TT> auf TRUE, so wird kumuliert hochgezählt. D.h. der Wert des Zeitzählers erhöht sich mit jedem Rechenzyklus bei dem die jeweilige Eingangvariable (z.B. <TT TYPE="SW-VARIABLE">B_dllrh_msg</TT> , <TT TYPE="SW-VARIABLE">B_dllrkh_msg</TT> , ?) auf TRUE gesetzt ist. Bei einem Umschalten der Eingangsvariable auf FALSE wird der verstrichene Zeitwert nicht auf 0 rückgesetzt. </L-1>
+                                        <L-1 L="en"> If <TT TYPE="SW-VARIABLE">B_dllrcum</TT> is TRUE, the count increased cumulated. It is meant, that the value of the time counter increases with every calculation cycle where the respective input variables (for example, <TT TYPE="SW-VARIABLE">B_dllrh_msg</TT> , <TT TYPE="SW-VARIABLE">B_dllrkh_msg</TT> , ...) is set on TRUE. When the input variable switches to FALSE, the elapsed time value is not reset to 0. </L-1>
+                                    </P>
+                                    <P>
+                                        <L-1 L="de"> Überschreitet der Wert des Zeitzählers den jeweils applizierten Wert (z.B. <TT TYPE="SW-CALPRM">TDLLRNUM</TT> , <TT TYPE="SW-CALPRM">TDLKHNUM</TT> , ?), so wird das jeweilige Bit (z.B. <TT TYPE="SW-VARIABLE">B_dllrhon</TT> , <TT TYPE="SW-VARIABLE">B_dllrkhon</TT> , ...) für den Rest des Fahrzyklus auf TRUE gesetzt. </L-1>
+                                        <L-1 L="en"> If the value of the time counter exceeds the respective applied value (for example, <TT TYPE="SW-CALPRM">TDLLRNUM</TT> , <TT TYPE="SW-CALPRM">TDLKHNUM</TT> , etc.), then the respective bit 8 (e.g. <TT TYPE="SW-VARIABLE">B_dllrhon</TT> , <TT TYPE="SW-VARIABLE">B_dllrkhon</TT> , ...) is set on TRUE for the rest of the drive cycle. To ensure that diagnosis results are related to correct driving cycle, numerator incrementation is done only after DSM-initialization ( <TT TYPE="SW-VARIABLE">DSM_TripChgFinshd</TT> &gt; 0).</L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/ImpNumCompl/DFC_TESTED</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpNumCompl.DFC_TESTED</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de">Selektion der DFCs abhängig von der Systemkonstante SY_BDE.</L-1>
+                                        <L-1 L="en">Selection of DFCs depending on system constant SY_BDE.</L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/ImpNumCompl/DFC_TESTED_KH</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpNumCompl.DFC_TESTED_KH</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/ImpNumCompl/DFC_TESTED_M</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpNumCompl.DFC_TESTED_M</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="for-all">DLLRIR/Main/ImpNumCompl/DFC_TESTED_CS</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.ImpNumCompl.DFC_TESTED_CS</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                </CHAPTER>
+                                <CHAPTER F-ID-CLASS="CHAPTER" SI="SW-FUNCTION-INITIALISATION" VIEW="INTERNAL">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Initialisierung des Steuergeräts</L-4>
+                                        <L-4 L="en">Electronic control unit initialization</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>init</SHORT-NAME>
+                                    <P>
+                                        <L-1 L="de">
+                                            <?xm-replace_text {Beschreibung}?>
+                                        </L-1>
+                                        <L-1 L="en">
+                                            <?xm-replace_text {Description}?>
+                                        </L-1>
+                                    </P>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="FOR-ALL">DLLRIR/Main/Init</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.Init</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="for-all">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" NOTATION="EPS" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de">Während der Initialisierung werden die Nenner gesperrt. Freigabe erfolgt ggfs. zur Laufzeit in der Hierarchie [ImpDenInh].</L-1>
+                                        <L-1 L="en">The numerators are inhibited during initialization. Eventually they are released in hierarchy [ImpDenInh] during runtime.</L-1>
+                                    </P>
+                                </CHAPTER>
+                                <CHAPTER F-ID-CLASS="CHAPTER" S="NOT-USED-FOR-DIESEL" SI="SW-FUNCTION-CLEARFPM" VIEW="INTERNAL">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Fehlerspeicher löschen</L-4>
+                                        <L-4 L="en">Clearing of fault path memory</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>fcmclr</SHORT-NAME>
+                                    <P>
+                                        <L-1 L="de">
+                                            <?xm-replace_text {Beschreibung, nur GS}?>
+                                        </L-1>
+                                        <L-1 L="en">
+                                            <?xm-replace_text {Description, GS only}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                                <CHAPTER F-ID-CLASS="CHAPTER" S="NOT-USED-FOR-DIESEL" SI="SW-FUNCTION-SWITCHOFF" VIEW="INTERNAL">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Steuergeräte-Nachlauf</L-4>
+                                        <L-4 L="en">Switch-off task of electronic control unit</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>switch_off</SHORT-NAME>
+                                    <P>
+                                        <L-1 L="de">
+                                            <?xm-replace_text {Beschreibung, nur GS}?>
+                                        </L-1>
+                                        <L-1 L="en">
+                                            <?xm-replace_text {Description, GS only}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER F-ID-CLASS="CHAPTER" S="NOT-USED-FOR-DIESEL" SI="SW-FUNCTION-SPECIAL">
+                                <LONG-NAME>
+                                    <L-4 L="de">Spezielle Funktionen (Sonderfälle)</L-4>
+                                    <L-4 L="en">Special functions (special cases)</L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>func_special</SHORT-NAME>
+                                <P>
+                                    <L-1 L="de">
+                                        <?xm-replace_text {Beschreibung, nur GS}?>
+                                    </L-1>
+                                    <L-1 L="en">
+                                        <?xm-replace_text {Description, GS only}?>
+                                    </L-1>
+                                </P>
+                                <CHAPTER F-ID-CLASS="CHAPTER" ID="ID02758239247413" SI="SW-FUNCTION-NORMAL-BACKUPMODE-DESC">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Funktion im Backupbetrieb</L-4>
+                                        <L-4 L="en">Function in backup mode</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>backup_mode</SHORT-NAME>
+                                    <P>
+                                        <L-1 L="de">
+                                            <?xm-replace_text {Beschreibung}?>
+                                        </L-1>
+                                        <L-1 L="en">
+                                            <?xm-replace_text {Description}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                                <CHAPTER F-ID-CLASS="CHAPTER" ID="ID63391630581320" SI="SW-FUNCTION-CONF-SPECIAL">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Funktionalitäten in speziellen Konfigurationen</L-4>
+                                        <L-4 L="en">Functionalities for special configurations</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>func_conf_special</SHORT-NAME>
+                                    <P>
+                                        <L-1 L="de">
+                                            <?xm-replace_text {Beschreibung von Funktionalitäten welche nur in speziellen Konfigurationen aktiv sind}?>
+                                        </L-1>
+                                        <L-1 L="en">
+                                            <?xm-replace_text {Description}?>
+                                        </L-1>
+                                    </P>
+                                </CHAPTER>
+                                <CHAPTER F-ID-CLASS="CHAPTER" ID="ID43546697811657">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Hierarchie REINI</L-4>
+                                        <L-4 L="en">Hierarchie REINI</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>.</SHORT-NAME>
+                                    <FIGURE>
+                                        <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                            <LONG-NAME>
+                                                <L-4 L="de">DLLRIR/Main/REINI</L-4>
+                                                <L-4 L="en">DLLRIR/Main/REINI</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>DLLRIR.Main.REINI</SHORT-NAME>
+                                        </FIGURE-CAPTION>
+                                        <L-GRAPHIC L="FOR-ALL">
+                                            <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                        </L-GRAPHIC>
+                                    </FIGURE>
+                                    <P>
+                                        <L-1 L="de"> Einführung der dezentralen Re-Initialisierung. Gewährleistet die Stabilität bei Zustandswechseln, schnellere Zustandswechsel und mehr Flexibilität bei der SW-Verteilung in Multicore-Systemen. Sobald das Verlassen des Postdrives erkannt wird, wird die Re-Initialisierung angefordert. Das Verlassen des Postdrives wird anhand der Änderung des globalen Fahrzykluszählers <TT TYPE="SW-VARIABLE">SyC_ctPostDrvLeave</TT> erkannt, indem dieser mit dem lokalen Fahrzykluszähler <TT TYPE="SW-VARIABLE">DLLRIR_ctReIni</TT> verglichen wird. Ist die Re-Initialisierung gefordert, wird das Flag <TT TYPE="SW-VARIABLE">DLLRIR_flgReIniReq</TT> gesetzt. Damit die Diagnoseergebnisse dem richtigen Fahrzyklus zugeordnet werden, wird die Re-Initialiserung nach der DSM-Initialisierung durchgeführt ( <TT TYPE="SW-VARIABLE">DSM_TripChgFinshd</TT> &gt; 0). </L-1>
+                                        <L-1 L="en"> Introduction of decentralized re-initialization. Ensures the stability at state changes , rapid change of state and more flexibility of software distribution in multicore systems. As soon as the system state postdrive is left, the re-initialization is requested. Leave of postdrive is recognized via a change of the global drive cycle counter <TT TYPE="SW-VARIABLE">SyC_ctPostDrvLeave</TT> , which is compared with the local drive cycle counter <TT TYPE="SW-VARIABLE">DLLRIR_ctReIni</TT> . When re-initilization is requested, the flag <TT TYPE="SW-VARIABLE">DLLRIR_flgReIniReq</TT> is set. To ensure that diagnosis results are related to correct driving cycle, the the re-initialization is done after DSM-initialization ( <TT TYPE="SW-VARIABLE">DSM_TripChgFinshd</TT> &gt; 0). </L-1>
+                                    </P>
+                                </CHAPTER>
+                            </CHAPTER>
+                        </SW-FEATURE-DESC>
+                        <SW-APPLICATION-NOTES>
+                            <CHAPTER F-ID-CLASS="CHAPTER" SI="SW-APPLICATION-NOTES-EXTERNAL">
+                                <LONG-NAME>
+                                    <L-4 L="de">Applikationshinweise</L-4>
+                                    <L-4 L="en">Calibration hints</L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>apph_ext</SHORT-NAME>
+                                <P>
+                                    <L-1 L="de"> Da die %DLLR eine asymmetrische Diagnose ist, müssen die Verzögerungszeiten <TT TYPE="SW-CALPRM">TDLLRNUM</TT> bzw. <TT TYPE="SW-CALPRM">TDLLRMNUM</TT> mindestens der Fehlererkennungszeit entsprechen. <TT TYPE="SW-CALPRM">TDLLRNUM</TT> / <TT TYPE="SW-CALPRM">TDLLRMNUM</TT> muss daher grösser als <TT TYPE="SW-CALPRM">TDLLRMN</TT> , bzw. <TT TYPE="SW-CALPRM">TDLLRMX</TT> + <TT TYPE="SW-CALPRM">TDLLR</TT> bedatet werden. </L-1>
+                                    <L-1 L="en"> The diagnosis %DLLR is asymmetric, therefore the time delays <TT TYPE="SW-CALPRM">TDLLRNUM</TT> / <TT TYPE="SW-CALPRM">TDLLRMNUM</TT> have to be at least the error detection time, which is at least the maximum of <TT TYPE="SW-CALPRM">TDLLRMN</TT> and <TT TYPE="SW-CALPRM">TDLLRMX</TT> + <TT TYPE="SW-CALPRM">TDLLR</TT> . </L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de"> Analog zu <TT TYPE="SW-CALPRM">TDLLRNUM</TT> muss die Verzögerungszeit <TT TYPE="SW-CALPRM">TDLKHNUM</TT> mindestens der Fehlererkennungszeit im Katheizen entsprechen. <TT TYPE="SW-CALPRM">TDLKHNUM</TT> muss daher grösser als <TT TYPE="SW-CALPRM">TDLLRMNKH</TT> , bzw. <TT TYPE="SW-CALPRM">TDLLRMXKH</TT> + <TT TYPE="SW-CALPRM">TDLLR</TT> bedatet werden. </L-1>
+                                    <L-1 L="en"> Similar to <TT TYPE="SW-CALPRM">TDLLRNUM</TT> , the time delay <TT TYPE="SW-CALPRM">TDLKHNUM</TT> has to be at least the error detection time during catalyst heating, which is at least the maximum of <TT TYPE="SW-CALPRM">TDLLRMNKH</TT> and <TT TYPE="SW-CALPRM">TDLLRMXKH</TT> + <TT TYPE="SW-CALPRM">TDLLR</TT> . </L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de"> Für <TT TYPE="SW-VARIABLE">B_dllr</TT> wird in der %LLRRM die untere Begrenzung des I-Anteils auf den Festwert <TT TYPE="SW-CALPRM">LIMNDLLR</TT> umgeschaltet. Falls diese Grenze kleiner als <TT TYPE="SW-CALPRM">LIMN</TT> ist, läuft der Integrator im Fehlerfall nach Setzen von <TT TYPE="SW-VARIABLE">B_dllr</TT> gegen diese neue Grenze. Die maximale Zeit zum Erreichen der neuen Grenze kann wie folgt abgeschätzt werden: t_limin = ( <TT TYPE="SW-CALPRM">LIMN</TT> - <TT TYPE="SW-CALPRM">LIMNDLLR</TT> )/( <TT TYPE="SW-CALPRM">IVDNHOM</TT> [ <TT TYPE="SW-CALPRM">DNDLLRU</TT> ]* <TT TYPE="SW-CALPRM">DNDLLRU</TT> ), vorausgesetzt die Drehzahlabweichung ist vor und nach Setzen von <TT TYPE="SW-VARIABLE">B_dllr</TT> kleiner als <TT TYPE="SW-CALPRM">DNDLLRU</TT> . <TT TYPE="SW-CALPRM">TDLLRNUM</TT> muss für diesen Fall mit <TT TYPE="SW-CALPRM">TDLLRNUM</TT> = max( <TT TYPE="SW-CALPRM">TDLLRMN</TT> , <TT TYPE="SW-CALPRM">TDLLRMX</TT> + t_limin + <TT TYPE="SW-CALPRM">TDLLR</TT> ) bedatet werden. Zur Bedatung von <TT TYPE="SW-CALPRM">TDLKHNUM</TT> sollte für diesen Fall analog zu <TT TYPE="SW-CALPRM">TDLLRNUM</TT> t_limin berechnet werden, wobei <TT TYPE="SW-CALPRM">DNDLLRU</TT> durch <TT TYPE="SW-CALPRM">DNDLLRUKH</TT> zu ersetzen ist. </L-1>
+                                    <L-1 L="en"> For <TT TYPE="SW-VARIABLE">B_dllr</TT> the lower integrator limitation is switched to <TT TYPE="SW-CALPRM">LIMNDLLR</TT> . If this limit is smaller than <TT TYPE="SW-CALPRM">LIMN</TT> , the integrator will need some time to reach the new limit auf <TT TYPE="SW-VARIABLE">B_dllr</TT> has been set. The maximal duration to reach the new limit can be estimated using: t_limin = ( <TT TYPE="SW-CALPRM">LIMN</TT> - <TT TYPE="SW-CALPRM">LIMNDLLR</TT> )/( <TT TYPE="SW-CALPRM">IVDNHOM</TT> [ <TT TYPE="SW-CALPRM">DNDLLRU</TT> ]* <TT TYPE="SW-CALPRM">DNDLLRU</TT> ), if the speed deviation is smaller than <TT TYPE="SW-CALPRM">DNDLLRU</TT> before and after <TT TYPE="SW-VARIABLE">B_dllr</TT> has been set. In this case <TT TYPE="SW-CALPRM">TDLLRNUM</TT> has to be calibrated as <TT TYPE="SW-CALPRM">TDLLRNUM</TT> = max( <TT TYPE="SW-CALPRM">TDLLRMN</TT> , <TT TYPE="SW-CALPRM">TDLLRMX</TT> + t_limin + <TT TYPE="SW-CALPRM">TDLLR</TT> ). <TT TYPE="SW-CALPRM">TDLKHNUM</TT> should be calibrated similarily using t_limin, with <TT TYPE="SW-CALPRM">DNDLLRU</TT> replaced by <TT TYPE="SW-CALPRM">DNDLLRUKH</TT> . </L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de"> Die speziellen IUMPR Nenner imn_BLLRH, imn_BLLRM und imn_BLLRKH benötigen ein inkrementierten allgemeinen Nenner (general demoniator): <TT TYPE="SW-VARIABLE">B_cntgnden</TT> . Zur Erhöhung von <TT TYPE="SW-VARIABLE">B_cntgnden</TT> sind die Bedingungen Fahrzykluszeit ( <TT TYPE="SW-VARIABLE">B_timpcycl</TT> ), Zeit im Leerlauf ( <TT TYPE="SW-VARIABLE">B_timpidle</TT> ) und Zeitdauer Fahren mit bestimmter Geschwindigkeit ( <TT TYPE="SW-VARIABLE">B_timpvfzg</TT> ) erforderlich. Um den Test schneller durchführen zu können, können folgende Parameter der %IUMPRKF umbedatet werden: <TT TYPE="SW-CALPRM">TMNIMPCYCL</TT> , <TT TYPE="SW-CALPRM">TMNIMPIDLE</TT> , <TT TYPE="SW-CALPRM">TMNIMPVFZG</TT> , <TT TYPE="SW-CALPRM">VFZGMNIMPV</TT> . </L-1>
+                                    <L-1 L="en"> The special IUMPR denominators imn_BLLRH, imn_BLLRM and imn_BLLRKH require an incremented general denominator ( <TT TYPE="SW-VARIABLE">B_cntgnden</TT> ). <TT TYPE="SW-VARIABLE">B_cntgnden</TT> necessitates the following conditions: driving cycle time ( <TT TYPE="SW-VARIABLE">B_timpcycl</TT> ), idle time ( <TT TYPE="SW-VARIABLE">B_timpidle</TT> ) and driving time with specified velocity ( <TT TYPE="SW-VARIABLE">B_timpvfzg</TT> ). In order to speed up the function test the following parameters of %IUMPRKF can be modified: <TT TYPE="SW-CALPRM">TMNIMPCYCL</TT> , <TT TYPE="SW-CALPRM">TMNIMPIDLE</TT> , <TT TYPE="SW-CALPRM">TMNIMPVFZG</TT> , <TT TYPE="SW-CALPRM">VFZGMNIMPV</TT> . </L-1>
+                                </P>
+                            </CHAPTER>
+                            <CHAPTER F-ID-CLASS="CHAPTER" SI="SW-APPLICATION-NOTES-FORMAL">
+                                <LONG-NAME>
+                                    <L-4 L="de">Standard-Applikationshinweise</L-4>
+                                    <L-4 L="en">Standard calibration hints</L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>apph_form</SHORT-NAME>
+                                <TOPIC-1 F-ID-CLASS="TOPIC">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Applikation der FunktionsparameterDLLRIR</L-4>
+                                        <L-4 L="en">Calibration of function labelsDLLRIR</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>apph_label</SHORT-NAME>
+                                    <NOTE NOTE-TYPE="CAUTION" SI="APPH_LABTAB" VIEW="INTERNAL">
+                                        <P>
+                                            <L-1 L="for-all">The tables below with SI="APPH_LABTAB" must be edited by calibration parameter editor. Do not edit these tables manually!</L-1>
+                                        </P>
+                                    </NOTE>
+                                    <TABLE SI="APPH_LABTAB" TOCENTRY="1">
+                                        <TABLE-CAPTION F-ID-CLASS="TABLE">
+                                            <LONG-NAME>
+                                                <L-4 L="de">Applikationsparameter für DLLRIR</L-4>
+                                                <L-4 L="en">Calibration parameters for DLLRIR</L-4>
+                                            </LONG-NAME>
+                                            <SHORT-NAME>apph_labtab</SHORT-NAME>
+                                        </TABLE-CAPTION>
+                                        <TGROUP ALIGN="LEFT" CHAROFF="50" COLS="2">
+                                            <COLSPEC ALIGN="LEFT" COLNAME="col1" COLNUM="1" COLWIDTH="1.00*"/>
+                                            <COLSPEC ALIGN="LEFT" COLNAME="col2" COLNUM="2" COLWIDTH="2.00*"/>
+                                            <THEAD VALIGN="BOTTOM">
+                                                <ROW VALIGN="TOP">
+                                                    <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                        <P>
+                                                            <L-1 L="de">Labelname</L-1>
+                                                            <L-1 L="en">Label name</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                        <P>
+                                                            <L-1 L="de">Beschreibung</L-1>
+                                                            <L-1 L="en">Description</L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </THEAD>
+                                            <TBODY VALIGN="TOP">
+                                                <ROW VALIGN="TOP">
+                                                    <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="VALUE" TYPE="SW-CALPRM">TDLKHNUM</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E> : <E SI="VALUE" TYPE="PLAIN">10</E> [ <E SI="UNIT" TYPE="PLAIN">s</E> ] </L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E> : <E SI="VALUE" TYPE="PLAIN">10</E> [ <E SI="UNIT" TYPE="PLAIN">s</E> ] </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW SYSCOND="(i(SY_SCH) || i(SY_HMM) || i(SY_HOS))" VALIGN="TOP">
+                                                    <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="VALUE" TYPE="SW-CALPRM">TDLLRMNUM</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E> : <E SI="VALUE" TYPE="PLAIN">10</E> [ <E SI="UNIT" TYPE="PLAIN">s</E> ] </L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E> : <E SI="VALUE" TYPE="PLAIN">10</E> [ <E SI="UNIT" TYPE="PLAIN">s</E> ] </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                                <ROW VALIGN="TOP">
+                                                    <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                        <P SI="LABEL">
+                                                            <L-1 L="for-all">
+                                                                <TT SI="VALUE" TYPE="SW-CALPRM">TDLLRNUM</TT>
+                                                            </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                    <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                        <P SI="SETTING">
+                                                            <L-1 L="de">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Startwert</E> : <E SI="VALUE" TYPE="PLAIN">10</E> [ <E SI="UNIT" TYPE="PLAIN">s</E> ] </L-1>
+                                                            <L-1 L="en">
+                                                                <E SI="CLASSIFICATION:START" TYPE="BOLD">Start Value</E> : <E SI="VALUE" TYPE="PLAIN">10</E> [ <E SI="UNIT" TYPE="PLAIN">s</E> ] </L-1>
+                                                        </P>
+                                                    </ENTRY>
+                                                </ROW>
+                                            </TBODY>
+                                        </TGROUP>
+                                    </TABLE>
+                                    <NOTE NOTE-TYPE="CAUTION" SI="APPH_LABTAB" VIEW="INTERNAL">
+                                        <P>
+                                            <L-1 L="for-all">The tables above with SI="APPH_LABTAB" must be edited by calibration parameter editor. Do not edit these tables manually!</L-1>
+                                        </P>
+                                    </NOTE>
+                                </TOPIC-1>
+                            </CHAPTER>
+                        </SW-APPLICATION-NOTES>
+                    </SW-FEATURE>
+                </SW-COMPONENTS>
+            </SW-COMPONENT-SPEC>
+        </SW-SYSTEM>
+    </SW-SYSTEMS>
+</MSRSW>

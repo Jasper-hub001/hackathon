@@ -1,0 +1,70 @@
+<!-- File Generated: 16.07.2024 at 09:52:40 -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.4 -->
+<!-- Project: NSPTSp_7_2_0 -->
+<!-- Target: Generic:MDG1 [V6.4.5-0205] -->
+
+
+Note: The file has been modified with additional information by Bosch Internal tool [ASCETaf v1.0.9]
+
+NSPTS_IMPL (SlowNoReIni)
+========================
+
+  variables
+  =========
+
+    name              memloc         read        write       message   allow   direct  scope     memory    formula             datatype  min(int)  max(int)  min(phys)  max(phys)    array
+                                                             type      direct  access                                                                                                size 
+                                                                       access                                                                                                             
+    --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    B_cnsolpts        SlowNoReIni    Proc_200ms  Proc_200ms  variable  ---     ---     local     Volatile  Identity            bool      0         1         0          1            ---  
+    B_fs_msg          ---            Proc_200ms              message   ---     false   imported  Volatile  Identity            bit       0         1         0          1            ---  
+    B_nswo1_msg       ---            Proc_200ms              message   ---     false   imported  Volatile  Identity            bit       0         1         0          1            ---  
+    B_stostamap_msg   ---            Proc_200ms              message   ---     false   imported  Volatile  Identity            bit       0         1         0          1            ---  
+    CEngDsT_t         ---            Proc_200ms              message   ---     false   imported  Volatile  Temp_Cels           sint16    -32768    32767     -3549.94   3003.56      ---  
+    CEngDsT_tStrt     ---            Proc_200ms              message   ---     false   imported  Volatile  Temp_Cels           sint16    -32768    32767     -3549.94   3003.56      ---  
+    EnvT_t            ---            Proc_200ms              message   ---     false   imported  Volatile  Temp_Cels           sint16    -32768    32767     -3549.94   3003.56      ---  
+    nsolpts_msg       SlowNoReIni                Proc_200ms  message   true    false   exported  Volatile  nmot_q10            uint8     0         255       0.0        2550.0       ---  
+    NSPTS_ctDrvEnter  MediumNoReIni  Proc_200ms  Proc_200ms  variable  ---     ---     local     Volatile  OneToOne            uint8     0         255       0.0        255.0        ---  
+    SpdLoHi_tEngStrt  SlowNoReIni    Proc_200ms  Proc_200ms  variable  ---     ---     local     Volatile  temp_ub_q0p75_o48   uint8     0         255       -48.0      143.25       ---  
+    SyC_ctDrvEnter    ---            Proc_200ms              message   ---     false   imported  Volatile  OneToOne            uint8     0         255       0.0        255.0        ---  
+    tnst_msg          SlowNoReIni                Proc_200ms  message   true    false   exported  Volatile  t1sxs_ub_b255       uint8     0         255       0.0        255.0        ---  
+    tnst_w_msg        ---            Proc_200ms              message   ---     false   imported  Volatile  t10msxs_uw_b655p35  uint16    0         65535     0.0        655.35       ---  
+
+
+  parameter
+  =========
+
+    name                             memloc    read        scope     formula            datatype    min(int)    max(int)    min(phys)    max(phys)      number of                                          
+                                                                                                                                                        axis points                                        
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    NLLMIN                           ---       Proc_200ms  imported  nmot_ub_q10        uint8       0           255         0.0          2550.0         ---                                                
+    SpdLoHi_nDesIdleSpdAftStrt_GMAP  DataSlow  Proc_200ms  exported  nmot_ub_q10        uint8       0           255         0.0          2550.0         SpdLoHi_tiTiAftStrt_AXIS (6),SpdLoHi_tEngT_AXIS (6)
+    SpdLoHi_nIdleSpdAftStrtTDpdt_C   DataSlow  Proc_200ms  exported  nmot_q10           uint8       0           255         0.0          2550.0         ---                                                
+    SpdLoHi_TAmbDelta_C              DataSlow  Proc_200ms  exported  temp_ub_q0p75      uint8       0           255         0.0          191.25         ---                                                
+    SpdLoHi_TAmbUpprThd_C            DataSlow  Proc_200ms  exported  temp_ub_q0p75_o48  uint8       0           255         -48.0        143.25         ---                                                
+    SpdLoHi_TEngCooltDelta_C         DataSlow  Proc_200ms  exported  temp_ub_q0p75      uint8       0           255         0.0          191.25         ---                                                
+    SpdLoHi_TEngCooltUpprThd_C       DataSlow  Proc_200ms  exported  temp_ub_q0p75_o48  uint8       0           255         -48.0        143.25         ---                                                
+
+
+  methods
+  =======
+
+    class                 implementation                method    componenttype    memloc-code    called by    memloc-data
+    ------------------------------------------------------------------------------------------------------------------------
+    EDGERISING            U8_SLOWNOREINI                compute   Service Routine  ---            Proc_200ms   SlowNoReIni
+    EDGERISING            U8_SLOWNOREINI                out       Service Routine  ---            Proc_200ms   SlowNoReIni
+    HYSTERESIS_DELTA_RSP  U8_TEMP_UB_Q0P75_SLOWNOREINI  out       Service Routine  ---            Proc_200ms   SlowNoReIni
+
+
+  class instances
+  ===============
+
+    instance                         class                 implementation                calibration
+    ---------------------------------------------------------------------------------------------------
+    SpdLoHi_tEngT_AXIS_result        SrvX_SearchResultU16  T                             NOT-ACCESSIBLE
+    SpdLoHi_tiTiAftStrt_AXIS_result  SrvX_SearchResultU16  T                             NOT-ACCESSIBLE
+    SpdLoHi_EngTHDR_I                Hysteresis_Delta_RSP  U8_TEMP_UB_Q0P75_SLOWNOREINI  NOT-ACCESSIBLE
+    SpdLoHi_EnvTHDR_I                Hysteresis_Delta_RSP  U8_TEMP_UB_Q0P75_SLOWNOREINI  NOT-ACCESSIBLE
+    SpdLoHi_FlgDrvgStER_I            EdgeRising            U8_SLOWNOREINI                NOT-ACCESSIBLE
+
+

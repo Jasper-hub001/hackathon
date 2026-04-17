@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:ML:MSRSW.DTD//EN" "to-please-XML-spec">
+<!--
+  ** template/version:   ConfData-Template-ML/v2.0
+  ** written at: Fri Jan 23 2009
+  ** created by: DGS-EC/ESC3-Eggers
+--><MSRSW> 
+  <CATEGORY>ConfData</CATEGORY> 
+  <ADMIN-DATA> 
+	 <LANGUAGE>en</LANGUAGE> 
+	 <USED-LANGUAGES> 
+		<L-10 L="de">de</L-10> 
+		<L-10 L="en">en</L-10> 
+		<L-10 L="fr">fr</L-10> 
+		<L-10 L="it">it</L-10> 
+	 </USED-LANGUAGES> 
+	 <COMPANY-DOC-INFOS> 
+		<COMPANY-DOC-INFO> 
+		  <COMPANY-REF>RB</COMPANY-REF> 
+		  <SDGS> 
+			 <SDG GID="RBHead-eASEE-Keywords"> 
+				<SD GID="Filename">llrnstat_xdidoc.xml</SD> 
+				<SD GID="Author">initial-entry</SD> 
+				<SD GID="Function">XDI-Migration</SD> 
+				<SD GID="Domain">SDOM</SD> 
+				<SD GID="User">RPS5COB</SD> 
+				<SD GID="Date">03.11.2020</SD> 
+				<SD GID="Class">XDIDOC</SD> 
+				<SD GID="Name">llrnstat</SD> 
+				<SD GID="Variant">22.3.0_1.2.0</SD> 
+				<SD GID="Revision">0</SD> 
+				<SD GID="Type">XML</SD> 
+				<SD GID="State">AVAILABLE</SD> 
+				<SD GID="UniqueName">initial-entry</SD> 
+				<SD GID="Component">initial-entry</SD> 
+				<SD GID="Generated">initial-entry</SD> 
+				<SD GID="History">
+
+22.3.0_1.2.0; 0     03.11.2020 RPS5COB
+  .
+
+22.1.0; 0     10.11.2016 GOU1HC
+  -
+
+</SD> 
+			 </SDG> 
+		  </SDGS> 
+		</COMPANY-DOC-INFO> 
+	 </COMPANY-DOC-INFOS> 
+  </ADMIN-DATA> 
+  <SW-SYSTEMS> 
+	 <SW-SYSTEM> 
+		<LONG-NAME> 
+		  <L-4 L="for-all">EDC/ME(D)17</L-4> 
+		</LONG-NAME> 
+		<SHORT-NAME>MEDC17</SHORT-NAME> 
+		<CONF-SPEC> 
+		  <CONF-ITEMS> 
+			 <CONF-SOURCE> 
+				<SW-FEATURE-REF>LLRNSTAT</SW-FEATURE-REF> 
+			 </CONF-SOURCE> 
+			 <CONF-ITEM> 
+				<SHORT-NAME>DSM_XDI</SHORT-NAME> 
+				<SW-SYSCOND><SW-SYSTEMCONST-CODED-REF>XDI_SC</SW-SYSTEMCONST-CODED-REF>== 1</SW-SYSCOND> 
+				<CONF-RULES-EDITION>11</CONF-RULES-EDITION> 
+				<CONF-ITEMS> 
+				  <CONF-ITEM> 
+					 <SHORT-NAME>DSM_XDI_FXD_ENABLE</SHORT-NAME> 
+					 <VT>NO</VT> 
+				  </CONF-ITEM> 
+				  <CONF-ITEM ID="ID76572367896631"> 
+					 <SHORT-NAME>DSM_XDI_FID</SHORT-NAME> 
+					 <SW-SYSCOND><SW-SYSTEMCONST-CODED-REF>VLVLFT_UNIAIRINTK_SC</SW-SYSTEMCONST-CODED-REF>&gt;0</SW-SYSCOND> 
+					 <CONF-ITEMS> 
+						<CONF-ITEM ID="ID76027924438138"> 
+						  <SHORT-NAME>DSM_XDI_FID_NAME</SHORT-NAME> 
+						  <VT>FId_LLRUniAirErr</VT> 
+						</CONF-ITEM> 
+					 </CONF-ITEMS> 
+				  </CONF-ITEM></CONF-ITEMS> 
+			 </CONF-ITEM> 
+		  </CONF-ITEMS> 
+		</CONF-SPEC> 
+	 </SW-SYSTEM> 
+  </SW-SYSTEMS> 
+</MSRSW>

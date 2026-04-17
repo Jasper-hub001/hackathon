@@ -1,0 +1,24 @@
+<!-- File Generated: 16.07.2024 at 09:52:41 -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.4 -->
+<!-- Project: NSPTSp_7_2_0 -->
+<!-- Target: Generic:MDG1 -->
+
+C O D E   G E N E R A T I O N
+Code Generation General
+ASCET-SE
+WARNING(CGEN0000): cbe::Componentname: Naming convention for component 'NSPTS' is not correct. Component name (CC) and description of functionality (Func) have to be separated by a '_' to get <CC>_<Func>. Component Header and Message Header will not be included and Code Pragmas will not be generated.
+NSPTS>>Impl (Component)
+Proc_200ms
+INFO(IIa11): Interval (physical) mismatch in assignment to <_cengdst> [-48.0,143.25] := [-3549.94,3003.56] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <_envt> [-48.0,143.25] := [-3549.94,3003.56] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <SpdLoHi_tEngStrt> [-48.0,143.25] := [-3549.94,3003.56] (will be limited)
+INFO(IIa11): Interval (physical) mismatch in assignment to <tnst_msg> [0.0,255.0] := [0.0,655.35] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_cengdst> [0,255] := [-4671,4069] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <_envt> [0,255] := [-4671,4069] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <SpdLoHi_tEngStrt> [0,255] := [-4671,4069] (will be limited)
+INFO(IIa13): Interval (implementation) mismatch to <tnst_msg> [0,255] := [0,655] (will be limited)
+WARNING(IMdl95): Variable "_tmot_hyst" without implementation got the implementation <log[uint8]>
+WARNING(IMdl95): Variable "_tumg_hyst" without implementation got the implementation <log[uint8]>
+NSPTS>>Impl (Interface)
+NSPTSp_7_2_0>>Impl (Interface)
+

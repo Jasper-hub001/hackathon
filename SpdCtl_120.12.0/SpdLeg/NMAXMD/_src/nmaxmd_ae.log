@@ -1,0 +1,247 @@
+<!-- File Generated: 31.07.2024 at 10:37:23 -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.4 -->
+<!-- Project: NMAXMDp_3_13_1 -->
+<!-- Target: Generic:MDG1 [V6.4.5-0205] -->
+
+
+Note: The file has been modified with additional information by Bosch Internal tool [ASCETaf v1.0.9]
+
+NMAXMD_IMPL (SlowNoReIni)
+=========================
+
+  variables
+  =========
+
+    name                         memloc         read        write           message   allow   direct  scope     memory    formula                  datatype  min(int)  max(int)  min(phys)     max(phys)           array
+                                                                            type      direct  access                                                                                                               size 
+                                                                                      access                                                                                                                            
+    --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    ActMod_trqInrWoDstC          ---            Proc_10ms                   message   ---     false   imported  Volatile  md_sw_q0p1               sint16    0         32767     0.0           3276.7              ---  
+    B_autget                     ---            Proc_10ms                   variable  ---     ---     imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_autget_msg                 ---            Proc_10ms                   message   ---     false   imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_dknolu                     ---            Proc_50ms                   variable  ---     ---     imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_dkpu                       ---            Proc_50ms                   variable  ---     ---     imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_lowra                      ---            Proc_10ms                   variable  ---     ---     imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_lowra_msg                  ---            Proc_10ms                   message   ---     false   imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_mdkg                       ---            Proc_10ms                   variable  ---     ---     imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_mdkg_msg                   ---            Proc_10ms                   message   ---     false   imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_ngfilnp                    ---            Proc_10ms                   variable  ---     ---     imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_ngfilnp_msg                ---            Proc_10ms                   message   ---     false   imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    B_nmax                       MediumNoReIni              Proc_10ms       variable  ---     ---     exported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_nmax_msg                   MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_nmaxd                      MediumNoReIni              Proc_10ms       variable  ---     ---     exported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_nmaxd_msg                  MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_nmxozwe                    MediumNoReIni              Proc_10ms       variable  ---     ---     exported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_nmxozwe_msg                MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_nmxred                     ---            Proc_10ms                   variable  ---     ---     imported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_nmxred_msg                 ---            Proc_10ms                   message   ---     false   imported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_stend                      ---            Proc_100ms                  message   ---     false   imported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_tippg                      ---            Proc_10ms                   variable  ---     ---     imported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    B_tippg_msg                  ---            Proc_10ms                   message   ---     false   imported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    CoETS_trqInrSetWoCo          ---            Proc_10ms                   message   ---     false   imported  Volatile  md_sw_q0p1               sint16    0         32767     0.0           3276.7              ---  
+    Com_stClthK0                 ---            Proc_10ms                   message   ---     false   imported  Volatile  OneToOne                 uint8     0         255       0             255                 ---  
+    Com_stTerrainMode            ---            Proc_10ms                   message   ---     false   imported  Volatile  OneToOne                 uint8     0         255       0.0           255.0               ---  
+    Dfftl_bLowRng                ---            Proc_10ms                   message   ---     false   imported  Volatile  OneToOne                 uint8     0         255       0.0           255.0               ---  
+    dmnmxi_w                     MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    dmnmxp_w                     MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  rel_sw_b100              sint16    -32768    32767     -100.0        99.9969482421875    ---  
+    dnsi_w                       MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  nmot_sw_q0p25            sint16    -32768    32767     -8192.0       8191.75             ---  
+    EngPrt_bLimOvrSpd            MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    EngPrt_stLimOvrSpd           MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  dez                      uint8     0         255       0.0           255.0               ---  
+    EngPrt_trqLimMech            MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  md_sw_q0p1               sint16    0         32767     0.0           3276.7              ---  
+    EngPrt_trqLimMechCtOff       MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  md_sw_q0p1               sint16    0         32767     0.0           3276.7              ---  
+    EngPrt_trqLimMechLead        MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  md_sw_q0p1               sint16    0         32767     0.0           3276.7              ---  
+    EngStrt_bStrtEnd             ---            Proc_100ms                  message   ---     false   imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    Epm_dnEngAvg                 ---            Proc_10ms                   message   ---     false   imported  Volatile  EngNGrd                  sint16    -32768    32767     -16384.0      16383.5             ---  
+    Epm_dnEngFlt                 ---            Proc_10ms                   message   ---     false   imported  Volatile  EngNGrd                  sint16    -32768    32767     -16384.0      16383.5             ---  
+    Epm_nEng                     ---            Proc_10ms                   message   ---     false   imported  Volatile  EngN                     sint16    -32768    32767     -16384.0      16383.5             ---  
+    fakprot                      MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  fak_ub_b1                uint8     0         255       0.0           0.99609375          ---  
+    fmi2trq_w                    ---            Proc_10ms                   variable  ---     ---     imported  Volatile  fak_q0p001_Nm_DIV_pc     uint16    0         65535     0.0           65.535              ---  
+    fmi2trq_w_msg                ---            Proc_10ms                   message   ---     false   imported  Volatile  fak_q0p001_Nm_DIV_pc     uint16    0         65535     0.0           65.535              ---  
+    ftrq2mi_w                    ---            Proc_10ms                   variable  ---     ---     imported  Volatile  fak_q2p384Em4_pc_DIV_Nm  uint16    0         65535     0.0           15.6247615814209    ---  
+    ftrq2mi_w_msg                ---            Proc_10ms                   message   ---     false   imported  Volatile  fak_q2p384Em4_pc_DIV_Nm  uint16    0         65535     0.0           15.6247615814209    ---  
+    gangsist                     ---            Proc_10ms                   variable  ---     ---     imported  Volatile  dez                      sint8     -128      127       -128.0        127.0               ---  
+    gangsist_msg                 ---            Proc_10ms                   message   ---     false   imported  Volatile  dez                      sint8     -128      127       -128.0        127.0               ---  
+    kinmx                        SlowNoReIni    Proc_10ms   Proc_50ms       message   true    true    local     Volatile  relnmot_q0p01907         uint8     0         255       0.0           4.86373901367188    ---  
+    mifab_w                      ---            Proc_10ms                   variable  ---     ---     imported  Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    mifab_w_msg                  ---            Proc_10ms                   message   ---     false   imported  Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    miistoar_w                   ---            Proc_10ms                   variable  ---     ---     imported  Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    miistoar_w_msg               ---            Proc_10ms                   message   ---     false   imported  Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    minmx_w                      MediumNoReIni              Proc_10ms       variable  ---     ---     exported  Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    minmx_w_msg                  MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    minmxl_w                     MediumNoReIni              Proc_10ms       variable  ---     ---     exported  Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    minmxl_w_msg                 MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    minmxnc_w                    MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    ngfil_w                      ---            Proc_10ms                   variable  ---     ---     imported  Volatile  nmotg_sw_q0p39           sint16    -32768    32767     -12800.16384  12799.77321         ---  
+    NMAXMD_B_autgetloc           MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_B_dknoluloc           SlowNoReIni    Proc_50ms   Proc_50ms       variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_B_dkpuloc             SlowNoReIni    Proc_50ms   Proc_50ms       variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_B_lowraloc            MediumNoReIni  Proc_10ms   Proc_10ms       message   true    false   local     Volatile  Identity                 bool      0         1         0             1                   ---  
+                                                Proc_50ms                                                                                                                                                               
+    NMAXMD_B_mdkgloc             MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_B_ngfilnploc          MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_B_nmaxdloc            MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_B_nmaxloc             MediumNoReIni  Proc_100ms  Proc_10ms       message   true    false   local     Volatile  Identity                 bool      0         1         0             1                   ---  
+                                                Proc_10ms                                                                                                                                                               
+    NMAXMD_B_nmxozweloc          MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_B_nmxredloc           MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_B_tippgloc            MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_bOverSpd              SlowNoReIni    Proc_100ms  Proc_100ms      message   true    false   exported  Volatile  Identity                 bool      0         1         0             1                   ---  
+                                                            Proc_Ini                                                                                                                                                    
+    NMAXMD_bOverSpdCdn           SlowNoReIni    Proc_100ms  Proc_100ms      message   true    false   exported  Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_bOverSpdlocw          SlowNoReIni    Proc_100ms  Proc_100ms      variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+                                                            Proc_DSM_Clear                                                                                                                                              
+    NMAXMD_bStrtEndloc           SlowNoReIni    Proc_100ms  Proc_100ms      variable  ---     ---     local     Volatile  Identity                 bool      0         1         0             1                   ---  
+    NMAXMD_Com_stTerrainModeloc  MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  OneToOne                 sint16    0         255       0.0           255.0               ---  
+    NMAXMD_ctDrvEnter            MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  OneToOne                 uint8     0         255       0.0           255.0               ---  
+    NMAXMD_Dfftl_bLowRngloc      MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  OneToOne                 sint16    0         1         0.0           1.0                 ---  
+    NMAXMD_fmi2trq_wloc          MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  fak_q0p001_Nm_DIV_pc     uint16    0         65535     0.0           65.535              ---  
+    NMAXMD_ftrq2mi_wloc          MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  fak_q2p384Em4_pc_DIV_Nm  uint16    0         65535     0.0           15.6247615814209    ---  
+    NMAXMD_gangsistloc           MediumNoReIni  Proc_10ms   Proc_10ms       message   true    false   local     Volatile  dez                      sint16    -128      127       -128.0        127.0               ---  
+                                                Proc_50ms                                                                                                                                                               
+    NMAXMD_mifab_wloc            MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    NMAXMD_miistoar_wloc         MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    NMAXMD_minmx_wloc            MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    NMAXMD_minmxl_wloc           MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    NMAXMD_ngfil_wloc            MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  nmotg_sw_q0p39           sint16    -32768    32767     -12800.16384  12799.77321         ---  
+    NMAXMD_nmot_wloc             MediumNoReIni  Proc_100ms  Proc_10ms       message   true    false   local     Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+                                                Proc_10ms                                                                                                                                                               
+    NMAXMD_nmotpr_wloc           MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    NMAXMD_nrredsolloc           SlowNoReIni    Proc_100ms  Proc_100ms      variable  ---     ---     local     Volatile  dez                      uint8     0         255       0.0           255.0               ---  
+    NMAXMD_nsber_wloc            MediumNoReIni  Proc_100ms  Proc_10ms       message   true    false   local     Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+                                                Proc_10ms                                                                                                                                                               
+                                                Proc_50ms                                                                                                                                                               
+    NMAXMD_nsberhyb_wloc         MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    NMAXMD_nSpdMaxThd            MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    NMAXMD_relTqIntegIni         MediumNoReIni  Proc_10ms   Proc_10ms       variable  ---     ---     local     Volatile  rel_uw_b100              uint16    0         65535     0.0           99.9984741210938    ---  
+    NMAXMD_tiOverSpd             SlowNoReIni    Proc_100ms  Proc_100ms      message   true    false   exported  Volatile  t_q0p1                   uint16    0         65535     0.0           6553.5              ---  
+                                                            Proc_Ini                                                                                                                                                    
+    NMAXMD_tiOverSpdDelta        SlowNoReIni                Proc_100ms      message   true    false   exported  Volatile  t_q0p1                   uint16    0         65535     0.0           6553.5              ---  
+                                                            Proc_Ini                                                                                                                                                    
+    nmot_w                       ---            Proc_10ms                   variable  ---     ---     imported  Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    nmotpr_w                     MediumNoReIni              Proc_10ms       variable  ---     ---     exported  Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    nmotpr_w_msg                 MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    nmxpr                        SlowNoReIni    Proc_10ms   Proc_50ms       message   true    false   local     Volatile  relnmot_q0p003052        uint8     0         255       0.0           0.7781982421875     ---  
+    nsber                        SlowNoReIni    Proc_50ms   Proc_50ms       variable  ---     ---     local     Volatile  nmot_q64                 uint8     0         255       0.0           16320.0             ---  
+    nsber_w                      ---            Proc_10ms                   variable  ---     ---     imported  Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    nsber_w_msg                  ---            Proc_10ms                   message   ---     false   imported  Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    nsberhyb_w                   MediumNoReIni              Proc_10ms       variable  ---     ---     exported  Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    nsberhyb_w_msg               MediumNoReIni              Proc_10ms       message   true    false   exported  Volatile  nmot_uw_q0p25            uint16    0         65535     0.0           16383.75            ---  
+    redsol                       ---            Proc_100ms                  message   ---     false   imported  Volatile  dez                      uint8     0         255       0.0           255.0               ---  
+    SSwM_nEngMax                 ---            Proc_10ms                   message   ---     false   imported  Volatile  EngN                     uint16    0         65535     0.0           32767.5             ---  
+    SwSABMW_nEngMax              ---            Proc_10ms                   message   ---     false   imported  Volatile  nmot_q1                  sint16    -32768    32767     -32768.0      32767.0             ---  
+    SyC_ctDrvEnter               ---            Proc_10ms                   message   ---     false   imported  Volatile  OneToOne                 uint8     0         255       0.0           255.0               ---  
+    ThrVlv_flgLimpModeB1         ---            Proc_50ms                   message   ---     false   imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    ThrVlv_flgReqFuCutOffB1      ---            Proc_50ms                   message   ---     false   imported  Volatile  Identity                 bit       0         1         0             1                   ---  
+    TrqCnv_numRedStgDem          ---            Proc_100ms                  message   ---     false   imported  Volatile  dez                      uint8     0         255       0.0           255.0               ---  
+
+
+  parameter
+  =========
+
+    name                      memloc    read        scope     formula            datatype    min(int)    max(int)    min(phys)    max(phys)            number of                                  
+                                                                                                                                                       axis points                                
+    ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    CWNMXMD                   DataFast  Proc_10ms   local     DEZ                uint8       0           255         0.0          255.0                ---                                        
+    DNMAXH                    ---       Proc_10ms   imported  nmot_uw_q0p25      uint16      0           65535       0.0          16383.75             ---                                        
+    DNSIAB                    DataFast  Proc_10ms   local     nmot_sw_q0p25      sint16      -32768      32767       -8192.0      8191.75              ---                                        
+    DNSOZW                    DataFast  Proc_10ms   local     nmot_uw_q0p25      sint16      0           32767       0.0          8191.75              9                                          
+    DRAMPPR                   DataFast  Proc_10ms   local     fak_ub_b1          uint8       0           255         0.0          0.99609375           ---                                        
+    FAKPR                     DataFast  Proc_10ms   local     fak_ub_b1          uint8       0           255         0.0          0.99609375           ---                                        
+    FNMAXI                    DataFast  Proc_10ms   local     fak_ub_b1          uint8       0           255         0.0          0.99609375           4                                          
+    INMAXI                    DataFast  Proc_10ms   local     rel_uw_b100        uint16      0           65535       0.0          99.99847412109381    4                                          
+    INMAXX                    DataFast  Proc_10ms   local     rel_ub_b99p6       uint8       0           255         0.0          99.609375            ---                                        
+    KFDNMAXH                  DataFast  Proc_10ms   exported  nmot_uw_q0p25      sint16      0           2000        0.0          500.0                NRDRVMOD_SC,2                              
+    KFDNSOZW                  DataFast  Proc_10ms   local     nmot_uw_q0p25      sint16      0           32767       0.0          8191.75              10,NRDRVMOD_SC                             
+    KFNMAXKI                  DataSlow  Proc_50ms   local     relnmot_q0p01907   uint8       0           255         0.0          4.86373901367188     NMAXMD_SNS04MDUB (4),NMAXMD_SGAI09MDSB (10)
+    KFNMAXKP                  DataSlow  Proc_50ms   local     relnmot_q0p003052  uint8       0           255         0.0          0.7781982421875      NMAXMD_SNS04MDUB (4),NMAXMD_SGAI09MDSB (10)
+    KFTNMXLR                  DataFast  Proc_10ms   local     t20msxs_ub_b5p1    sint16      0           255         0.0          5.1                  10,NRDRVMOD_SC                             
+    KFTNMXPR                  DataFast  Proc_10ms   local     t20msxs_ub_b5p1    sint16      0           255         0.0          5.1                  10,NRDRVMOD_SC                             
+    KINMAXNL                  DataSlow  Proc_50ms   local     relnmot_q0p01907   uint8       0           255         0.0          4.86373901367188     ---                                        
+    KLDNMAXH                  DataFast  Proc_10ms   local     nmot_uw_q0p25      uint16      0           2000        0.0          500.0                7                                          
+    KLTNMXLR                  DataFast  Proc_10ms   local     t20msxs_ub_b5p1    sint16      0           255         0.0          5.1                  9                                          
+    KLTNMXPR                  DataFast  Proc_10ms   local     t20msxs_ub_b5p1    sint16      0           255         0.0          5.1                  9                                          
+    MDIMX                     DataFast  Proc_10ms   exported  rel_ub_b99p6       uint8       0           255         0.0          99.609375            ---                                        
+    NMAXMD_bHardLimSelnSwt_C  DataFast  Proc_10ms   local     Identity           bool        0           1           0.0          1.0                  ---                                        
+    NMAXMD_KiLoRng_M          DataSlow  Proc_50ms   local     relnmot_q0p01907   uint8       0           255         0.0          4.86373901367188     NMAXMD_SNS04MDUB (4),NMAXMD_SGAI09MDSB (10)
+    NMAXMD_KpLoRng_M          DataSlow  Proc_50ms   local     relnmot_q0p003052  uint8       0           255         0.0          0.7781982421875      NMAXMD_SNS04MDUB (4),NMAXMD_SGAI09MDSB (10)
+    NMAXMD_nOverSpd_C         DataSlow  Proc_100ms  local     EngN               sint16      -32768      32767       -16384.0     16383.5              ---                                        
+    NMAXPNL                   DataSlow  Proc_50ms   local     relnmot_q0p003052  uint8       0           255         0.0          0.7781982421875      ---                                        
+    NMXKI                     DataSlow  Proc_50ms   local     relnmot_q0p01907   uint8       0           255         0.0          4.86373901367188     ---                                        
+    NMXKP                     DataSlow  Proc_50ms   local     relnmot_q0p003052  uint8       0           255         0.0          0.7781982421875      ---                                        
+    TNMAXPR                   DataFast  Proc_10ms   local     t_q0p02            uint8       0           255         0.0          5.1                  ---                                        
+    TVDNOZW                   DataFast  Proc_10ms   local     t10msxs_ub_b2p55   uint8       0           255         0.0          2.55                 ---                                        
+
+
+  system constants
+  ================
+
+    name               category    read            scope     formula      datatype    min(int)     max(int)    min(phys)      max(phys)       
+    ------------------------------------------------------------------------------------------------------------------------------------------
+    DNMAXHSRCCALCN_SY  adjustable  Proc_10ms       imported  DEZ          uint8       0            255         0              255             
+    ENG_NMAX_GS        fixed       Proc_10ms       imported  EngN         sint32      -2147483648  2147483647  -1073741824.0  1073741823.5    
+    HESRV_HETYP_SY     adjustable  Proc_10ms       imported  OneToOne     uint8       0            255         0              255             
+    HEVPLINAVL_SC      adjustable  Proc_10ms       imported  Identity     uint8       0            1           0              1               
+    HEVTYP_SY          adjustable  Proc_10ms       imported  OneToOne     uint16      0            65535       0              65535           
+    MAXBYTE            adjustable  Proc_10ms       imported  fak_ub_b1    uint8       0            255         0.0            0.99609375      
+    MAXWORD            adjustable  Proc_10ms       imported  rel_uw_b100  uint16      0            65535       0.0            99.9984741210938
+    MDG1MSGCNCPT_SC    adjustable  Proc_100ms      imported  Identity     bit         0            1           0              1               
+                                   Proc_10ms                                                                                                  
+                                   Proc_50ms                                                                                                  
+    MILDHEV_SC         adjustable  Proc_10ms       imported  OneToOne     uint16      0            65535       0              65535           
+    SPDCTL_VAR_SY      adjustable  Proc_100ms      imported  OneToOne     uint16      0            65535       0              65535           
+                                   Proc_10ms                                                                                                  
+                                   Proc_DSM_Clear                                                                                             
+                                   Proc_Ini                                                                                                   
+    SY_LOWRA           adjustable  Proc_10ms       imported  dez          uint8       0            255         0              255             
+                                   Proc_50ms                                                                                                  
+    SY_NMAXR           adjustable  Proc_10ms       imported  dez          uint8       0            255         0              255             
+                                   Proc_50ms                                                                                                  
+    SY_PLNGFIL         adjustable  Proc_10ms       imported  dez          uint8       0            255         0              255             
+    SY_PTL             adjustable  Proc_10ms       imported  dez          uint8       0            255         0              255             
+    SY_SCH             adjustable  Proc_10ms       imported  dez          uint8       0            255         0              255             
+    TRQ_MAX            fixed       Proc_10ms       imported  Trq          sint32      0            32767       0.0            3276.7          
+
+
+  methods
+  =======
+
+    class               implementation                          method                       componenttype    memloc-code    called by    memloc-data
+    ---------------------------------------------------------------------------------------------------------------------------------------------------
+    IPOLDELTA           U16_REL_UW_B100                         calc                         Service Routine  ---            Proc_10ms    ---
+    EDGERISING          U8_100MS_SLOWNOREINI                    compute                      Service Routine  ---            Proc_100ms   SlowNoReIni
+    EDGERISING          U8_10MS_MEDIUMNOREINI                   compute                      Service Routine  ---            Proc_10ms    MediumNoReIni
+    INTEGRATORKLIMITED  SU16_10MS_MEDIUMNOREINI                 compute                      Service Routine  ---            Proc_10ms    MediumNoReIni
+    RSFLIPFLOP          U8_10MS_MEDIUMNOREINI                   compute                      Service Routine  ---            Proc_10ms    MediumNoReIni
+    TURNOFFDELAY        U8_10MS_T10MSXS_UB_B2P55_MEDIUMNOREINI  compute                      Service Routine  ---            Proc_10ms    MediumNoReIni
+                                                                                                                             Proc_Ini
+    GETBIT_UNSIGNED     U8                                      getBit                       Service Routine  ---            Proc_10ms    ---
+    RSFLIPFLOP          U8_10MS_MEDIUMNOREINI                   nq                           Service Routine  ---            Proc_10ms    MediumNoReIni
+    EDGERISING          U8_100MS_SLOWNOREINI                    out                          Service Routine  ---            Proc_100ms   SlowNoReIni
+    EDGERISING          U8_10MS_MEDIUMNOREINI                   out                          Service Routine  ---            Proc_10ms    MediumNoReIni
+    INTEGRATORKLIMITED  SU16_10MS_MEDIUMNOREINI                 out                          Service Routine  ---            Proc_10ms    MediumNoReIni
+    TURNOFFDELAY        U8_10MS_T10MSXS_UB_B2P55_MEDIUMNOREINI  out                          Service Routine  ---            Proc_10ms    MediumNoReIni
+    RSFLIPFLOP          U8_10MS_MEDIUMNOREINI                   q                            Service Routine  ---            Proc_10ms    MediumNoReIni
+    EEPROM_READ         U16                                     read_NMAXMD_bOverSpd         Private Class    NoCodemem      Proc_Ini     ---
+    EEPROM_READ         U16                                     read_NMAXMD_tiOverSpdDelta   Private Class    NoCodemem      Proc_Ini     ---
+    EEPROM_READ         U16                                     read_NMAXMD_tiOverSpd        Private Class    NoCodemem      Proc_Ini     ---
+    INTEGRATORKLIMITED  SU16_10MS_MEDIUMNOREINI                 reset                        Service Routine  ---            Proc_10ms    MediumNoReIni
+    EEPROM_WRITE        IMPL                                    write_NMAXMD_bOverSpd        Private Class    NoCodemem      Proc_100ms   ---
+    EEPROM_WRITE        IMPL                                    write_NMAXMD_tiOverSpdDelta  Private Class    NoCodemem      Proc_100ms   ---
+    EEPROM_WRITE        IMPL                                    write_NMAXMD_tiOverSpd       Private Class    NoCodemem      Proc_100ms   ---
+
+
+  class instances
+  ===============
+
+    instance                  class                 implementation                          calibration
+    ------------------------------------------------------------------------------------------------------
+    NMAXMD_SGAI09MDSB_result  SrvX_SearchResultU16  T                                       NOT-ACCESSIBLE
+    NMAXMD_SNS04MDUB_result   SrvX_SearchResultU16  T                                       NOT-ACCESSIBLE
+    NMAXMD_NDifTOFF_I         TurnOffDelay          U8_10MS_T10MSXS_UB_B2P55_MEDIUMNOREINI  NOT-ACCESSIBLE
+    NMAXMD_NMaxER_I           EdgeRising            U8_10MS_MEDIUMNOREINI                   NOT-ACCESSIBLE
+    NMAXMD_NMaxRSFF_I         RSFlipFlop            U8_10MS_MEDIUMNOREINI                   NOT-ACCESSIBLE
+    NMAXMD_NPrdnRSFF_I        RSFlipFlop            U8_10MS_MEDIUMNOREINI                   NOT-ACCESSIBLE
+    NMAXMD_OverSpdCdnER_I     EdgeRising            U8_100MS_SLOWNOREINI                    NOT-ACCESSIBLE
+    NMAXMD_deltaminmaxIKL_I   IntegratorKLimited    SU16_10MS_MEDIUMNOREINI                 NOT-ACCESSIBLE
+
+

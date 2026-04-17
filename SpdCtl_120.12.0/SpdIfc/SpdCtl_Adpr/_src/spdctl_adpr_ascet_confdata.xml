@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.dtd">
+
+<MSRSW>
+  <CATEGORY>ConfData</CATEGORY>
+  <ADMIN-DATA>
+    <LANGUAGE>en</LANGUAGE>
+    <COMPANY-DOC-INFOS>
+      <COMPANY-DOC-INFO>
+        <COMPANY-REF>RB</COMPANY-REF>
+        <SDGS>
+          <SDG GID="RBHead-eASEE-Keywords">
+            <SD GID="Filename">spdctl_adpr_ascet_confdata.xml</SD>
+            <SD GID="Author"></SD>
+            <SD GID="Function">-
+Warning removal and to make FC limited state</SD>
+            <SD GID="Domain">SDOM</SD>
+            <SD GID="User">EA1KOR</SD>
+            <SD GID="Date">09.01.2023</SD>
+            <SD GID="Class">CONFDATA</SD>
+            <SD GID="Name">spdctl_adpr_ascet</SD>
+            <SD GID="Variant">6.4.0</SD>
+            <SD GID="Revision">0</SD>
+            <SD GID="Type">XML</SD>
+            <SD GID="State">AVAILABLE</SD>
+            <SD GID="UniqueName"></SD>
+            <SD GID="Component"></SD>
+            <SD GID="Generated"></SD>
+            <SD GID="FDEF"></SD>
+            <SD GID="History">
+
+6.4.0; 0     09.01.2023 EA1KOR
+  RQONE03248925 - FC : SpdCtl_Adpr   6.3.0_Suc
+
+6.3.0; 0     29.07.2022 DCO2KOR
+  -
+
+6.2.0; 0     06.10.2020 JUM1COB
+  .
+
+6.1.0; 0     27.11.2019 RSN1COB
+  RQONE01594687
+
+6.0.0; 1     20.06.2019 MEC1COB
+  For Re-review
+
+6.0.0; 0     06.06.2019 CHC1COB
+  RQONE01761815
+
+</SD>
+            <SD GID="ASCET-User">EA1KOR</SD>
+            <SD GID="ASCET-Date">09.01.2023 18:16</SD>
+            <SD GID="ASCET-Component-Name">SpdCtl_Adpr</SD>
+            <SD GID="ASCET-Component-Implementation">IMPL</SD>
+            <SD GID="ASCET-Version/Installation">ASCET V6.4.5 RB-PSEC 1.2</SD>
+            <SD GID="ASCET-MSRSW-Writer-Version">V13.8</SD>
+            <SD GID="ASCET-Target">mdg1</SD>
+          </SDG>
+        </SDGS>
+      </COMPANY-DOC-INFO>
+    </COMPANY-DOC-INFOS>
+  </ADMIN-DATA>
+  <SW-SYSTEMS>
+    <SW-SYSTEM>
+      <LONG-NAME>EDC/ME(D)17</LONG-NAME>
+      <SHORT-NAME>MEDC17</SHORT-NAME>
+      <CONF-SPEC>
+        <CONF-ITEMS>
+          <CONF-SOURCE>
+            <SW-FEATURE-REF>SpdCtl_Adpr</SW-FEATURE-REF>
+          </CONF-SOURCE>
+          <CONF-ITEM>
+            <SHORT-NAME>OS</SHORT-NAME>
+            <CONF-RULES-EDITION>1</CONF-RULES-EDITION>
+            <CONF-ITEMS>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>SpdCtl_Adpr_Proc_10ms</VT>
+              </CONF-ITEM>
+              <CONF-ITEM>
+                <SHORT-NAME>OS_PROCESS_REQUIRE</SHORT-NAME>
+                <VT>SpdCtl_Adpr_Proc_Ini</VT>
+              </CONF-ITEM>
+            </CONF-ITEMS>
+          </CONF-ITEM>
+        </CONF-ITEMS>
+      </CONF-SPEC>
+    </SW-SYSTEM>
+  </SW-SYSTEMS>
+  <MATCHING-DCIS>
+    <MATCHING-DCI>
+      <SHORT-LABEL>ConfData</SHORT-LABEL>
+    </MATCHING-DCI>
+  </MATCHING-DCIS>
+</MSRSW>

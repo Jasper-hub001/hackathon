@@ -1,0 +1,102 @@
+<!-- File Generated: 09.01.2023 at 18:16:52 -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.2 -->
+<!-- Project: SpdCtl_Adpr_6_3_0 -->
+<!-- Target: Generic:MDG1 [V6.4.5-0188] -->
+
+
+Note: The file has been modified with additional information by Bosch Internal tool [ASCETaf v1.0.9]
+
+SPDCTL_ADPR_IMPL (SlowNoReIni)
+==============================
+
+  variables
+  =========
+
+    name                    memloc         read       write      message   allow   direct  scope     memory    formula                datatype  min(int)  max(int)  min(phys)  max(phys)           array    display    formula unit    message group
+                                                                 type      direct  access                                                                                                          size     format 
+                                                                           access                                                                                                                                  
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    B_ll_msg                ---            Proc_10ms             message   ---     false   imported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    B_llrein_msg            MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    B_nllstab_msg           MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    B_stendmd_msg           ---            Proc_10ms             message   ---     false   imported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    B_vllr_msg              MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    CEngDsT_t               ---            Proc_10ms             message   ---     false   imported  Volatile  Temp_Cels              sint16    -32768    32767     -3549.94   3003.56             ---      ---        deg C    
+    dn_w_msg                MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  nmot_sw_q0p25          sint16    -32768    32767     -8192.0    8191.75             ---      ---        1/min    
+    ElMGov_bElecDrv         ---            Proc_10ms             message   ---     false   imported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    ElMGov_trq              ---            Proc_10ms             message   ---     false   imported  Volatile  md_q0p1                sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    ElMGov_trqMin           ---            Proc_10ms             message   ---     false   imported  Volatile  md_q0p1                sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    EngPrt_bLimOvrSpd       ---            Proc_10ms             message   ---     false   imported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    Epm_nEng                ---            Proc_10ms             message   ---     false   imported  Volatile  EngN                   sint16    -32768    32767     -16384.0   16383.5             ---      ---        rpm    
+    HLSDem_nSetPLo          ---            Proc_10ms             message   ---     false   imported  Volatile  nmot_sw_q0p5           sint16    -32768    32767     -16384.0   16383.5             ---      ---        1/min    
+    LIGov_bExtTrqDem        MediumNoReIni  Proc_10ms  Proc_10ms  message   true    false   exported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    LIGov_bInactv           ---            Proc_10ms             message   ---     false   imported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    LIGov_facPreCtlWoStab   MediumNoReIni             Proc_Ini   message   true    false   exported  Volatile  fak_uw_b2              uint16    0         65535     0.0        1.99996948242188    ---      ---        -    
+    LIGov_nDiff             MediumNoReIni  Proc_10ms  Proc_10ms  message   true    false   exported  Volatile  EngN                   sint16    -32768    32767     -16384.0   16383.5             ---      ---        rpm    
+    mifa_w_msg              ---            Proc_10ms             message   ---     false   imported  Volatile  rel_uw_b100            uint16    0         65535     0.0        99.9984741210938    ---      ---        %    
+    nstat_w_msg             MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  nmot_sw_q0p25          sint16    -32768    32767     -8192.0    8191.75             ---      ---        1/min    
+    PT_bNoGrip              ---            Proc_10ms             message   ---     false   imported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    SpdCtl_nDiffCnvnVal     MediumNoReIni  Proc_10ms  Proc_10ms  variable  ---     ---     local     Volatile  nmotd_sb_q10           sint8     -128      127       -1280.0    1270.0              ---      ---        1/min    
+    SpdCtl_tEngTCnvnVal     MediumNoReIni  Proc_10ms  Proc_10ms  variable  ---     ---     local     Volatile  temp_ub_q0p75_o48      uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+    SpdGov_bNLimActv        ---            Proc_10ms             message   ---     false   imported  Volatile  Identity               bool      0         1         0          1                   ---      ---        ---    
+    SpdGov_facComp          MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  Fact                   sint16    -32768    32767     -4.0       3.9998779296875     ---      ---        -    
+    SpdGov_nSetPLo          MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  nmot_sw_q0p5           sint16    -32768    32767     -16384.0   16383.5             2        ---        1/min    
+    SpdGov_st               MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  dez                    uint16    0         65535     0          65535               ---      ---        -    
+    SpdGov_tqResvLgtCtrl    ---            Proc_10ms             message   ---     false   imported  Volatile  md_sw_q0p1             sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SpdGov_trqFlt           MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  md_q0p1                sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SpdGov_trqFltDiag       MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  md_q0p1                sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SpdGov_trqLead          MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  md_q0p1                sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SpdGov_trqResvRel       MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  md_sw_q0p1             sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SpdGov_trqSet           MediumNoReIni             Proc_10ms  message   true    false   exported  Volatile  md_q0p1                sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SSwM_stEngTrqResvReq    ---            Proc_10ms             message   ---     false   imported  Volatile  GeneralSHRScalingPwr2  uint16    0         65535     0.0        7.9998779296875     ---      ---        Newton    
+    SwSABMW_MdResNctl       ---            Proc_10ms             message   ---     false   imported  Volatile  BMW_q0p1_newton_meter  sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SwSABMW_tqEngIscDynSp   ---            Proc_10ms             message   ---     false   imported  Volatile  md_q0p1                sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    SwSABMW_tqUnFiredDrgTq  ---            Proc_10ms             message   ---     false   imported  Volatile  md_q0p1                sint16    -32768    32767     -3276.8    3276.7              ---      ---        Nm    
+    tans_msg                ---            Proc_10ms             message   ---     false   imported  Volatile  temp_ub_q0p75_o48      uint8     0         255       -48.0      143.25              ---      ---        Grad C    
+
+
+  parameter
+  =========
+
+    name                        memloc    read       scope    formula    datatype    min(int)    max(int)    min(phys)    max(phys)      number of      axis      interpolation    display    formula unit
+                                                                                                                                         axis points    source                     format 
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    SpdCtl_tqUnFiredDrgTqCal_C  DataFast  Proc_10ms  local    md_q0p1    sint16      -32768      32767       -3276.8      3276.7         ---            ---       ---              ---        Nm    
+
+
+  system constants
+  ================
+
+    name                           category    read       scope     formula    datatype    min(int)    max(int)    min(phys)    max(phys)      formula unit
+    --------------------------------------------------------------------------------------------------------------------------------------------------------
+    HEVTYP_SY                      adjustable  Proc_10ms  imported  OneToOne   uint16      0           65535       0            65535          -    
+    LGTMTNCTRL_ENA_SC              adjustable  Proc_10ms  imported  OneToOne   uint16      0           65535       0            65535          -    
+    PTLHC_SY                       adjustable  Proc_10ms  imported  OneToOne   uint16      0           65535       0            65535          -    
+    SPDGOV_IARLS_BP                adjustable  Proc_10ms  exported  OneToOne   uint8       0           15          0            15             -    
+    SPDGOV_LOIDL_BP                adjustable  Proc_10ms  exported  OneToOne   uint8       0           15          0            15             -    
+    SPDGOV_NMAX_BP                 adjustable  Proc_10ms  exported  OneToOne   uint8       0           15          0            15             -    
+    SPDGOV_NSETP_ARRAY_HLSDEM_POS  adjustable  Proc_10ms  exported  dez        uint8       0           255         0            255            -    
+    SPDGOV_TRQDEM_BP               adjustable  Proc_10ms  exported  OneToOne   uint8       0           15          0            15             -    
+
+
+  methods
+  =======
+
+    class            implementation    method    componenttype    memloc-code    called by    memloc-data
+    -------------------------------------------------------------------------------------------------------
+    SETBIT_UNSIGNED  U16               setBit    Service Routine  ---            Proc_10ms    ---
+
+
+  class instances
+  ===============
+
+    instance          class                 implementation    calibration
+    ------------------------------------------------------------------------
+    SMI04LLUB_result  SrvX_SearchResultU16  T                 NOT-ACCESSIBLE
+    SMI08LLUB_result  SrvX_SearchResultU16  T                 NOT-ACCESSIBLE
+    SNM06LLUW_result  SrvX_SearchResultU16  T                 NOT-ACCESSIBLE
+    SNS06LLSB_result  SrvX_SearchResultU16  T                 NOT-ACCESSIBLE
+    STA04LLUB_result  SrvX_SearchResultU16  T                 NOT-ACCESSIBLE
+    STM04SAUB_result  SrvX_SearchResultU16  T                 NOT-ACCESSIBLE
+
+

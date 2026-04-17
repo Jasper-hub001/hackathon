@@ -1,0 +1,1526 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE MSRSW PUBLIC "-//MSR//DTD MSR SOFTWARE DTD:V2.2.2:RB17:LAI:IAI:XML:ML:MSRSW.DTD//EN" "msrsw_v222_rb17.xml.ml.dtd">
+<MSRSW>
+    <!--File is edited by LEA [21-03-2025, 11:34:40]-->
+    <CATEGORY SI="DGS01">Fs</CATEGORY>
+    <ADMIN-DATA>
+        <USED-LANGUAGES>
+            <L-10 L="de">de</L-10>
+            <L-10 L="en">en</L-10>
+        </USED-LANGUAGES>
+        <COMPANY-DOC-INFOS>
+            <COMPANY-DOC-INFO>
+                <COMPANY-REF>RB</COMPANY-REF>
+                <SDGS>
+                    <SDG GID="RBHead-eASEE-Keywords">
+                        <SD GID="DQI" SI="GREEN">100%</SD>
+                        <SD GID="Filename">llrnstat_fs.xml</SD>
+                        <SD GID="Author"/>
+                        <SD GID="Function">This version is created by migration tool</SD>
+                        <SD GID="Domain">SDOM</SD>
+                        <SD GID="User">QVG1KOR</SD>
+                        <SD GID="Date">21.03.2025</SD>
+                        <SD GID="Class">TDOC</SD>
+                        <SD GID="Name">llrnstat</SD>
+                        <SD GID="Variant">22.3.0_1.3.0</SD>
+                        <SD GID="Revision">1</SD>
+                        <SD GID="Type">XML</SD>
+                        <SD GID="State">AVAILABLE</SD>
+                        <SD GID="UniqueName"/>
+                        <SD GID="Component"/>
+                        <SD GID="Generated"/>
+                        <SD GID="History">
+
+22.3.0_1.3.0; 1     21.03.2025 QVG1KOR
+  -
+
+22.3.0_1.3.0; 0     19.03.2025 QVG1KOR
+  -
+
+22.3.0_1.2.0; 0     04.09.2020 RPS5COB
+  -
+
+22.3.0_1.1.0; 5     23.01.2020 RSN1COB
+  -
+
+22.3.0_1.1.0; 4     18.12.2019 CHC1COB
+  FC
+
+22.3.0_1.1.0; 3     18.12.2019 CHC1COB
+  FC
+
+22.3.0_1.1.0; 2     24.06.2019 CHC1COB
+  ,
+
+22.3.0_1.1.0; 1     21.06.2019 CHC1COB
+  ,
+
+22.3.0_1.1.0; 0     13.06.2019 CHC1COB
+  RQONE01761822
+
+22.3.0; 0     21.01.2019 ARR6KOR
+  RQONE01307806 : SpdCtl : Takeover of 10002968 : Require Separate LIGov_nLimHi Threshold For Catalyst Heating and Warming to P6 project
+
+</SD>
+                    </SDG>
+                </SDGS>
+            </COMPANY-DOC-INFO>
+        </COMPANY-DOC-INFOS>
+    </ADMIN-DATA>
+    <SW-SYSTEMS>
+        <SW-SYSTEM>
+            <SHORT-NAME>MEDC17</SHORT-NAME>
+            <SW-DATA-DICTIONARY-SPEC>
+                <NA>
+                    <L-10 L="for-all">Currently unsupported by msr2msr2 converter.</L-10>
+                </NA>
+            </SW-DATA-DICTIONARY-SPEC>
+            <SW-COMPONENT-SPEC>
+                <SW-COMPONENTS>
+                    <SW-FEATURE F-ID-CLASS="SW-FEATURE" F-NAMESPACE="CHAPTER DEF-ITEM FIGURE FORMULA PRM SDG STD SW-ADDR-METHOD SW-AXIS-TYPE SW-BASE-TYPE SW-CALPRM SW-CALPRM-PROTOTYPE SW-CLASS SW-CLASS-ATTR-IMPL SW-CLASS-INSTANCE SW-CLASS-PROTOTYPE SW-CODE-SYNTAX SW-COMPU-METHOD SW-DATA-CONSTR SW-FEATURE-INTERFACE SW-FEATURE-VARIANT SW-GENERIC-AXIS-PARAM-TYPE SW-RECORD-LAYOUT SW-SERVICE SW-SERVICE-ARG SW-SERVICE-PROTOTYPE SW-SERVICE-RETURN SW-SYSTEMCONST SW-TEMPLATE SW-UNIT SW-VARIABLE SW-VARIABLE-PROTOTYPE SYNOPSIS TABLE TOPIC XDOC XFILE XREF-TARGET">
+                        <LONG-NAME>
+                            <L-4 L="de">LLRNSTAT</L-4>
+                            <L-4 L="en">LLRNSTAT </L-4>
+                        </LONG-NAME>
+                        <SHORT-NAME>LLRNSTAT</SHORT-NAME>
+                        <ADMIN-DATA>
+                            <LANGUAGE>DE</LANGUAGE>
+                            <USED-LANGUAGES>
+                                <L-10 L="de">de</L-10>
+                                <L-10 L="en">en</L-10>
+                            </USED-LANGUAGES>
+                        </ADMIN-DATA>
+                        <SW-FEATURE-DEF>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="de">LLRNSTAT/Main</L-4>
+                                        <L-4 L="en">LLRNSTAT/Main</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="FOR-ALL">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="de">LLRNSTAT/Main/Initialization</L-4>
+                                        <L-4 L="en">LLRNSTAT/Main/Initialization</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.Initialization</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="FOR-ALL">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="de">LLRNSTAT/Main/PTL_MODUS</L-4>
+                                        <L-4 L="en">LLRNSTAT/Main/PTL_MODUS</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.PTL_MODUS</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="FOR-ALL">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="de">LLRNSTAT/Main/NSOLBAS</L-4>
+                                        <L-4 L="en">LLRNSTAT/Main/NSOLBAS</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.NSOLBAS</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="FOR-ALL">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                                <L-1 L="de">Der stationäre gewünschte Leerlauf-Vorfilter (<TT TYPE="SW-VARIABLE">nstat3_msg</TT>) wird mit dem maximalen Wert aktualisiert, indem<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1</TT>
+                                </L-1>
+                                <L-1 L="en">Stationary desired idle-speed pre filter (<TT TYPE="SW-VARIABLE">nstat3_msg</TT>) updated with maximum value by comparing<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1</TT>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">
+                                    <TT TYPE="SW-CALPRM">NFSMIN</TT> mit der gewünschten Leerlaufdrehzahl (<TT TYPE="SW-VARIABLE">nsolbas_msg</TT>) verglichen wird, wenn der Fahrzustand (Automatikgetriebe) <TT TYPE="SW-VARIABLE">B_fs_msg</TT> true ist<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1</TT>
+                                </L-1>
+                                <L-1 L="en">
+                                    <TT TYPE="SW-CALPRM">NFSMIN</TT> with desired idle speed (<TT TYPE="SW-VARIABLE">nsolbas_msg</TT>), if driving state (automatic gear box) <TT TYPE="SW-VARIABLE">B_fs_msg</TT> is true<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1</TT>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">
+                                    <TT TYPE="SW-CALPRM">NLLMIN</TT> mit der gewünschten Leerlaufdrehzahl (<TT TYPE="SW-VARIABLE">nsolbas_msg</TT>) verglichen wird, wenn der Fahrzustand (Automatikgetriebe)<TT TYPE="SW-VARIABLE">B_fs_msg</TT> false ist<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1</TT>
+                                </L-1>
+                                <L-1 L="en">
+                                    <TT TYPE="SW-CALPRM">NLLMIN</TT> with desired idle speed (<TT TYPE="SW-VARIABLE">nsolbas_msg</TT>),if driving state (automatic gear box) <TT TYPE="SW-VARIABLE">B_fs_msg</TT> is false<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_1</TT>
+                                </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Drehzahlabweichung zur stationären Solldrehzahl <TT TYPE="SW-VARIABLE">HLSDem_nSetPLoDiff</TT> as the difference of Effektive stationäre Solldrehzahl <TT TYPE="SW-VARIABLE">HLSDem_nSetPLo</TT>and Mittlere Motordrehzahl über ein Zylindersegment <TT TYPE="SW-VARIABLE">Epm_nEng</TT>
+                                    <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_4</TT>
+                                </L-1>
+                                <L-1 L="en">Difference of idle speed precontrol <TT TYPE="SW-VARIABLE">HLSDem_nSetPLoDiff</TT> as the difference of Effective steady-state idle speed <TT TYPE="SW-VARIABLE">HLSDem_nSetPLo</TT>and Average engine speed of one cylinder segment <TT TYPE="SW-VARIABLE">Epm_nEng</TT>
+                                    <TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_4</TT>
+                                </L-1>
+                            </P>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRNSTAT/Main/NSOLCOOR: coordination desired idle speed</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.NSOLCOOR</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRNSTAT/Main/NSOLCOOR/MAXNSOL: maximum choice with minimum speed and desired speed</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.NSOLCOOR.MAXNSOL</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRNSTAT/Main/NSOLCOOR/NSTAT2_Update: increasing immediately</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.NSOLCOOR.NSTAT2_Update</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRNSTAT/Main/FILTER: filtering desired speed</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.FILTER</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                                <L-1 L="de">Die lokale Kopie der Kühlmitteltemperatur am Motorausgang (<TT TYPE="SW-VARIABLE">CEngDsT_t</TT>) wird in (<TT TYPE="SW-VARIABLE">SpdLoHi_tCEngDsLoc</TT>) aktualisiert<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_2</TT>
+                                </L-1>
+                                <L-1 L="en">The local copy of the Coolant temperature at engine output (<TT TYPE="SW-VARIABLE">CEngDsT_t</TT>) is updated to (<TT TYPE="SW-VARIABLE">SpdLoHi_tCEngDsLoc</TT>)<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_2</TT>
+                                </L-1>
+                            </P>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRNSTAT/Main/FILTER/Filter_Deactivation: decreasing without filtering</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.FILTER.Filter_Deactivation</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRNSTAT/Main/Demand_High_Prio: increasing/decreasing immediately without filtering</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.Demand_High_Prio</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                                <L-1 L="de">Die Soll-Leerlaufdrehzahl ohne Katheizung (<TT TYPE="SW-VARIABLE">HLSDem_nMinWoCat</TT>) wird mit dem maximalen Wert aus LLR-Drehzahl (<TT TYPE="SW-VARIABLE">SwSABMW_ADD_Nkw_soll_bmw</TT>), LL-Drehzahl aus der Druckregelung (für HLL, Testerbetrieb ...) (<TT TYPE="SW-VARIABLE">nsolpoel_w_msg</TT>) und nstattmp aktualisiert<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_3</TT>
+                                </L-1>
+                                <L-1 L="en">The idle speed setpoint without catalyst heating (<TT TYPE="SW-VARIABLE">HLSDem_nMinWoCat</TT>) updated with maximum value by comparing speed for LLR (<TT TYPE="SW-VARIABLE">SwSABMW_ADD_Nkw_soll_bmw</TT>),LL speed from pressure control (for HLL, tester operation ...) (<TT TYPE="SW-VARIABLE">nsolpoel_w_msg</TT>) and nstattmp<TT TYPE="OTHER" USER-DEFINED-TYPE="detailedSoftwareDesignId" VIEW="INTERNAL">dSD_3</TT>
+                                </L-1>
+                            </P>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRNSTAT/Main/Demand_High_Prio/UniAir_error</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.Demand_High_Prio.UniAir_error</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRNSTAT/Main/NSOLLIM: limitation desired idle speed</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.NSOLLIM</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                                <FIGURE-CAPTION F-ID-CLASS="FIGURE">
+                                    <LONG-NAME>
+                                        <L-4 L="for-all">LLRNSTAT/Main/SEVERALECU: several ECU concept</L-4>
+                                    </LONG-NAME>
+                                    <SHORT-NAME>LLRNSTAT.Main.SEVERALECU</SHORT-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="for-all">
+                                    <GRAPHIC EDITFIT="0" FIT="0" HTML-FIT="0" SI="ASCET-GG"/>
+                                </L-GRAPHIC>
+                            </FIGURE>
+                        </SW-FEATURE-DEF>
+                        <SW-FEATURE-DESC>
+                            <P>
+                                <L-1 L="de">Das Modul koordiniert verschiedene Anforderungen einer Drehzahlerhöhung für die Leerlaufdrehzahl. Die koordinierte Drehzahländerung wird gefiltert und als stationäre Leerlaufdrehzahl ausgegeben. </L-1>
+                                <L-1 L="en">This function coordinates the demands on desired engine idling speed. The specified desired engine idling speed after the co- ordination is additionally filtered and given as static desired engine idling speed. </L-1>
+                            </P>
+                            <P>
+                                <L-1 L="de">Die Übersicht des Zusammenspiels aller Funktionen ist der %LLRNSUE 1.10 zu entnehmen. </L-1>
+                                <L-1 L="en">The overview of all functions related to specifying the desired engine idling speed can be found in %LLRNSUE.</L-1>
+                            </P>
+                            <CHAPTER F-ID-CLASS="CHAPTER">
+                                <LONG-NAME>
+                                    <L-4 L="de">Hierarchie NSOLCOOR, MAXNSOL, MIN_SPEED und NSTAT2_UPDATE: </L-4>
+                                    <L-4 L="en">Subfunction NSOLCOOR, MAXNSOL, MIN_SPEED and NSTAT2_UPDATE: </L-4>
+                                </LONG-NAME>
+                                <P>
+                                    <L-1 L="de">Zu den Anforderungen an die Leerlaufsolldrehzahl zählen fahrzeugspezifische Getriebeanforderungen, externe Motoranforderungen (z.B. Generator) oder fahrzeugspezifische Anforderungen, motorspezifische Anforderungen und externe Anforderungen über Tester. Eine Anforderung wird über die entsprechende Systemkonstante (SY-NS$&gt;0) aktiviert, die zugehörige Solldrehzahl (nsol$) wird über eine MAX-Auswahl koordiniert (Hierarchie MAXNSOL). </L-1>
+                                    <L-1 L="en">The demands on desired engine idling speed include vehicle specified demands (e. g. transmission), engine specified demands (e. g. generator) and external demands given by tester. A demand can be activated by setting the corresponding systen constant greater than zero (SY_NS$ &gt; 0). The related desired engine idling speed (NSOL$) is in the subfunction MAXNSOL coordinated. The largest is selected, filtered and set as the static desired engine idling speed. </L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Liegt keine Anforderung vor, wird die Basisleerlaufdrehzahl <TT TYPE="VARIABLE">nsolbas_msg</TT> als Funktion des eingelegten Gangs und der Motortemperatur eingestellt. Zusätzlich darf ein Mindestwert (<TT TYPE="SW-CALPRM">NLLMIN</TT> , <TT TYPE="SW-CALPRM">NFSMIN</TT>) nicht unterschritten werden(Hierarchie MIN_SPEED). </L-1>
+                                    <L-1 L="en"> If there are no explicit demands on desired engine idling speed, the base desired engine idling speed (<TT TYPE="VARIABLE">nsolbas_msg</TT>), which depends on the actual gear step and engine temperature, is then selected. Additionally, there are two parameters (<TT TYPE="SW-CALPRM">NLLMIN</TT> , <TT TYPE="SW-CALPRM">NFSMIN</TT>) which define the minimum desired engine idling speed. </L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Die koordinierte Drehzahlerhöhung (<TT TYPE="VARIABLE">nstat3_msg</TT>) wird in folgenden Fällen direkt übernommen: </L-1>
+                                    <L-1 L="en">In following cases the selected desired engine idling speed (<TT TYPE="VARIABLE">nstat3_msg</TT>) is taken over immediately: </L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">bei aktiven Gasgeben des Fahrers und einer damit verbundenen Erhöhung der Motordrehzahl (TIPIN)</L-1>
+                                            <L-1 L="en">the driver speeds up and the engine speed increases consequently (TIPIN)</L-1>
+                                        </P>
+                                    </ITEM>
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">bei angeforderter, unmittelbarer Drehzahlerhöhung (d.h. ohne auf einen TIPIN zu warten) durch das Anforderungsmodul über das Bit 0 von nsmod$ (Hierarchie NSTAT2_UPDATE) </L-1>
+                                            <L-1 L="en">an immediate increase of a certain desired engine idling speed is demanded, this is the case if Bit0 of the corresponding demand modulus (nsmod$)is set to 1 (s. subfunction NSTAT2_UDATE)</L-1>
+                                        </P>
+                                    </ITEM>
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">bei einer Erniedrigung der koordinierten Leerlaufsolldrehzahl</L-1>
+                                            <L-1 L="en">if the newly selected desired engine idling speed smaller than the former one</L-1>
+                                        </P>
+                                    </ITEM>
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">während des Startvorgangs (!<TT TYPE="VARIABLE">B_llrein_msg</TT>)</L-1>
+                                            <L-1 L="en">if the engine is still in the starting phase (!<TT TYPE="VARIABLE">B_llrein_msg</TT>)</L-1>
+                                        </P>
+                                    </ITEM>
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">bei Rausnehmen der Fahrstufe bei Automatikgetrieben</L-1>
+                                            <L-1 L="en">upon disengaging the driving position of an automatic transmission</L-1>
+                                        </P>
+                                    </ITEM>
+                                </LIST>
+                            </CHAPTER>
+                            <CHAPTER F-ID-CLASS="CHAPTER">
+                                <LONG-NAME>
+                                    <L-4 L="de">Hierarchie FILTER, FILTER_DEACTIVATION und DEMAND_HIGH_PRIO: </L-4>
+                                    <L-4 L="en">Subfunction FILTER, FILTER_DEACTIVATION and DEMAND_HIGH_PRIO: </L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>subfunctions</SHORT-NAME>
+                                <P>
+                                    <L-1 L="de">Die Änderung der Leerlaufsolldrehzahl wird gefiltert. Es kann eine Deaktivierung des Filters unter folgenden Bedingungen realisiert werden: </L-1>
+                                    <L-1 L="en">As mentioned the selected desired engine idling speed is filtered, but under follwing conditions the filter is deactivated: </L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">während des Startvorgangs (!<TT TYPE="VARIABLE">EngStrt_bStrtEnd</TT>)</L-1>
+                                            <L-1 L="en">during the starting phase (!<TT TYPE="VARIABLE">EngStrt_bStrtEnd</TT> = 1)</L-1>
+                                        </P>
+                                    </ITEM>
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">bei Einlegen bzw. Zurücknehemen der Fahrstufe bei Automatikgetrieben</L-1>
+                                            <L-1 L="en">upon engaging the driving position of an automatic transmission</L-1>
+                                        </P>
+                                    </ITEM>
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">bei Deaktivierung des Filters durch das Anforderungsmodul über das Bit 1 von nsmod$ (Hierarchie FILTER_DEACTIVATION)</L-1>
+                                            <L-1 L="en">if Bit1 of a certain demand modulus (nsmod$) is set to 1 (subfunction FILTER_DEACTIVATION)</L-1>
+                                        </P>
+                                    </ITEM>
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">die Anforderungen mit nsmod$ = 3 werden mit höherer Priorität umgesetzt. In diesem Fall wird die angefordert Drehzahl (Erhöhung oder Erniedrigung der Solldrehzahl) sofort und ungefiltert umgesetzt (Hierarchie DEMAND_HIGH_PRIO)</L-1>
+                                            <L-1 L="en">if a certain demand modulus (nsmod$) equals to 3. In this case the corresponding demand has higher priority (s. subfunction DEMAND_HIGH_PRIO) </L-1>
+                                        </P>
+                                    </ITEM>
+                                    <ITEM>
+                                        <P>
+                                            <L-1 L="de">die neue Drehzahlanforderung liegt unterhalb der bisherigen Solldrehzahl</L-1>
+                                            <L-1 L="en">if the newly selected desired engine idling speed is smaller than the former one.</L-1>
+                                        </P>
+                                    </ITEM>
+                                </LIST>
+                                <P>
+                                    <L-1 L="de">Die Katheizdrehzahl wird mit höchster Priorität umgesetzt, da diese während der Katheizphase überwacht wird. Diese Anforderung kann nur von Systemfehlern 'überstimmt' werden (Hierarchie NSOLLIM). Katheizdrehzahl wird aber nur umgesetzt, wenn Funktionsanforderung <TT TYPE="VARIABLE">B_fa_msg</TT> nicht aktiv ist, sonst kommt die Drehzahlanforderung über Tester nicht durch.</L-1>
+                                    <L-1 L="en">The desired idle speed for catalyst heating is realized with highest priority during the catalyst heating phase. Only system errors can overrule this demand (s. subfunction NSOLLIM). Idle speed for catalyst heating is realized only when no general function request <TT TYPE="VARIABLE">B_fa_msg</TT> is present, otherwise the idle demand from tester is not realized.</L-1>
+                                </P>
+                                <P SYSCOND="i(VLVLFT_UNIAIRINTK_SC)">
+                                    <L-1 L="de">Ein eichfähiger Sollwert-<TT TYPE="SW-CALPRM">NSCVVLERR</TT>, wird für Low-Setpoint-Coordinaiton berücksichtigt, wenn Uni-Air-Fehler (FId_LLRUniAirErr) erkannt wird und <TT TYPE="SW-VARIABLE">DSM_TripChgFinshd</TT> ungleich. <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-28600_38</TT>
+                                    </L-1>
+                                    <L-1 L="en">A calibratable setpoint <TT TYPE="SW-CALPRM">NSCVVLERR</TT>, is considered for low setpoint coordinaiton if Uni Air error (FId_LLRUniAirErr) is detected and <TT TYPE="SW-VARIABLE">DSM_TripChgFinshd</TT> is non-zero. <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-28600_38</TT>
+                                    </L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Die Leerlaufsolldrehzahl kann noch über eine positive Offsetschnittstelle <TT TYPE="VARIABLE">nsoloffs_msg</TT> zusätzlich erhöht werden, wenn <TT TYPE="SW-SYSTEMCONST">SY_DNSTAT</TT> &gt; 0 ist. </L-1>
+                                    <L-1 L="en">A positive offset (<TT TYPE="VARIABLE">nsoloffs_msg</TT>) can be added to the selected and filtered desired engine idling speed, if this is activated by setting <TT TYPE="SW-SYSTEMCONST">SY_DNSTAT</TT> greater than zero. </L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Die endgültige Ausgangsgröße ist die stationäre Leerlaufsolldrehzahl <TT TYPE="VARIABLE">HLSDem_nSetPLo</TT>. <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-28600_18</TT>
+                                    </L-1>
+                                    <L-1 L="en">The final output of this function is the static desired engine idling speed <TT TYPE="VARIABLE">HLSDem_nSetPLo</TT>. <TT TYPE="OTHER" USER-DEFINED-TYPE="SoftwareRequirementId" VIEW="INTERNAL">PS-28600_18</TT>
+                                    </L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Die Wertvorgabe für die Systemkontante SY_NS$$$ hat folgende Bedeutung: </L-1>
+                                    <L-1 L="en">The system constants SY_NS$ are defined as follows: </L-1>
+                                </P>
+                                <TABLE TOCENTRY="1">
+                                    <TABLE-CAPTION F-ID-CLASS="TABLE">
+                                        <LONG-NAME>
+                                            <L-4 L="de"/>
+                                            <L-4 L="en">
+                                                <?xm-replace_text {L-4}?>
+                                            </L-4>
+                                        </LONG-NAME>
+                                    </TABLE-CAPTION>
+                                    <TGROUP ALIGN="LEFT" CHAROFF="50" COLS="2">
+                                        <COLSPEC ALIGN="CENTER" COLNAME="col1" COLNUM="1" COLWIDTH="35mm"/>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="115mm"/>
+                                        <TBODY VALIGN="TOP">
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY ALIGN="CENTER" COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Wert der SY_NS$$$</L-1>
+                                                        <L-1 L="en">Value of SY_NS$$$</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Bedeutung</L-1>
+                                                        <L-1 L="en">Definition</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY ALIGN="CENTER" COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">0</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Das entsprechende Modul ist nicht eingebunden</L-1>
+                                                        <L-1 L="en">the corresponding demand (function) is not activated</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY ALIGN="CENTER" COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">1</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Modul eingebunden, nur nsol$ wird verwendet</L-1>
+                                                        <L-1 L="en">the corresponding demand is activated, only nsol$ is used</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY ALIGN="CENTER" COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">2</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Modul eingebunden, sowohl nsol$ als auch nsmod$ werden verwendet </L-1>
+                                                        <L-1 L="en">the corresponding demand is activated, both nsol$ and nsmod$ are used</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                        </TBODY>
+                                    </TGROUP>
+                                </TABLE>
+                            </CHAPTER>
+                            <CHAPTER F-ID-CLASS="CHAPTER">
+                                <LONG-NAME>
+                                    <L-4 L="de">Hierarchie SEVERALECU: </L-4>
+                                    <L-4 L="en">Subfunction SEVERALECU: </L-4>
+                                </LONG-NAME>
+                                <P>
+                                    <L-1 L="de">Im Falle eines 2-Steuergerätekonzepts wird die vom Master gelieferte Größe auf die Größe <TT TYPE="VARIABLE">nstate_msg</TT> kopiert. </L-1>
+                                    <L-1 L="en">In case that there are two ECUs only the selected desird engine idling speed from the master ECU is copied to <TT TYPE="VARIABLE">nstate_msg</TT>. </L-1>
+                                </P>
+                                <P>
+                                    <L-1 L="de">Bei MEDC17-Projekten (<TT TYPE="SW-SYSTEMCONST">SY_PTL</TT> = 1) gibt es drei zusätzliche Features und <TT TYPE="VARIABLE">nstate_msg</TT> wird anders als in MED7/9-Projekten definiert.</L-1>
+                                    <L-1 L="en">There are three additional features for MEDC17 projects (<TT TYPE="SW-SYSTEMCONST">SY_PTL</TT> = 1) and <TT TYPE="VARIABLE">nstate_msg</TT> is differently defined as in MED7/9.</L-1>
+                                </P>
+                            </CHAPTER>
+                            <CHAPTER F-ID-CLASS="CHAPTER">
+                                <LONG-NAME>
+                                    <L-4 L="de">Modellstruktur</L-4>
+                                    <L-4 L="en">Model structure</L-4>
+                                </LONG-NAME>
+                                <SHORT-NAME>model_structure</SHORT-NAME>
+                            </CHAPTER>
+                        </SW-FEATURE-DESC>
+                        <SW-APPLICATION-NOTES>
+                            <CHAPTER F-ID-CLASS="CHAPTER">
+                                <LONG-NAME>
+                                    <L-4 L="de">KONFIGURATION </L-4>
+                                    <L-4 L="en">CONFIGURATION </L-4>
+                                </LONG-NAME>
+                                <P>
+                                    <L-1 L="de">Belegung der Systemkonstanten (Beispiel für %LLRNS 534.xx): </L-1>
+                                    <L-1 L="en">Definition of system constants (example according to %LLRNS 534.xx): </L-1>
+                                </P>
+                                <VERBATIM ALLOW-BREAK="1" xml:space="preserve">
+                                    <L-5 L="de">Hinweis: Für <TT TYPE="SW-SYSTEMCONST">SY_PTL</TT> &gt; 0 werden bestimmte Drehzahlvorgaben in den VEH-Funktionen definiert (siehe letzte Spalte).
++-----------------------------------+------------------------------+------------------------+--------+-----------------+
+|       Modul                       | Erhöhung unmittelbar wirksam |  Filtern deaktivieren  |  Werte |     <TT TYPE="SW-SYSTEMCONST">SY_PTL</TT> &gt; 0  |
++-----------------------------------+------------------------------+------------------------+--------+-----------------+
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCVT</TT>                    |               x              |           x            |	   2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSASG</TT>                    |               x              |           x            |	   2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSLWR</TT>                    |               x              |           -            |  	 2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCRP</TT>                    |               x              |           -            |  	 2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCDE</TT>                    |               x              |           -            |  	 2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSTCU</TT>                    |               x              |           x            |	   2   | nicht einbinden |
++-----------------------------------+------------------------------+------------------------+--------+-----------------+
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSAC</TT>                     |               -              |           x            |	   2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSKO</TT>                     |               -              |           x            |	   2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSGEN</TT>                    |               -              |           -            |  	 1   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSPST</TT>                    |               -              |           -            |  	 1   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSWIH</TT>                    |               -              |           -            |  	 1   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSARC</TT>                    |               -              |           -            |  	 1   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSRNG</TT>                    |               -              |           -            |  	 1   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSREC</TT>                    |               x              |           x            |	   2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSPWG</TT>                    |               x              |           x            |  	 2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSHTD</TT>                    |               -              |           -            |  	 1   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSVSP</TT>                    |               x              |           x            |  	 2   | nicht einbinden |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSALT</TT>                    |               x              |           x            |  	 2   | nicht einbinden |
++-----------------------------------+------------------------------+------------------------+--------+-----------------+
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSLPH</TT>                    |               x              |           -            |	   2   | einbinden mögl. |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSBLP</TT>                    |               -              |           -            |	   1   | einbinden mögl. |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSHTI</TT>                    |               -              |           -            |  	 1   | einbinden mögl. |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSPTS</TT>                    |               -              |           -            |  	 1   | einbinden mögl. |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCAM</TT>                    |               x              |           x            |	   2   | einbinden mögl. |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCAT</TT>                    |               -              |           -            |  	 1   | einbinden mögl. |
++-----------------------------------+------------------------------+------------------------+--------+-----------------+
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSTST</TT>                    |               x              |           -            |	   2   | einbinden mögl. |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSSTR</TT>                    |               -              |           -            |	   1   | einbinden mögl. |
++-----------------------------------+------------------------------+------------------------+--------+-----------------+
+</L-5>
+                                    <L-5 L="en">Hint: For <TT TYPE="SW-SYSTEMCONST">SY_PTL</TT> &gt; 0 certain idle speed demands are defined in the VEH-functions (see last column).
++-----------------------------------+------------------------------+------------------------+--------+---------------------+
+|       function                    |    taken over immediately    |   deactivating filter  |  value |   <TT TYPE="SW-SYSTEMCONST">SY_PTL</TT> &gt; 0        |
++-----------------------------------+------------------------------+------------------------+--------+---------------------+
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCVT</TT>                    |               x              |           x            |	   2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSASG</TT>                    |               x              |           x            |  	 2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSLWR</TT>                    |               x              |           -            |  	 2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCRP</TT>                    |               x              |           -            |  	 2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCDE</TT>                    |               x              |           -            |  	 2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSTCU</TT>                    |               x              |           x            |  	 2   | no integration      |
++-----------------------------------+------------------------------+------------------------+--------+---------------------+
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSAC</TT>                     |               -              |           x            |  	 2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSKO</TT>                     |               -              |           x            |	   2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSGEN</TT>                    |               -              |           -            |  	 1   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSPST</TT>                    |               -              |           -            |  	 1   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSWIH</TT>                    |               -              |           -            |  	 1   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSARC</TT>                    |               -              |           -            |  	 1   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSRNG</TT>                    |               -              |           -            |  	 1   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSREC</TT>                    |               x              |           x            |  	 2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSPWG</TT>                    |               x              |           x            |  	 2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSHTD</TT>                    |               -              |           -            |  	 1   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSVSP</TT>                    |               x              |           x            |  	 2   | no integration      |
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSALT</TT>                    |               x              |           x            |  	 2   | no integration      |
++-----------------------------------+------------------------------+------------------------+--------+---------------------+
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSLPH</TT>                    |               x              |           -            |  	 2   | integration possible|
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSBLP</TT>                    |               -              |           -            |  	 1   | integration possible|      
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSHTI</TT>                    |               -              |           -            |  	 1   | integration possible|      
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSPTS</TT>                    |               -              |           -            |  	 1   | integration possible|      
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCAM</TT>                    |               x              |           x            |  	 2   | integration possible|      
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSCAT</TT>                    |               -              |           -            |  	 1   | integration possible|      
++-----------------------------------+------------------------------+------------------------+--------+---------------------+
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSTST</TT>                    |               x              |           -            |  	 2   | integration possible|      
+|       <TT TYPE="SW-SYSTEMCONST">SY_NSSTR</TT>                    |               -              |           -            |	   1   | integration possible|      
++-----------------------------------+------------------------------+------------------------+--------+---------------------+
+Hint: For <TT TYPE="SW-SYSTEMCONST">SY_PTL</TT> &gt; 0 certain idle speed demands are defined in the VEH-functions (see last column).<?xm-replace_text {L-5}?></L-5>
+                                </VERBATIM>
+                                <TABLE TOCENTRY="1">
+                                    <TABLE-CAPTION F-ID-CLASS="TABLE">
+                                        <LONG-NAME>
+                                            <L-4 L="de">Codewort für die Konfiguration der Soll-Drehzahlanhebung</L-4>
+                                            <L-4 L="en">Code word for configuration of desired engine idling speed</L-4>
+                                        </LONG-NAME>
+                                    </TABLE-CAPTION>
+                                    <TGROUP ALIGN="LEFT" CHAROFF="50" COLS="5">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="20mm"/>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="105mm"/>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="12mm"/>
+                                        <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="18mm"/>
+                                        <COLSPEC COLNAME="col5" COLNUM="5" COLWIDTH="22mm"/>
+                                        <TBODY VALIGN="TOP">
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">
+                                                            <TT TYPE="SW-CALPRM">CNFLLRNS</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Funktionalität</L-1>
+                                                        <L-1 L="en">functionality</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">True</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">False</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Referenziert v.</L-1>
+                                                        <L-1 L="en">referenced by</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 0</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Verriegelung der LL-Drehzahlanhebung</L-1>
+                                                        <L-1 L="en">locking of demands on desired engine idling speed</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%LLRNSTAT</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 1</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">LL-Drehzahlanhebung bei <TT TYPE="VARIABLE">B_ll_msg</TT>=0</L-1>
+                                                        <L-1 L="en">demand on desired engine idling speed in case of <TT TYPE="VARIABLE">B_ll_msg</TT>=0</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%LLRNSTAT</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 2</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">LL-Drehzahlanhebung beim Rücksetzen von <TT TYPE="VARIABLE">B_fs_msg</TT>
+                                                        </L-1>
+                                                        <L-1 L="en">demand on desired engine idling speed in case of reseting <TT TYPE="VARIABLE">B_fs_msg</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%LLRNSTAT</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 3</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">LL-Drehzahlanhebung wenn lbz &gt; LBZO2</L-1>
+                                                        <L-1 L="en">demand on desired engine idling speed in case of lbz &gt; LBZO2</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSREC</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 4</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">für CVT-Getriebe bei B_wkauf=False</L-1>
+                                                        <L-1 L="en">for CVT in case of B_wkauf = false</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSCVT</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 5</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Deaktivierung Filter Anhebung LL abhäng. von lbz</L-1>
+                                                        <L-1 L="en">deactivating filter dependent on lbz</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSREC</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 6</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Heissleerlauf bei überschreiten Öltemperaturschwelle</L-1>
+                                                        <L-1 L="en">hot idling upon exceed of oil temperature</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSHTI</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 7</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">PWG-Fehler-Drehzahlerhöhung über nspwgnot</L-1>
+                                                        <L-1 L="en">PWG-malfunction, setting desired engine idling speed to nspwgnot</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSPWG</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                        </TBODY>
+                                    </TGROUP>
+                                </TABLE>
+                                <TABLE TOCENTRY="1">
+                                    <TABLE-CAPTION F-ID-CLASS="TABLE">
+                                        <LONG-NAME>
+                                            <L-4 L="de">Codewort für die Konfiguration der Solldrehzahlfilterung</L-4>
+                                            <L-4 L="en">Code word for configuration of filtering</L-4>
+                                        </LONG-NAME>
+                                    </TABLE-CAPTION>
+                                    <TGROUP ALIGN="LEFT" CHAROFF="50" COLS="5">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="20mm"/>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="105mm"/>
+                                        <COLSPEC ALIGN="CENTER" COLNAME="col3" COLNUM="3" COLWIDTH="12mm"/>
+                                        <COLSPEC ALIGN="CENTER" COLNAME="col4" COLNUM="4" COLWIDTH="18mm"/>
+                                        <COLSPEC COLNAME="col5" COLNUM="5" COLWIDTH="22mm"/>
+                                        <TBODY VALIGN="TOP">
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">
+                                                            <TT TYPE="SW-CALPRM">CWNSTAT</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Funktionalität</L-1>
+                                                        <L-1 L="en">functionality</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">True</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">False</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Referenziert v.</L-1>
+                                                        <L-1 L="en">referenced by</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 0</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">N-Filterung beim Rücksetzen von B_nac</L-1>
+                                                        <L-1 L="en">no filtering upon resetting B_nac</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSAC</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 1</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">N-Filterung beim Rücksetzen von B_ko</L-1>
+                                                        <L-1 L="en">no filtering upon resetting B_ko</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSKO</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 2</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">N-Filterung beim Setzen von <TT TYPE="VARIABLE">B_fs_msg</TT>
+                                                        </L-1>
+                                                        <L-1 L="en">no filtering upon setting <TT TYPE="VARIABLE">B_fs_msg</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%LLRNSTAT</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 3</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">N-Filterung beim Ladebilanz (lbz) &lt; LBZO2</L-1>
+                                                        <L-1 L="en">no filtering if charge balance lbz &lt; LBZO2</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSREC</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 4</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Aktivierung Funktionalität für geregelten Start</L-1>
+                                                        <L-1 L="en">activation feature for controlled start</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">%LLRNSNF</L-1>
+                                                        <L-1 L="en">%LLRNSNF</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 5</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Berücksichtigung <TT TYPE="VARIABLE">gangsist_msg</TT> unabhängig von <TT TYPE="VARIABLE">B_vllr_msg</TT>
+                                                        </L-1>
+                                                        <L-1 L="en">consideration of <TT TYPE="VARIABLE">gangsist_msg</TT> independent from <TT TYPE="VARIABLE">B_vllr_msg</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">%LLRNSTAT</L-1>
+                                                        <L-1 L="en">%LLRNSTAT</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 6</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">
+                                                            <?xm-replace_text {L-1}?>
+                                                        </L-1>
+                                                        <L-1 L="en">no consideration of <TT TYPE="SW-VARIABLE">nstateng</TT> for <TT TYPE="SW-VARIABLE">HLSDem_nSetPLoEng</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">%LLRNSTAT</L-1>
+                                                        <L-1 L="en">%LLRNSTAT</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                        </TBODY>
+                                    </TGROUP>
+                                </TABLE>
+                                <TABLE TOCENTRY="1">
+                                    <TABLE-CAPTION F-ID-CLASS="TABLE">
+                                        <LONG-NAME>
+                                            <L-4 L="de">Codewort für die Konfiguration der Soll-Drehzahlanhebung</L-4>
+                                            <L-4 L="en">Code word for configuration of desired engine idling speed</L-4>
+                                        </LONG-NAME>
+                                    </TABLE-CAPTION>
+                                    <TGROUP ALIGN="LEFT" CHAROFF="50" COLS="5">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="20mm"/>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="105mm"/>
+                                        <COLSPEC ALIGN="CENTER" COLNAME="col3" COLNUM="3" COLWIDTH="12mm"/>
+                                        <COLSPEC ALIGN="CENTER" COLNAME="col4" COLNUM="4" COLWIDTH="18mm"/>
+                                        <COLSPEC COLNAME="col5" COLNUM="5" COLWIDTH="22mm"/>
+                                        <TBODY VALIGN="TOP">
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">
+                                                            <TT TYPE="SW-CALPRM">CWLLRNS</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Funktionalität</L-1>
+                                                        <L-1 L="en">functionality</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">True</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">False</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">Referenziert v.</L-1>
+                                                        <L-1 L="en">referenced by</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 0</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">LL-Drehzahlanhebung (<TT TYPE="VARIABLE">B_fs_msg</TT> &amp; B_brems) &gt;=1 !<TT TYPE="VARIABLE">B_fs_msg</TT>
+                                                        </L-1>
+                                                        <L-1 L="en">demand on desired engine idling speed (<TT TYPE="VARIABLE">B_fs_msg</TT> &amp; B_brems)||!<TT TYPE="VARIABLE">B_fs_msg</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%LLRNSTAT</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 1</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">unmittelbare LL-Drehzahlanhebung bei Stufenautomatik</L-1>
+                                                        <L-1 L="en">taken over immediately for multi-stage automatic transmission</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSCDE</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">Bit 2</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">unmittelbare LL-Drehzahlanhebung bei Geländewagen (Low Range)</L-1>
+                                                        <L-1 L="en">taken over immediately for off-road vehicle (low range)</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">aktiv</L-1>
+                                                        <L-1 L="en">active</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY ALIGN="CENTER" COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">nicht aktiv</L-1>
+                                                        <L-1 L="en">inactive</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="for-all">%NSLWR</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                        </TBODY>
+                                    </TGROUP>
+                                </TABLE>
+                                <TABLE TOCENTRY="1">
+                                    <TABLE-CAPTION F-ID-CLASS="TABLE">
+                                        <LONG-NAME>
+                                            <L-4 L="de">
+                                                <TT TYPE="SW-CALPRM">KLZKNS</TT>
+                                            </L-4>
+                                            <L-4 L="en">
+                                                <TT TYPE="SW-CALPRM">KLZKNS</TT>
+                                            </L-4>
+                                        </LONG-NAME>
+                                    </TABLE-CAPTION>
+                                    <TGROUP ALIGN="LEFT" CHAROFF="50" COLS="5">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="1.00*"/>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="1.00*"/>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="1.00*"/>
+                                        <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="1.00*"/>
+                                        <COLSPEC COLNAME="col5" COLNUM="5" COLWIDTH="1.00*"/>
+                                        <TBODY VALIGN="TOP">
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">
+                                                            <TT TYPE="SW-VARIABLE">SpdLoHi_tCEngDsLoc</TT>
+                                                        </L-1>
+                                                        <L-1 L="en">
+                                                            <TT TYPE="SW-VARIABLE">SpdLoHi_tCEngDsLoc</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">0</L-1>
+                                                        <L-1 L="en">0</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">25</L-1>
+                                                        <L-1 L="en">25</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">60</L-1>
+                                                        <L-1 L="en">60</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">80</L-1>
+                                                        <L-1 L="en">80</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">-</L-1>
+                                                        <L-1 L="en">-</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">0.85</L-1>
+                                                        <L-1 L="en">0.85</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">0.85</L-1>
+                                                        <L-1 L="en">0.85</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">0.85</L-1>
+                                                        <L-1 L="en">0.85</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">0.85</L-1>
+                                                        <L-1 L="en">0.85</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                        </TBODY>
+                                    </TGROUP>
+                                </TABLE>
+                                <TABLE TOCENTRY="1">
+                                    <TABLE-CAPTION F-ID-CLASS="TABLE">
+                                        <LONG-NAME>
+                                            <L-4 L="de">
+                                                <TT TYPE="SW-CALPRM">KLZKNSU</TT>
+                                            </L-4>
+                                            <L-4 L="en">
+                                                <TT TYPE="SW-CALPRM">KLZKNSU</TT>
+                                            </L-4>
+                                        </LONG-NAME>
+                                    </TABLE-CAPTION>
+                                    <TGROUP ALIGN="LEFT" CHAROFF="50" COLS="5">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="1.00*"/>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="1.00*"/>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="1.00*"/>
+                                        <COLSPEC COLNAME="col4" COLNUM="4" COLWIDTH="1.00*"/>
+                                        <COLSPEC COLNAME="col5" COLNUM="5" COLWIDTH="1.00*"/>
+                                        <TBODY VALIGN="TOP">
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">
+                                                            <TT TYPE="SW-VARIABLE">SpdLoHi_tCEngDsLoc</TT>
+                                                        </L-1>
+                                                        <L-1 L="en">
+                                                            <TT TYPE="SW-VARIABLE">SpdLoHi_tCEngDsLoc</TT>
+                                                        </L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">0</L-1>
+                                                        <L-1 L="en">0</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">25</L-1>
+                                                        <L-1 L="en">25</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">60</L-1>
+                                                        <L-1 L="en">60</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">80</L-1>
+                                                        <L-1 L="en">80</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                            <ROW VALIGN="TOP">
+                                                <ENTRY COLNAME="col1" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">-</L-1>
+                                                        <L-1 L="en">-</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col2" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">2.55</L-1>
+                                                        <L-1 L="en">2.55</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col3" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">2.55</L-1>
+                                                        <L-1 L="en">2.55</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col4" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">2.55</L-1>
+                                                        <L-1 L="en">2.55</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                                <ENTRY COLNAME="col5" MOREROWS="0" ROTATE="0" VALIGN="TOP">
+                                                    <P>
+                                                        <L-1 L="de">2.55</L-1>
+                                                        <L-1 L="en">2.55</L-1>
+                                                    </P>
+                                                </ENTRY>
+                                            </ROW>
+                                        </TBODY>
+                                    </TGROUP>
+                                </TABLE>
+                            </CHAPTER>
+                            <CHAPTER F-ID-CLASS="CHAPTER">
+                                <LONG-NAME>
+                                    <L-4 L="de">SW-ERSTBEDATUNG: </L-4>
+                                    <L-4 L="en">Test values: </L-4>
+                                </LONG-NAME>
+                                <CHAPTER F-ID-CLASS="CHAPTER">
+                                    <LONG-NAME>
+                                        <L-4 L="de">Festwerte: </L-4>
+                                        <L-4 L="en">Parameters: </L-4>
+                                    </LONG-NAME>
+                                    <LABELED-LIST>
+                                        <LABELED-ITEM>
+                                            <ITEM-LABEL>
+                                                <L-2 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">CNFLLRNS</TT>
+                                                </L-2>
+                                            </ITEM-LABEL>
+                                            <P>
+                                                <L-1 L="for-all"> : 0 </L-1>
+                                            </P>
+                                        </LABELED-ITEM>
+                                        <LABELED-ITEM>
+                                            <ITEM-LABEL>
+                                                <L-2 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">CWNSTAT</TT>
+                                                </L-2>
+                                            </ITEM-LABEL>
+                                            <P>
+                                                <L-1 L="for-all">: 0 </L-1>
+                                            </P>
+                                        </LABELED-ITEM>
+                                        <LABELED-ITEM>
+                                            <ITEM-LABEL>
+                                                <L-2 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">NLLMIN</TT>
+                                                </L-2>
+                                            </ITEM-LABEL>
+                                            <P>
+                                                <L-1 L="for-all">: 550.0 </L-1>
+                                            </P>
+                                        </LABELED-ITEM>
+                                        <LABELED-ITEM>
+                                            <ITEM-LABEL>
+                                                <L-2 L="for-all">
+                                                    <TT TYPE="SW-CALPRM">NFSMIN</TT>
+                                                </L-2>
+                                            </ITEM-LABEL>
+                                            <P>
+                                                <L-1 L="for-all">: 550.0 </L-1>
+                                            </P>
+                                        </LABELED-ITEM>
+                                    </LABELED-LIST>
+                                </CHAPTER>
+                            </CHAPTER>
+                        </SW-APPLICATION-NOTES>
+                        <ADD-INFO>
+                            <P>
+                                <L-1 L="de">Die Systemkonstante SY-NS$$$ müssen entsprechend richtig bedatet werden. <TT TYPE="SW-SYSTEMCONST">SY_DNSTAT</TT> muss größer als null sein, damit die Offset- schnittstelle <TT TYPE="VARIABLE">nsoloffs_msg</TT> verwendet werden kann. </L-1>
+                                <L-1 L="en">The system constants must be set correctly. <TT TYPE="SW-SYSTEMCONST">SY_DNSTAT</TT> must be greater than zero so that the offset (<TT TYPE="VARIABLE">nsoloffs_msg</TT>) can be used. </L-1>
+                            </P>
+                        </ADD-INFO>
+                    </SW-FEATURE>
+                </SW-COMPONENTS>
+            </SW-COMPONENT-SPEC>
+        </SW-SYSTEM>
+    </SW-SYSTEMS>
+</MSRSW>

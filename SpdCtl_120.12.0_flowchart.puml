@@ -1,0 +1,52 @@
+@startuml
+title SpdCtl_120.12.0 - Function Component Interaction Flowchart
+
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam component {
+  BorderColor Black
+  BorderThickness 2
+  FontSize 12
+  FontStyle bold
+}
+skinparam arrow {
+  Color Blue
+  Thickness 2
+}
+
+package "SpdDem" {
+  component "DLLR\n[DiaDem]" as DLLR
+  component "DLLRIR\n[DiaDem]" as DLLRIR
+}
+
+package "SpdIfc" {
+  component "LLRMR" as LLRMR
+  component "SpdCtl_Adpr" as SpdCtl_Adpr
+}
+
+package "SpdLeg" {
+  component "NMAXMD" as NMAXMD
+}
+
+package "SpdLoHi" {
+  component "NSTST\n[HLSDem]" as NSTST
+  component "LLRNSTAT\n[SetPnt]" as LLRNSTAT
+  component "NSPTS\n[SetPnt]" as NSPTS
+}
+
+' Connections between FCs
+DLLR --> DLLRIR : 15 interfaces
+LLRMR --> SpdCtl_Adpr : SpdGov_tqResvLgtCtrl
+LLRNSTAT --> DLLR : 2 interfaces
+LLRNSTAT --> LLRMR : 2 interfaces
+LLRNSTAT --> SpdCtl_Adpr : HLSDem_nSetPLo
+NMAXMD --> SpdCtl_Adpr : EngPrt_bLimOvrSpd
+NSPTS --> LLRNSTAT : nsolpts_msg
+NSTST --> LLRNSTAT : 4 interfaces
+SpdCtl_Adpr --> DLLR : 3 interfaces
+SpdCtl_Adpr --> DLLRIR : LIGov_bExtTrqDem
+SpdCtl_Adpr --> LLRMR : dn_w_msg
+SpdCtl_Adpr --> LLRNSTAT : 2 interfaces
+
+@enduml

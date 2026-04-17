@@ -1,0 +1,221 @@
+<!-- File Generated: 20.03.2025 at 14:56:37 (IST) -->
+<!-- Tool: ASCET V6.4.5 RB-PSEC 1.5 -->
+<!-- Project: LLRNSTATp_22_3_0_1_3_0 -->
+<!-- Target: Generic:MDG1 [V6.4.5-0214] -->
+
+
+Note: The file has been modified with additional information by Bosch Internal tool [ASCETaf v1.1.0]
+
+LLRNSTAT_IMPL (MediumNoReIni)
+=============================
+
+  variables
+  =========
+
+    name                      memloc         read        write       message   allow   direct  scope     memory    formula            datatype  min(int)  max(int)  min(phys)           max(phys)    array
+                                                                     type      direct  access                                                                                                        size 
+                                                                               access                                                                                                                     
+    ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    B_brufs_msg               MediumNoReIni  Proc_20ms   Proc_20ms   message   true    false   exported  Volatile  Identity           bool      0         1         0                   1            ---  
+    B_fa_msg                  ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    B_fs_msg                  ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    B_fs_old                  MediumNoReIni  Proc_20ms   Proc_20ms   variable  ---     ---     local     Volatile  Identity           bool      0         1         0                   1            ---  
+    B_kh_msg                  ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    B_khnshp_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    B_ll_msg                  ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    B_llrein_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    B_master_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    B_nswo1_msg               ---            Proc_200ms              message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+                                             Proc_20ms                                                                                                                                                    
+    B_tpn_msg                 MediumNoReIni  Proc_20ms   Proc_20ms   message   true    false   exported  Volatile  Identity           bool      0         1         0                   1            ---  
+    B_vllr_msg                ---            Proc_200ms              message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    Brk_st                    ---            Proc_20ms               message   ---     false   imported  Volatile  OneToOne           uint8     0         255       0.0                 255.0        ---  
+    CEngDsT_t                 ---            Proc_20ms               message   ---     false   imported  Volatile  Temp_Cels          sint16    -32768    32767     -3549.94            3003.56      ---  
+    CoPOM_nDesEng             ---            Proc_10ms               message   ---     false   imported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    CoPOM_stSpdCtlEng         ---            Proc_10ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    CoPT_nMinAcs              ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    CoPT_nMinHyb              ---            Proc_20ms               message   ---     false   imported  Volatile  EngN               sint16    -32768    32767     -16384.0            16383.5      ---  
+    CoPT_nMinSysErr           ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    CoPT_nMinTra              ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    CoPT_stNSetPAcs           ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    CoPT_stNSetPSysErr        ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    CoPT_stNSetPTra           ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    dnststmin_msg             ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           sint8     -128      127       -1280.0             1270.0       ---  
+    DSM_TripChgFinshd         ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bool      0         1         0                   1            ---  
+    EngStrt_bStrtEnd          ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    Epm_nEng                  ---            Proc_20ms               message   ---     false   imported  Volatile  EngN               sint16    -32768    32767     -16384.0            16383.5      ---  
+    Epm_nEngLRes              ---            Proc_20ms               message   ---     false   imported  Volatile  EngN_LRes          uint8     0         255       0.0                 10200.0      ---  
+    ExhMgT_flgCatWrmReqWoGpf  ---            Proc_20ms               message   ---     false   imported  Volatile  Identity           bit       0         1         0                   1            ---  
+    gangllrs                  SlowNoReIni                Proc_200ms  variable  ---     ---     local     Volatile  dez                sint8     -128      127       -128                127          ---  
+    gangsist_msg              ---            Proc_200ms              message   ---     false   imported  Volatile  dez                sint8     -128      127       -128                127          ---  
+    Gbx_nMinIdleTrsm          ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    HLSDem_nMinStSp           ---            Proc_10ms               message   ---     false   imported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    HLSDem_nMinWoCat          MediumNoReIni              Proc_20ms   message   true    false   exported  Volatile  nmot_q0p5          sint16    -32768    32767     -16384.0            16383.5      ---  
+    HLSDem_nMinWoTraIntv      MediumNoReIni              Proc_20ms   message   true    false   exported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    HLSDem_nSetPLo            MediumNoReIni  Proc_10ms   Proc_10ms   message   true    false   exported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+                                             Proc_20ms   Proc_20ms                                                                                                                                        
+    HLSDem_nSetPLoBefIntv     MediumNoReIni  Proc_10ms   Proc_20ms   message   true    false   exported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    HLSDem_nSetPLoDiff        MediumNoReIni              Proc_20ms   message   true    false   exported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    HLSDem_nSetPLoEng         MediumNoReIni              Proc_10ms   message   true    false   exported  Volatile  nmot_sw_q0p5       sint16    -32768    32767     -16384.0            16383.5      ---  
+    HLSDem_stMinStSp          ---            Proc_10ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    LLRNSTAT_ctDrvEnter       MediumNoReIni  Proc_20ms   Proc_20ms   variable  ---     ---     local     Volatile  OneToOne           uint8     0         255       0.0                 255.0        ---  
+    nsmodac_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodalt_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodarc_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodasg_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodblp_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodcam_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodcde_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodcrp_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodcvt_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodgen_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodhtd_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodhti_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodhyb                  ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodko_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodlph_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodlwr_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodpst_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodpts_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodpwg_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodrec_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodrng_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodstr_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodtcu_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodtst_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodvsp_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsmodwih_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  dez                uint8     0         255       0                   255          ---  
+    nsolac_msg                ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolalt_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolarc_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolasget_msg             ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolbas_msg               ---            Proc_20ms               message   ---     true    imported  Volatile  nmot_ub_q10        uint8     0         255       0.0                 2550.0       ---  
+    nsolblp_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolcam_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolcat_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolcde_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolcrp_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolcvt_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolgen_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolhtd_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolhti_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolko_msg                ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsollph_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsollwr_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsoloffs_msg              ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_ub_q10        uint8     0         255       0.0                 2550.0       ---  
+    nsolpoel_w_msg            ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q1            sint16    -32768    32767     -32768.0            32767.0      ---  
+    nsolpst_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolpts_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolpwg_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolrec_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolrng_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolstr_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsoltcu_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsoltst_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolvsp_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nsolwih_msg               ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_q10           uint8     0         255       0.0                 2550.0       ---  
+    nstat2                    MediumNoReIni  Proc_20ms   Proc_20ms   variable  ---     ---     local     Volatile  nmot_ub_q10        uint8     0         255       0.0                 2550.0       ---  
+    nstat3_msg                MediumNoReIni              Proc_20ms   message   true    false   exported  Volatile  nmot_ub_q10        uint8     0         255       0.0                 2550.0       ---  
+    nstatc_msg                ---            Proc_20ms               message   ---     false   imported  Volatile  nmot_ub_q10        uint8     0         255       0.0                 2550.0       ---  
+    nstate_msg                MediumNoReIni              Proc_20ms   message   true    false   exported  Volatile  nmot_ub_q10        uint8     0         255       0.0                 2550.0       ---  
+    nstateng                  MediumNoReIni  Proc_10ms   Proc_20ms   variable  ---     ---     local     Volatile  nmot_ub_q10        uint8     0         255       0.0                 2550.0       ---  
+    nstatfil_msg              MediumNoReIni  Proc_20ms   Proc_20ms   message   true    false   exported  Volatile  nmot_ub_q10        uint8     0         255       0.0                 2550.0       ---  
+    SpdLoHi_tCEngDsLoc        MediumNoReIni  Proc_20ms   Proc_20ms   variable  ---     ---     local     Volatile  temp_ub_q0p75_o48  uint8     0         255       -48.0               143.25       ---  
+    SwSABMW_ADD_Nkw_soll_bmw  ---            Proc_20ms               message   ---     false   imported  Volatile  BMW_q1_1_per_min   sint16    -32768    32767     -32768.0            32767.0      ---  
+    SyC_ctDrvEnter            ---            Proc_20ms               message   ---     false   imported  Volatile  OneToOne           uint8     0         255       0.0                 255.0        ---  
+    zkAftSwt                  MediumNoReIni  Proc_20ms   Proc_20ms   variable  ---     ---     local     Volatile  zk20msxs_ub_b5p12  uint8     1         255       2.0078431372549e-2  5.12         ---  
+
+
+  parameter
+  =========
+
+    name                         memloc    read        scope     formula            datatype    min(int)    max(int)    min(phys)           max(phys)      number of  
+                                                                                                                                                           axis points
+    ------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    CNFLLRNS                     DataSlow  Proc_20ms   exported  dez                uint8       0           255         0                   255            ---        
+    CWLLRNS                      DataSlow  Proc_20ms   exported  dez                uint8       0           255         0                   255            ---        
+    CWNSTAT                      DataFast  Proc_10ms   exported  dez                uint8       0           255         0                   255            ---        
+                                           Proc_200ms                                                                                                                 
+                                           Proc_20ms                                                                                                                  
+    KLZKNS                       DataSlow  Proc_20ms   local     zk20msxs_ub_b5p12  uint8       1           255         2.0078431372549e-2  5.12           4          
+    KLZKNSU                      DataSlow  Proc_20ms   local     zk20msxs_ub_b5p12  uint8       1           255         2.0078431372549e-2  5.12           4          
+    LLRNSTAT_swtCatHeatgPrio_CW  DataSlow  Proc_20ms   local     Identity           bool        0           1           0                   1              ---        
+    NFSMIN                       DataSlow  Proc_20ms   exported  nmot_ub_q10        uint8       0           255         0.0                 2550.0         ---        
+    NLLMIN                       DataSlow  Proc_20ms   exported  nmot_ub_q10        uint8       0           255         0.0                 2550.0         ---        
+    NSCVVLERR                    DataSlow  Proc_20ms   local     nmot_ub_q10        uint8       0           255         0.0                 2550.0         ---        
+    NTIPLL                       DataSlow  Proc_20ms   local     nmot_ub_q40        uint8       0           255         0.0                 10200.0        ---        
+
+
+  system constants
+  ================
+
+    name                       category    read       scope     formula    datatype    min(int)    max(int)    min(phys)    max(phys)  
+    -----------------------------------------------------------------------------------------------------------------------------------
+    CMBENGSLFRUN_SY            adjustable  Proc_10ms  imported  dez        uint8       0           255         0            255        
+    COPT_STNSETP_ACS_FLT       stable      Proc_20ms  imported  dez        uint8       0           255         0            255        
+    COPT_STNSETP_ACS_TIPIN     stable      Proc_20ms  imported  dez        uint8       0           255         0            255        
+    COPT_STNSETP_ACS_UNFLT     stable      Proc_20ms  imported  dez        uint8       0           255         0            255        
+    COPT_STNSETP_SYSERR_FLT    stable      Proc_20ms  imported  dez        uint8       0           255         0            255        
+    COPT_STNSETP_SYSERR_TIPIN  stable      Proc_20ms  imported  dez        uint8       0           255         0            255        
+    COPT_STNSETP_SYSERR_UNFLT  stable      Proc_20ms  imported  dez        uint8       0           255         0            255        
+    COPT_STNSETP_TRA_FLT       stable      Proc_20ms  imported  dez        uint8       0           255         0            255        
+    COPT_STNSETP_TRA_TIPIN     stable      Proc_20ms  imported  dez        uint8       0           255         0            255        
+    COPT_STNSETP_TRA_UNFLT     stable      Proc_20ms  imported  dez        uint8       0           255         0            255        
+    ECLTYP_SY                  adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    ECUNUM_SY                  adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    HEVTYP_SY                  adjustable  Proc_10ms  imported  dez        uint8       0           255         0            255        
+                                           Proc_20ms                                                                                   
+    MILDHEV_SC                 adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_DNSTAT                  adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSAC                    adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSALT                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSARC                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSASG                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSBLP                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSCAM                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSCAT                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSCDE                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSCRP                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSCVT                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSGEN                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSHTD                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSHTI                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSKO                    adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSLPH                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSLWR                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSPST                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSPTS                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSPWG                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSREC                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSRNG                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSSTR                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSTCU                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSTST                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSVSP                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_NSWIH                   adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    SY_PTL                     adjustable  Proc_20ms  imported  dez        uint8       0           255         0            255        
+    VLVLFT_UNIAIRINTK_SC       adjustable  Proc_20ms  imported  Identity   bit         0           1           0            1          
+
+
+  methods
+  =======
+
+    class                 implementation                                  method                componenttype                 memloc-code    called by    memloc-data
+    -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    DSM_GETDSCPERMISSION  IMPL                                            DSM_GetDscPermission  Methodcalls only <full name>  ---            Proc_20ms    ---          
+    LOWPASST              KU8_NMOT_UB_Q10_ZK20MSXS_UB_B5P1_MEDIUMNOREINI  compute               Service Routine               ---            Proc_20ms    MediumNoReIni
+    GETBIT_UNSIGNED       U8                                              getBit                Service Routine               ---            Proc_10ms    ---          
+                                                                                                                                             Proc_200ms                
+                                                                                                                                             Proc_20ms                 
+    LOWPASST              KU8_NMOT_UB_Q10_ZK20MSXS_UB_B5P1_MEDIUMNOREINI  out                   Service Routine               ---            Proc_20ms    MediumNoReIni
+    LOWPASST              KU8_NMOT_UB_Q10_ZK20MSXS_UB_B5P1_MEDIUMNOREINI  reset                 Service Routine               ---            Proc_20ms    MediumNoReIni
+
+
+  class instances
+  ===============
+
+    instance             class     implementation                                  calibration
+    ---------------------------------------------------------------------------------------------
+    SetPnt_LLRNStatLT_I  LowpassT  KU8_NMOT_UB_Q10_ZK20MSXS_UB_B5P1_MEDIUMNOREINI  NOT-ACCESSIBLE
+
+
